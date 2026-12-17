@@ -42,8 +42,9 @@ DStarGateway ships its own `DStar_Hosts.json`.
    is already set.
 3. **Optional repository variables:** `HOSTFILES_SITE_URL` (default
    `https://hostfiles.nz0p.com`) and `HOSTFILES_PAGES_PROJECT` (default
-   `ferrospot-hostfiles`, the project created before this repo split off from
-   FerroSpot; it holds the custom domain).
+   `dvhostfilegeneration`). Cloudflare can't rename a Pages project: to move
+   the site to another project, deploy once to the new name (it is created
+   on first deploy), move the custom domain to it, then delete the old one.
 4. **First deploy:** *Actions → Publish → Run workflow* on `main` with
    *force_deploy*. The workflow creates the Pages project if it doesn't
    exist.

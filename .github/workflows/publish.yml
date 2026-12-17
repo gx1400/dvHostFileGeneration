@@ -32,8 +32,8 @@ env:
   CARGO_TERM_COLOR: always
   DATA_BRANCH: hostfiles-data
   SITE_URL: ${{ vars.HOSTFILES_SITE_URL || 'https://hostfiles.nz0p.com' }}
-  # The Pages project keeps its original name; it carries the custom domain.
-  PAGES_PROJECT: ${{ vars.HOSTFILES_PAGES_PROJECT || 'ferrospot-hostfiles' }}
+  # Created on first deploy; the custom domain is attached in the dashboard.
+  PAGES_PROJECT: ${{ vars.HOSTFILES_PAGES_PROJECT || 'dvhostfilegeneration' }}
   WRANGLER_VERSION: 4.175.0
 
 jobs:
