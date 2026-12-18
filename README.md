@@ -1,5 +1,33 @@
 # dvHostFileGeneration
 
+[![AI-DECLARATION: auto](https://img.shields.io/badge/䷼%20AI--DECLARATION-auto-ede9fe?labelColor=ede9fe)](AI-DECLARATION.md)
+
+> [!WARNING]
+> **This project is AI-agent generated. It is "vibe coded" and you should treat it as AI slop.**
+>
+> The code and the publishing pipeline were written by AI agents. The person behind it is a ham playing with
+> these tools; he is **not** competent in Rust and doesn't review the code line by line. It's a **personal tool**,
+> **not** a dependable, reliable, secure, scalable or supported service for the public.
+>
+> The files and <https://hostfiles.nz0p.com> are free to use (code GPL-3.0, data per DVRef's licence), but only
+> if you accept that: no warranty, no support, no uptime promise, and the site or its formats may change or
+> disappear without notice. Keep your own last good copy, and don't build anything you can't afford to break on it.
+
+---
+
+> **Built with AI agents**
+>
+> The design, code, tests and documentation of dvHostFileGeneration were produced by
+> [Hermes Agent](https://hermes-agent.nousresearch.com) running [Claude](https://claude.ai) by Anthropic.
+> This is disclosed prominently because we believe AI development transparency matters.
+>
+> The level of AI involvement is declared in [`AI-DECLARATION.md`](AI-DECLARATION.md) using the
+> [AI-DECLARATION.md](https://ai-declaration.md) standard (level: `auto`).
+>
+> If you're contributing with an agent, start with [`AGENTS.md`](AGENTS.md).
+
+---
+
 Host files for G4KLX's digital-voice gateways, built from the
 [DVRef](https://dvref.com/) reflector registry and published free at
 **<https://hostfiles.nz0p.com>**.
