@@ -1,0 +1,78 @@
+{
+  "content_hash": "a140e63c1fb2a17858fa2d3234b3196dc5c1df3af0db9bb651e5f38cac13fea8",
+  "files": [
+    {
+      "bytes": 458439,
+      "entries": 1788,
+      "gateways": "YSFGateway, DGIdGateway",
+      "name": "YSFHosts.json",
+      "sha256": "1919efe409171f3eeac3960c09d5fc98e881e66cf6562dd5bbacc657b96e494c"
+    },
+    {
+      "bytes": 138375,
+      "entries": 545,
+      "gateways": "P25Gateway",
+      "name": "P25Hosts.json",
+      "sha256": "c07b00c1b346e70ed58a17224df13c7d581e3250cf2ffa250417236238aed79a"
+    },
+    {
+      "bytes": 125997,
+      "entries": 492,
+      "gateways": "NXDNGateway",
+      "name": "NXDNHosts.json",
+      "sha256": "d8110a65f5757faad52288c6e3ffa2d89705f20875e38e13564e9d33dd66654b"
+    },
+    {
+      "bytes": 5640,
+      "entries": 190,
+      "gateways": "M17Gateway",
+      "name": "M17Hosts.txt",
+      "sha256": "c1a50996171199ebae65c9f5f34b625cdb42215f1729da14129a0cd8bd6528df"
+    },
+    {
+      "bytes": 2029099,
+      "entries": null,
+      "gateways": null,
+      "name": "reflectors.json",
+      "sha256": "e272d6f97eeae3b4383a13fe9fa26c2e2b80dee5aac9473e02f5d727c1a73bbb"
+    },
+    {
+      "bytes": 10446,
+      "entries": null,
+      "gateways": null,
+      "name": "reflectors.schema.json",
+      "sha256": "ee44dc2acc049fbd929924f21bc6a3944985f9a970d722357c50080b849ec649"
+    },
+    {
+      "bytes": 313,
+      "entries": null,
+      "gateways": null,
+      "name": "ATTRIBUTION.txt",
+      "sha256": "fb6a9e01cd04a7a8b22ab459047899dac3288f53d5f3a24d209498586eb38da0"
+    },
+    {
+      "bytes": 21,
+      "entries": null,
+      "gateways": null,
+      "name": "GENERATED_AT",
+      "sha256": "75ff8f133ae64d11a8fba6e336379bf9f0a7b54ad6f320f460d0f6716ab612b4"
+    }
+  ],
+  "format": 1,
+  "generated_at": "2026-12-26T22:11:32Z",
+  "policy": {
+    "min_fetch_interval_hours": 1,
+    "rebuilt_every_hours": 2,
+    "suggested_fetch_interval_hours": 6
+  },
+  "site_hash": "bb87223b6d82f3ca4310a01ba6a0c82b447b67e3ca043336f6926d685f54378b",
+  "source": {
+    "attribution": "Reflector data provided by DVRef — https://dvref.com/",
+    "aup_url": "https://dvref.com/aup/",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modified": "Reformatted by dvHostFileGeneration: fields renamed, normalised and validated; unusable records removed.",
+    "name": "DVRef",
+    "url": "https://dvref.com/"
+  }
+}

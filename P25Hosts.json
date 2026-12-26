@@ -1,0 +1,4913 @@
+{
+  "_attribution": "Reflector data provided by DVRef — https://dvref.com/",
+  "_generated_at": "2026-12-26T22:11:32Z",
+  "_license": "CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/",
+  "_modified": "Reformatted by dvHostFileGeneration: fields renamed, normalised and validated; unusable records removed.",
+  "reflectors": [
+    {
+      "country": "AR",
+      "description": null,
+      "designator": 13,
+      "ipv4": "181.23.127.2",
+      "ipv6": null,
+      "name": "P25 Digi La Plata",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 14,
+      "ipv4": "217.160.209.125",
+      "ipv6": null,
+      "name": null,
+      "port": 41004
+    },
+    {
+      "country": "BR",
+      "description": "<p>Reflector 018 Brazil</p>",
+      "designator": 18,
+      "ipv4": "189.44.229.62",
+      "ipv6": null,
+      "name": "REF018",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Dedicated native P25 Phase 1 network. No cross-mode bridging. Open to licensed ameteur radio operators useing compatible P25 hotspots and repeaters.</p>\r\n<p>&nbsp;</p>\r\n<p style=\"text-align: center;\">STILL WORKING ON SETTING UP</p>",
+      "designator": 25,
+      "ipv4": "146.12.36.252",
+      "ipv6": null,
+      "name": "North America Native P25 Network",
+      "port": 41000
+    },
+    {
+      "country": "BR",
+      "description": "<p>P25 TG 26 do XLX026 Brasil, ligado ao m&oacute;dulo G, junto com D-STAR, DMR, C4FM/YSF, M17 e NXDN. Porta UDP 41000. Para desconectar: TG 9999. Instru&ccedil;&otilde;es: https://xlx026.net/modulos. Respons&aacute;vel: PU2PNY. | English: P25 TG 26 of XLX026 Brazil, bridged to module G together with D-STAR, DMR, C4FM/YSF, M17 and NXDN.</p>",
+      "designator": 26,
+      "ipv4": "82.152.175.30",
+      "ipv6": null,
+      "name": "XLX026 Brasil",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": "<p><span style=\"color: rgb(255, 255, 255);\"><span style=\"vertical-align: inherit;\"><span style=\"vertical-align: inherit;\">เชื่อมต่อกับ XLX138 โมดูล B </span></span><br><a style=\"color: rgb(255, 255, 255);\" href=\"https://xlx138.freeddns.org/\"><span style=\"vertical-align: inherit;\"><span style=\"vertical-align: inherit;\">https://xlx138.freeddns.org</span></span></a></span></p>",
+      "designator": 38,
+      "ipv4": "103.195.7.20",
+      "ipv6": null,
+      "name": "XLX138 Module B",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 49,
+      "ipv4": "54.237.10.173",
+      "ipv6": "2600:1f18:26b8:4a00:6245:7d20:9e02:f216",
+      "name": "P25 TG49 interlinked to XLX049C",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 69,
+      "ipv4": "103.91.205.89",
+      "ipv6": null,
+      "name": "SISAKET THAILAND",
+      "port": 41000
+    },
+    {
+      "country": "BR",
+      "description": null,
+      "designator": 70,
+      "ipv4": "186.193.221.178",
+      "ipv6": null,
+      "name": "XLX070",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 73,
+      "ipv4": "162.213.130.92",
+      "ipv6": null,
+      "name": "Mid South P25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 76,
+      "ipv4": "15.204.116.55",
+      "ipv6": null,
+      "name": "P25TNHAMS",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 88,
+      "ipv4": "51.195.202.172",
+      "ipv6": null,
+      "name": "cumbriaCQ-VEX",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 91,
+      "ipv4": "217.160.209.125",
+      "ipv6": null,
+      "name": "World Wide",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": "<p>New England Digital Radio KC1VAX</p>\r\n<p>&nbsp;</p>",
+      "designator": 97,
+      "ipv4": "140.82.24.7",
+      "ipv6": null,
+      "name": "URF097",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Motorola Alumni, system installers, and tech talk.</p>\r\n<p>DMR-MARC TG100</p>\r\n<p>DMR+ REF 4500</p>\r\n<p>AmComm TG100</p>\r\n<p>P25 REF100</p>",
+      "designator": 100,
+      "ipv4": "192.241.160.183",
+      "ipv6": null,
+      "name": "Motorola BatChat",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>KR9RK multi-mode reflector. &nbsp;Linked to our repeaters daily @ 5PM CST/DST for the Happy Hour Un-Net.</p>",
+      "designator": 104,
+      "ipv4": "209.225.101.170",
+      "ipv6": "2606:4700:3035::6815:3f52",
+      "name": "URF104",
+      "port": 41000
+    },
+    {
+      "country": "BR",
+      "description": null,
+      "designator": 105,
+      "ipv4": "193.202.85.87",
+      "ipv6": null,
+      "name": "REF105",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 112,
+      "ipv4": "194.164.167.181",
+      "ipv6": null,
+      "name": "EMERGENCIAS",
+      "port": 41002
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 116,
+      "ipv4": "81.136.218.49",
+      "ipv6": null,
+      "name": "116 TGIF",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": "<p>Central Wisconsin Digital Network</p>\r\n<p>Call - TG 4001 | DG-ID 10 | P25 TG 131 | NXDN TG 131</p>\r\n<p>Tac 1 - TG 4002 | DG-ID 11 | P25 TG 1311 | NXDN TG 1311</p>\r\n<p>Tac 2 - TG 4003 | DG-ID 12 | P25 TG 1312 | NXDN TG 1312&nbsp;</p>\r\n<p>&nbsp;</p>",
+      "designator": 131,
+      "ipv4": "68.115.14.213",
+      "ipv6": null,
+      "name": "CenWis Call",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 137,
+      "ipv4": "78.138.0.61",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": "<p>Interlink to XLX138 Module X<br><a href=\"https://xlx138.freeddns.org/\">https://xlx138.freeddns.org</a></p>",
+      "designator": 138,
+      "ipv4": "103.195.7.20",
+      "ipv6": null,
+      "name": "XLX138 XNexus",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 139,
+      "ipv4": "35.182.55.222",
+      "ipv6": null,
+      "name": "Maine P25 Talkgroup",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": "<p>P25 Link XLX148 Modules X-Nexus</p>",
+      "designator": 148,
+      "ipv4": "122.154.141.51",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": "<p>P25 Link XLX149 Modules X-Nexus</p>",
+      "designator": 149,
+      "ipv4": "122.154.140.136",
+      "ipv6": "2001:c38:9307:0:226:b9ff:fe36:32e6",
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "GR",
+      "description": "<p>P25-165 Reflector of Digital Voice GREECE.</p>",
+      "designator": 165,
+      "ipv4": "46.12.10.89",
+      "ipv6": null,
+      "name": "TG165-Digital Voice GREECE",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": "<p>Recently upgraded from XLXd, our reflector is now based in URFd and supports all available modes.</p>\r\n<p>It is also linked to ASL-621821, TGIF TG178, EchoLink G4BUX-L, Peanut XLX178A and GB3HH.</p>\r\n<p>We are currently implementing a \"Live Stream\" but it has only just gone live and in a very early testing phase.</p>",
+      "designator": 178,
+      "ipv4": "80.229.161.124",
+      "ipv6": "2606:4700:3034::6815:18fd",
+      "name": "URF178",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Home of P25 on XLXALL, the Alliance Amateur Radio Network&rsquo;s multi-mode reflector (KE9EZI). We&rsquo;re a small, welcoming group that loves helping newer hams get on the air. P25 has its own module (P) for now. Stop by and say hi.</p>",
+      "designator": 184,
+      "ipv4": "44.27.143.69",
+      "ipv6": null,
+      "name": "AARN P25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 186,
+      "ipv4": "45.76.70.28",
+      "ipv6": null,
+      "name": "FLEX RADIO MULTIMODE NETWORK",
+      "port": 41000
+    },
+    {
+      "country": "BR",
+      "description": "<p>BRASIL EMERG&Ecirc;NCIA</p>\r\n<p>Defesa Civil do Brasil</p>",
+      "designator": 199,
+      "ipv4": "186.193.221.178",
+      "ipv6": null,
+      "name": "Defesa Civil do Brasil",
+      "port": 41000
+    },
+    {
+      "country": "GR",
+      "description": "<p>P25 - TG202&nbsp; HELLAS Zone Net!</p>",
+      "designator": 202,
+      "ipv4": "46.59.68.211",
+      "ipv6": null,
+      "name": "HELLAS Zone",
+      "port": 41000
+    },
+    {
+      "country": "NL",
+      "description": "<p>VEX-NLD P25</p>",
+      "designator": 204,
+      "ipv4": "159.173.136.37",
+      "ipv6": null,
+      "name": "VEX-NLD-P25",
+      "port": 41000
+    },
+    {
+      "country": "FR",
+      "description": "<p>&laquo; France P25 &ndash; F4LFB - P25 uniquement, sans passerelle &raquo; lien dashboard :</p>\r\n<p>https://p25-dashboard.f4lfb.fr</p>",
+      "designator": 208,
+      "ipv4": "82.67.127.119",
+      "ipv6": null,
+      "name": "P25 France",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 210,
+      "ipv4": "137.184.68.241",
+      "ipv6": null,
+      "name": "P25 PE",
+      "port": 41000
+    },
+    {
+      "country": "AD",
+      "description": "<p>Andorra Multiprotocol</p>",
+      "designator": 213,
+      "ipv4": "143.47.34.183",
+      "ipv6": null,
+      "name": "URF213",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": "<p>P25 TG 214</p>",
+      "designator": 214,
+      "ipv4": "194.164.167.181",
+      "ipv6": null,
+      "name": "214",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": "<p>Minimalist multimode XLX reflector supporting D-STAR, DMR, M17, NXDN, P25, YSF and AllStar.&nbsp;</p>\r\n<p style=\"padding-left: 40px;\">Module B has full transcoding</p>\r\n<p style=\"padding-left: 40px;\">All other modules are mode specific</p>",
+      "designator": 217,
+      "ipv4": "71.114.76.141",
+      "ipv6": null,
+      "name": "URF217",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Bridge to the Chaverim XLX218 reflector.</p>",
+      "designator": 218,
+      "ipv4": "138.128.247.74",
+      "ipv6": null,
+      "name": "Chaverim P25 Bridge",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 219,
+      "ipv4": "44.27.17.136",
+      "ipv6": null,
+      "name": "URF219",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>WZ5TX</p>",
+      "designator": 222,
+      "ipv4": "66.228.53.254",
+      "ipv6": null,
+      "name": "WZ5TX",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 223,
+      "ipv4": "74.208.185.176",
+      "ipv6": "2607:f1c0:f099:3400::1",
+      "name": "W2GGI Reflector",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 224,
+      "ipv4": "194.164.167.181",
+      "ipv6": null,
+      "name": "P25 224",
+      "port": 41004
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 226,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": "P25 Romania YO",
+      "port": 41000
+    },
+    {
+      "country": "CH",
+      "description": "<p><strong>TG 228</strong>&nbsp; Switzerland&nbsp;</p>",
+      "designator": 228,
+      "ipv4": "46.231.204.212",
+      "ipv6": null,
+      "name": "Switzerland",
+      "port": 41000
+    },
+    {
+      "country": "CZ",
+      "description": "<p>Hobby Test</p>",
+      "designator": 230,
+      "ipv4": "80.211.223.145",
+      "ipv6": null,
+      "name": "CZ P25",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 233,
+      "ipv4": "193.237.137.199",
+      "ipv6": null,
+      "name": "P25 Reflector, Lowestoft, UK",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": "<p>Welcome.</p>\r\n<p>This is our \"test\" reflector such that we can validate any updates/tweaks before applying to our main reflector URF178.</p>\r\n<p>We welcome all to use either/both URF178 and URFBUX which are usually peered/linked.</p>",
+      "designator": 241,
+      "ipv4": "89.22.197.39",
+      "ipv6": null,
+      "name": "URFBUX",
+      "port": 41000
+    },
+    {
+      "country": "JP",
+      "description": null,
+      "designator": 245,
+      "ipv4": "153.164.33.128",
+      "ipv6": null,
+      "name": "URF245",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 247,
+      "ipv4": "84.18.237.117",
+      "ipv6": null,
+      "name": "UK RAGCHEW",
+      "port": 41000
+    },
+    {
+      "country": "UA",
+      "description": "<p>URF256 is a multimode digital voice reflector operated by Odessa Radio Link in Ukraine. Supports D-Star, DMR, YSF, M17, NXDN and P25. Part of the ORLink and PTT Voice infrastructure.</p>",
+      "designator": 255,
+      "ipv4": "178.136.97.107",
+      "ipv6": null,
+      "name": "URF256",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 256,
+      "ipv4": "45.32.172.166",
+      "ipv6": null,
+      "name": "WX4ALA",
+      "port": 41000
+    },
+    {
+      "country": "UA",
+      "description": "<p>P25 talkgroup 257 of the Ukrainian XLX257 multiprotocol reflector. It is bridged to XLX257 module A (UA National), which also links BrandMeister TG 2555, YSF 96005, D-STAR XLX257 A and the other modes of XLX257. Sysop: UW0WU. Dashboard:&nbsp;<a href=\"https://xlxd257.uw0wu.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://xlxd257.uw0wu.com/</a></p>",
+      "designator": 257,
+      "ipv4": "45.89.91.89",
+      "ipv6": null,
+      "name": "UA National - XLX257-A - BM TG2555",
+      "port": 41000
+    },
+    {
+      "country": "PL",
+      "description": "<p>Polski Reflektor P25</p>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>",
+      "designator": 260,
+      "ipv4": "80.211.195.50",
+      "ipv6": null,
+      "name": "P25 TG-260 Poland",
+      "port": 41005
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 276,
+      "ipv4": "162.81.32.76",
+      "ipv6": null,
+      "name": "Amateur Radio Network",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 278,
+      "ipv4": "44.27.138.44",
+      "ipv6": null,
+      "name": "XLX278",
+      "port": 41000
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 T&Uuml;RKİYE 286</p>",
+      "designator": 286,
+      "ipv4": "93.186.113.147",
+      "ipv6": "2a00:1d32:5b0:16a7:46a8:ac79:ad14:9c15",
+      "name": "P25 TÜRKİYE",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 301,
+      "ipv4": "44.32.9.156",
+      "ipv6": null,
+      "name": "URF301",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>WEST VIRGINIA ARA</p>\r\n<p>&nbsp;</p>",
+      "designator": 304,
+      "ipv4": "209.46.123.48",
+      "ipv6": null,
+      "name": "West Virginia ARA",
+      "port": 41004
+    },
+    {
+      "country": "AU",
+      "description": "<p>Hosted in Perth, Western Australia.</p>\r\n<p>Module A transcoded with tcd and DVStick30</p>",
+      "designator": 306,
+      "ipv4": "103.1.187.251",
+      "ipv6": null,
+      "name": "URF306",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>I am building a server that can connect many modes.&nbsp; It is currently in beta and being tested.&nbsp; Feel free to test it out and let me know what issues you find so I can fix them.</p>",
+      "designator": 312,
+      "ipv4": "44.27.44.254",
+      "ipv6": null,
+      "name": "URF312",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>QuadNet P25 Reflector</p>",
+      "designator": 320,
+      "ipv4": "3.21.215.45",
+      "ipv6": null,
+      "name": "QuadNet P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 327,
+      "ipv4": "64.177.61.233",
+      "ipv6": null,
+      "name": "URF327",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 333,
+      "ipv4": "44.27.139.150",
+      "ipv6": null,
+      "name": "W2NJR Linked Repeater System",
+      "port": 41000
+    },
+    {
+      "country": "MX",
+      "description": null,
+      "designator": 334,
+      "ipv4": "217.160.209.125",
+      "ipv6": null,
+      "name": "MEXICO",
+      "port": 41008
+    },
+    {
+      "country": "US",
+      "description": "<p>Virtual Amateur Radio Group (VARG, K8KH, VARG@gmail.com)</p>",
+      "designator": 357,
+      "ipv4": "3.215.215.169",
+      "ipv6": null,
+      "name": null,
+      "port": 41010
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 396,
+      "ipv4": "96.44.137.162",
+      "ipv6": null,
+      "name": "US-KEYWORK",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>US-Rhode Island URF</p>",
+      "designator": 400,
+      "ipv4": "68.229.91.170",
+      "ipv6": null,
+      "name": "URF401",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>N1JBC Reflector</p>",
+      "designator": 401,
+      "ipv4": "45.79.160.177",
+      "ipv6": null,
+      "name": "N1JBC Reflector (Rhode Island)",
+      "port": 41000
+    },
+    {
+      "country": "CA",
+      "description": null,
+      "designator": 405,
+      "ipv4": "66.179.209.30",
+      "ipv6": null,
+      "name": "XLX405A - TG405",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>KN6RBP Experimental Bridge</p>",
+      "designator": 418,
+      "ipv4": "47.181.192.141",
+      "ipv6": null,
+      "name": "URF418",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 419,
+      "ipv4": "38.179.42.63",
+      "ipv6": null,
+      "name": "Toledo Amateur Digital Association",
+      "port": 41000
+    },
+    {
+      "country": "CA",
+      "description": null,
+      "designator": 420,
+      "ipv4": "173.246.29.165",
+      "ipv6": null,
+      "name": "VE2SUS REF420",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Parker County Regional Radio &amp; Meshtastic Network</p>",
+      "designator": 425,
+      "ipv4": "155.138.252.204",
+      "ipv6": null,
+      "name": "URF425",
+      "port": 41000
+    },
+    {
+      "country": "CA",
+      "description": null,
+      "designator": 427,
+      "ipv4": "74.208.73.126",
+      "ipv6": null,
+      "name": null,
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 441,
+      "ipv4": "107.172.92.67",
+      "ipv6": null,
+      "name": "NC-440",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 445,
+      "ipv4": "125.253.56.168",
+      "ipv6": null,
+      "name": "SuperMag",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Multi-mode transcoded reflector - D-STAR, DMR, YSF, P25, NXDN and M17 all meet on module A.</p>",
+      "designator": 450,
+      "ipv4": "192.129.133.84",
+      "ipv6": null,
+      "name": "URF666",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 461,
+      "ipv4": "120.197.207.2",
+      "ipv6": null,
+      "name": "URFPRC",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 478,
+      "ipv4": "35.232.151.255",
+      "ipv6": null,
+      "name": "URF478",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 482,
+      "ipv4": "44.27.17.237",
+      "ipv6": null,
+      "name": "XLX482 Module B",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>DMR, YSF, NXDN and P25 modes supported and bridged together (cross-mode).</p>\n<p>YSF Default Module is \"E\" (DMR XLX 493 Module E); the WPSD Chat... bridged with DMR, YSF-00493, YSF-80364 and NXDN/P25 TG 493.</p>\n<p>And all modes are also bridged to DMR SystemX TG 493</p>",
+      "designator": 493,
+      "ipv4": "104.218.221.46",
+      "ipv6": null,
+      "name": "WPSD-VEX493",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 517,
+      "ipv4": "66.153.152.203",
+      "ipv6": null,
+      "name": "URF517",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": "<p>Lancashire P25 Reflector&nbsp;</p>",
+      "designator": 524,
+      "ipv4": "217.40.112.195",
+      "ipv6": null,
+      "name": "Lancashire Reflector",
+      "port": 41000
+    },
+    {
+      "country": "NZ",
+      "description": null,
+      "designator": 530,
+      "ipv4": "119.224.24.141",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Southwest Florida P25 Reflector (533) - Part of the SWFL-Link system sponsored by Fort Myers Amateur Radio Club.</p>",
+      "designator": 533,
+      "ipv4": "108.253.236.228",
+      "ipv6": null,
+      "name": "SW Florida P25 Reflector",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<h2>Georgia 900 P25 Backup Reflector</h2>\r\n<h4>This TG serves as a backup for 555. Repeaters are not normally connected to 554 unless 555 is out-of-service. Please feel free to use it when 555 is busy.</h4>\r\n<p>&nbsp;</p>",
+      "designator": 554,
+      "ipv4": "74.208.38.36",
+      "ipv6": null,
+      "name": "Georgia900 Secondary Reflector",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": "<h2>Georgia 900 P25 Reflector</h2>\r\n<p>Home of the Conyers 927.1125, McDonough 927.1375, 442.125, 444.875, 146.715, Newborn 927.7375, and the Covington 444.8 repeaters.</p>\r\n<p>&nbsp;</p>",
+      "designator": 555,
+      "ipv4": "209.46.123.48",
+      "ipv6": null,
+      "name": "Georgia900 Primary Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Sponsored by Ad Astra ARC for AFCOM</p>",
+      "designator": 556,
+      "ipv4": "107.191.55.36",
+      "ipv6": null,
+      "name": "ARFCOM",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p><strong>WORLD WIDE MULTIMODE&nbsp; THIS REFLECTOR CROSS MODES TO TG 310 ON THE FB DMR SERVER AS WELL AS WIRESX REFLECTOR YSF08005 CREATING A MULTIMODE CONNECTION TO THE WORLD.</strong></p>",
+      "designator": 609,
+      "ipv4": "67.205.135.215",
+      "ipv6": null,
+      "name": "AREA-609 Serving SNJ and MultiMode World Wide",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>HRCC Link is a system of linked DV modes created for the<br>Ham Radio Crash Course community.</p>",
+      "designator": 621,
+      "ipv4": "15.218.44.59",
+      "ipv6": null,
+      "name": "URF621",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>https://n2fed.net</p>",
+      "designator": 654,
+      "ipv4": "45.79.175.220",
+      "ipv6": null,
+      "name": "N2FED",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>KK6RQ TAC-2</p>",
+      "designator": 665,
+      "ipv4": "173.26.24.213",
+      "ipv6": null,
+      "name": null,
+      "port": 41001
+    },
+    {
+      "country": "BR",
+      "description": null,
+      "designator": 666,
+      "ipv4": "179.210.38.33",
+      "ipv6": "2804:14d:5cdf:54c7:959:b0cd:2da0:51c3",
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "CA",
+      "description": "<p>Welcome to the VA3ODC Multi-Protocol Repeater System.&nbsp;</p>",
+      "designator": 690,
+      "ipv4": "158.69.220.175",
+      "ipv6": "2607:5300:205:200::a842",
+      "name": "VA3ODC - P25 Network",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 693,
+      "ipv4": "44.27.131.126",
+      "ipv6": null,
+      "name": "QQ-NET",
+      "port": 41000
+    },
+    {
+      "country": "NL",
+      "description": "<p>Experimental Reflector of PD3RFR</p>",
+      "designator": 700,
+      "ipv4": "217.122.135.52",
+      "ipv6": null,
+      "name": "URF700",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Rural Minnesota 707 Talkgroup</p>\r\n<p>Linked to YSF, NXDN, DMR (TGIF)</p>",
+      "designator": 707,
+      "ipv4": "208.107.151.85",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "AR",
+      "description": null,
+      "designator": 708,
+      "ipv4": "217.160.209.125",
+      "ipv6": null,
+      "name": "HONDURAS",
+      "port": 41007
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 718,
+      "ipv4": "66.45.238.67",
+      "ipv6": null,
+      "name": "URF718",
+      "port": 41000
+    },
+    {
+      "country": "AR",
+      "description": null,
+      "designator": 722,
+      "ipv4": "217.160.209.125",
+      "ipv6": null,
+      "name": "ARGENTINA",
+      "port": 41006
+    },
+    {
+      "country": "BR",
+      "description": null,
+      "designator": 724,
+      "ipv4": "189.90.244.29",
+      "ipv6": null,
+      "name": "TG Brazil",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Linked to XLX732 - Module A</p>\r\n<p>&nbsp;</p>",
+      "designator": 732,
+      "ipv4": "143.244.190.113",
+      "ipv6": null,
+      "name": "Octane Network P25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>DVMproject2P25 by KN6TYF</p>",
+      "designator": 747,
+      "ipv4": "108.64.76.86",
+      "ipv6": null,
+      "name": null,
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>URF760</p>\r\n<p>With a <strong>Halo Halo Network</strong>, it celebrates diversity and connection, mixing voices and cultures like the famous Filipino dessert: colorful, layered, and always refreshing. Add in the <strong>XPR Pinoy spirit</strong>, and you get a reflector that&rsquo;s proudly community‑driven, welcoming operators worldwide while keeping a strong Pinoy identity at its core.</p>\r\n<p><strong>In short:</strong> URF isn&rsquo;t just about linking modes&mdash;it&rsquo;s about linking people, networks, and cultures into one vibrant digital space.</p>",
+      "designator": 760,
+      "ipv4": "47.6.86.199",
+      "ipv6": null,
+      "name": "URF760",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>777 &nbsp;primary Talk Group for the southern region of WV Bluestone Amature Radio. As dangerous as the currents on the New River 443.900<br><br></p>\r\n<p>this talkgroup is associated wth the Georgia900 network&nbsp;</p>",
+      "designator": 777,
+      "ipv4": "209.46.123.48",
+      "ipv6": null,
+      "name": "WV Almost Heaven BLUESTONE ARC",
+      "port": 41005
+    },
+    {
+      "country": "US",
+      "description": "<p>W4END multimode bridge - linked to TGIF TG 35749, AllStar 481550 and NXDN/P25 805</p>",
+      "designator": 805,
+      "ipv4": "173.17.194.7",
+      "ipv6": null,
+      "name": "W4END 805",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Part of the NC VA Fusion Network www.ncvafusion.org</p>",
+      "designator": 822,
+      "ipv4": "74.207.225.34",
+      "ipv6": null,
+      "name": "NC VA Fusion P25",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": "<p>One of the 2 core reflectors on the UK NWMG multimode digital voice network.</p>",
+      "designator": 825,
+      "ipv4": "82.68.53.241",
+      "ipv6": null,
+      "name": "URFLAN",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>URF847 is a universal, multi-protocol digital voice reflector that supports D-Star protocols (DPlus, DCS, DExtra and G3), DMR protocols (MMDVMHost, DMR+ and NXDN), M17, P25 (using IMBE) and YSF.<br>&nbsp;<br>DCS847 A<br>REF847 A<br>XLX847 A<br>XRF847 A<br>&nbsp;<br>M17-847<br>NXDN TG 847<br>P25 TG 847<br>TGIF 30847<br>YSF 00847<br>&nbsp;<br>https://chandlerhams.org/reflector<br>&nbsp;<br>Chandler Ham Radio Club (N7CHN)</p>",
+      "designator": 847,
+      "ipv4": "98.171.104.209",
+      "ipv6": null,
+      "name": "URF847",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 850,
+      "ipv4": "98.28.196.189",
+      "ipv6": null,
+      "name": "US-HAMLINK",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Modules in use (no transcoding):<br><br>A - DMR MAIN *<br>B - DMR TAC-1<br>C - DMR TAC-2<br>D - NXDN MAIN<br>E - P25 MAIN **<br><br>* Also linked fulltime to TGIF talkgroup 865<br>** Currently experimenting with patching to my DVM core, available for use otherwise</p>",
+      "designator": 865,
+      "ipv4": "44.27.26.34",
+      "ipv6": null,
+      "name": "URF865",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 899,
+      "ipv4": "208.87.131.165",
+      "ipv6": null,
+      "name": "North Carolina",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>NEAR900 New England Amateur Radio 900 MHz Repeater P25 Network. http://near900.com</p>",
+      "designator": 900,
+      "ipv4": "72.74.147.43",
+      "ipv6": null,
+      "name": "NEAR900 New England Amateur Radio 900 MHz P25 Net",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 909,
+      "ipv4": "44.32.128.17",
+      "ipv6": null,
+      "name": "XLX909 P25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Washington DC - Virginia - Maryland</p>",
+      "designator": 910,
+      "ipv4": "138.128.241.3",
+      "ipv6": null,
+      "name": "DC - MD -VA XLX910D",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 914,
+      "ipv4": "194.164.167.181",
+      "ipv6": null,
+      "name": "P25 HISPANO",
+      "port": 41001
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 918,
+      "ipv4": "44.32.128.14",
+      "ipv6": "2606:4700:3032::ac43:9b9b",
+      "name": "XLX918 P25",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 921,
+      "ipv4": "57.128.190.202",
+      "ipv6": null,
+      "name": "CumbriaCQ.com",
+      "port": 41000
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 925,
+      "ipv4": "116.203.56.12",
+      "ipv6": null,
+      "name": null,
+      "port": 41009
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 926,
+      "ipv4": "185.26.243.94",
+      "ipv6": null,
+      "name": "URF925",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>N6LKA SoCal Reflector</p>\r\n<p>This reflector is used to connect the N6LKA and AD5MT repeaters for each mode. Others are welcome to connect to this reflector.</p>",
+      "designator": 936,
+      "ipv4": "149.248.9.150",
+      "ipv6": null,
+      "name": "URFLKA",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 942,
+      "ipv4": "18.170.163.13",
+      "ipv6": "2a05:d01c:188:4e00:75ee:eaf7:f32f:9e16",
+      "name": "XLX942",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 951,
+      "ipv4": "108.61.206.156",
+      "ipv6": null,
+      "name": "IEARG KE6UPI",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>NorCal Gray P-25</p>",
+      "designator": 960,
+      "ipv4": "162.248.93.159",
+      "ipv6": null,
+      "name": "NorCal Gray Channel",
+      "port": 41000
+    },
+    {
+      "country": "GR",
+      "description": "<h5>What is \"Aether Hellas\"?</h5>\r\n<p>In Greek Mythology,&nbsp;<strong>Aether</strong>&nbsp;was the personification of the upper air breathed by the Gods. In early physics, it was believed to be the medium that fills the universe, allowing waves to propagate through space.<br><br>For us,&nbsp;<strong>Aether Hellas</strong> represents the \"invisible web\" that connects Greece to the world. It is our digital gateway that transforms the air into communication, bridging the distances between Rhodes, Thessaly, and Central Greece, uniting people and technology under a shared amateur radio vision.</p>",
+      "designator": 1005,
+      "ipv4": "157.173.36.81",
+      "ipv6": null,
+      "name": "AETHER HELLAS P25 - 1005 REFLECTOR",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>ARERT is Amature Radio Ermegency Response Teams (Around the world)</p>\r\n<p>This is for mostly weather related chat.&nbsp; Hurricane and other weather nets are on here.</p>\r\n<p>It is crosslinked to the following systems:</p>\r\n<p>Allstar Node: 273660</p>\r\n<p>Echolink Node: 902723 (ARERT conference Server)</p>\r\n<p>DMR TG: 1008 (on IPSC2.mntrbo.net)</p>\r\n<p>DMR Reflector: 4502 (On all DMRPlus IPSC2 servers)</p>",
+      "designator": 1008,
+      "ipv4": "44.27.44.254",
+      "ipv6": null,
+      "name": "ARERT - Weather Related Chat",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>RF Revolution REVNET</p>",
+      "designator": 1016,
+      "ipv4": "103.142.159.46",
+      "ipv6": null,
+      "name": "URF308",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 1017,
+      "ipv4": "112.213.34.65",
+      "ipv6": null,
+      "name": "SFARG Australian Portal",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 1300,
+      "ipv4": "69.133.100.253",
+      "ipv6": null,
+      "name": "Stooges",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>Central Wisconsin Digital Network</p>\r\n<p>Call - TG 4001 | DG-ID 10 | P25 TG 131 | NXDN TG 131</p>\r\n<p>Tac 1 - TG 4002 | DG-ID 11 | P25 TG 1311 | NXDN TG 1311</p>\r\n<p>Tac 2 - TG 4003 | DG-ID 12 | P25 TG 1312 | NXDN TG 1312&nbsp;</p>\r\n<p>&nbsp;</p>",
+      "designator": 1311,
+      "ipv4": "68.115.14.213",
+      "ipv6": null,
+      "name": "CenWis Tac 1",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>Central Wisconsin Digital Network</p>\r\n<p>Call - TG 4001 | DG-ID 10 | P25 TG 131 | NXDN TG 131</p>\r\n<p>Tac 1 - TG 4002 | DG-ID 11 | P25 TG 1311 | NXDN TG 1311</p>\r\n<p>Tac 2 - TG 4003 | DG-ID 12 | P25 TG 1312 | NXDN TG 1312&nbsp;</p>\r\n<p>&nbsp;</p>",
+      "designator": 1312,
+      "ipv4": "68.115.14.213",
+      "ipv6": null,
+      "name": "CenWis Tac 2",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": "<p>This is a experimental node.&nbsp; Never know what may be bridged to this node.&nbsp;&nbsp;</p>\r\n<p>Just used for testing.</p>",
+      "designator": 1361,
+      "ipv4": "149.154.51.234",
+      "ipv6": null,
+      "name": "MN RADIO Network Testing Node",
+      "port": 41002
+    },
+    {
+      "country": "TR",
+      "description": null,
+      "designator": 1453,
+      "ipv4": "141.144.206.211",
+      "ipv6": null,
+      "name": "URFTRK",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 1523,
+      "ipv4": "44.27.138.102",
+      "ipv6": null,
+      "name": "URF276",
+      "port": 41000
+    },
+    {
+      "country": "TR",
+      "description": "Turkiye 1923",
+      "designator": 1923,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Turkiye 1923",
+      "port": 41123
+    },
+    {
+      "country": "NL",
+      "description": "<p>2044 / P25 NL-Oost Reflector</p>",
+      "designator": 2044,
+      "ipv4": "51.83.46.75",
+      "ipv6": null,
+      "name": "P25 NL-Oost Reflector",
+      "port": 41000
+    },
+    {
+      "country": "BE",
+      "description": null,
+      "designator": 2061,
+      "ipv4": "57.131.159.97",
+      "ipv6": null,
+      "name": "VEX-BEL-P25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Cambria County Multi Mode Hub</p>\r\n<p>&nbsp;</p>\r\n<p>Currently linked to:</p>\r\n<p>Allstar - 2121</p>\r\n<p>DMR - 3142113</p>\r\n<p>P25 - 2121</p>\r\n<p>YSF - 02121</p>\r\n<p>NXDN - 2121</p>\r\n<p>Echolink - NW3F-R<br><br><br>More info - http://108.174.58.66/</p>",
+      "designator": 2121,
+      "ipv4": "44.27.136.61",
+      "ipv6": null,
+      "name": "2121 Cambria County Multi-Mode Hub",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 2140,
+      "ipv4": "217.160.209.125",
+      "ipv6": null,
+      "name": "Multiprotocoll",
+      "port": 41005
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 2147,
+      "ipv4": "217.160.209.125",
+      "ipv6": null,
+      "name": "TG2147",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": "<p>Northern Michigan Linked Repeater Network URF reflector!</p>",
+      "designator": 2272,
+      "ipv4": "44.15.7.5",
+      "ipv6": null,
+      "name": "URFD7A",
+      "port": 41000
+    },
+    {
+      "country": "CH",
+      "description": "<p><strong>TG 2284</strong>&nbsp; Basel, Switzerland</p>",
+      "designator": 2284,
+      "ipv4": "185.46.59.247",
+      "ipv6": null,
+      "name": "Basel, Switzerland",
+      "port": 41000
+    },
+    {
+      "country": "CZ",
+      "description": "<p>Multimode reflector by OK2USB. Module B: all modes, transcoded (D-Star, DMR, YSF, NXDN, P25, M17). Module D: D-Star. Module M: DMR TG 4013 + YSF DG-ID 22. Module Z: echo test.</p>",
+      "designator": 2302,
+      "ipv4": "185.33.145.102",
+      "ipv6": null,
+      "name": "URF144",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 2350,
+      "ipv4": "81.136.218.49",
+      "ipv6": null,
+      "name": "ChatterBOX 2350",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 2416,
+      "ipv4": "44.15.7.19",
+      "ipv6": null,
+      "name": "D7AUXCOM",
+      "port": 41000
+    },
+    {
+      "country": "RU",
+      "description": null,
+      "designator": 2567,
+      "ipv4": "92.241.103.46",
+      "ipv6": null,
+      "name": "Smolensk Obl. P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "PL",
+      "description": "<p>URF Multimode reflector GRM [Grodzisk Mazowiecki]</p>",
+      "designator": 2605,
+      "ipv4": "83.238.162.244",
+      "ipv6": null,
+      "name": "URFGRM",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 2700,
+      "ipv4": "23.95.170.178",
+      "ipv6": null,
+      "name": "2700nxdn.ddns.net",
+      "port": 41000
+    },
+    {
+      "country": "CA",
+      "description": null,
+      "designator": 3026,
+      "ipv4": "44.184.136.20",
+      "ipv6": null,
+      "name": "Alberta P25 3026",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3115,
+      "ipv4": "71.114.76.141",
+      "ipv6": null,
+      "name": "AlohaNet P25 Bridge",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3118,
+      "ipv4": "44.27.35.194",
+      "ipv6": null,
+      "name": "URFALD",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>PennLink Group Pennsylvania wide P25 (not Transcoded)</p>",
+      "designator": 3142,
+      "ipv4": "3.215.215.169",
+      "ipv6": null,
+      "name": null,
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3146,
+      "ipv4": "216.16.42.87",
+      "ipv6": null,
+      "name": "South Dakota",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3149,
+      "ipv4": "166.70.96.67",
+      "ipv6": null,
+      "name": "Utah DRN P25 Standalone",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3155,
+      "ipv4": "13.58.128.112",
+      "ipv6": null,
+      "name": null,
+      "port": 41010
+    },
+    {
+      "country": "US",
+      "description": "<p>UPNS SW<br>ALL UPNS AFFILIATED REPEATERS FALLBACK HERE</p>",
+      "designator": 3159,
+      "ipv4": "44.27.139.172",
+      "ipv6": null,
+      "name": "UPNS SW",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3166,
+      "ipv4": "44.15.64.11",
+      "ipv6": null,
+      "name": "DVSwitch P25 Reflector",
+      "port": 43166
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3175,
+      "ipv4": "144.202.37.96",
+      "ipv6": null,
+      "name": "The Fog Multimode  XLX073",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3241,
+      "ipv4": "192.253.246.39",
+      "ipv6": null,
+      "name": "URF324",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3333,
+      "ipv4": "44.27.139.151",
+      "ipv6": null,
+      "name": "W2NJR Linked Repeater System",
+      "port": 41000
+    },
+    {
+      "country": "MX",
+      "description": "<p>P25-XE1JMB</p>",
+      "designator": 3341,
+      "ipv4": "89.117.61.236",
+      "ipv6": null,
+      "name": "P25-XE1JMB",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Dr.Parrot is everywhere</p>",
+      "designator": 3690,
+      "ipv4": "216.225.197.186",
+      "ipv6": null,
+      "name": "P25 Dr.Parrots Office",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 REFLECTOR FOR ALL TO USE with Dashboard</p>",
+      "designator": 4016,
+      "ipv4": "24.104.209.133",
+      "ipv6": null,
+      "name": "P25 REFLECTOR",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Covers the Denver Metero area.&nbsp; Contact information:&nbsp; n0oba1@comcast.net</p>",
+      "designator": 4487,
+      "ipv4": "24.9.218.8",
+      "ipv6": null,
+      "name": "448.700 Repeater Aurora, Denver CO",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Covers the Denver Metero area.&nbsp; Ocassionally switches frequency over to 147.075 for Palmer Lake Peoblo coverage by request.&nbsp;</p>\r\n<p>Contact information:&nbsp; n0oba1@comcast.net</p>",
+      "designator": 4519,
+      "ipv4": "24.9.218.8",
+      "ipv6": null,
+      "name": "145.190 P25 Aurora Denver CO",
+      "port": 41005
+    },
+    {
+      "country": "US",
+      "description": "<p>KK7GKG Developmental System</p>\r\n<p>Managed by KK7GKG</p>",
+      "designator": 5031,
+      "ipv4": "205.121.52.125",
+      "ipv6": null,
+      "name": "KK7GKG ASL Bridge 2",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p><strong>VK5 Sth. Aust. Hub</strong><br><strong>M17: </strong>434 C, <strong>ASL</strong>: 572983, <strong>YSF</strong>: 05055 (AU-VK5-DVAU5055), <strong>NXDN</strong>: 5055, bridged to DVAU DMR 5055</p>",
+      "designator": 5055,
+      "ipv4": "45.124.54.132",
+      "ipv6": "2404:9400:3:0:216:3eff:fee4:96ee",
+      "name": "Australia - SA",
+      "port": 41002
+    },
+    {
+      "country": "CA",
+      "description": null,
+      "designator": 5519,
+      "ipv4": "99.236.132.17",
+      "ipv6": null,
+      "name": "URF519",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>MCRC P25 Chat reflector operated by K3EEF for MCRC members.</p>\r\n<p>https://mcrcsocal.com/</p>",
+      "designator": 5945,
+      "ipv4": "172.236.233.92",
+      "ipv6": "2a01:7e03::2000:d8ff:fe2a:a996",
+      "name": "MCRC P25 Chat",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 6101,
+      "ipv4": "44.31.241.76",
+      "ipv6": null,
+      "name": "EMF Bridge",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>This Reflector offers a connection to Brandmeister DMR on Module A. &nbsp;For more information see https://info.pennlinkgroup.com</p>",
+      "designator": 6381,
+      "ipv4": "70.44.20.24",
+      "ipv6": null,
+      "name": "URF045",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>URF645 is a full service, trancoded URF Cloud based Reflector</p>",
+      "designator": 6382,
+      "ipv4": "34.196.134.215",
+      "ipv6": "2600:1f18:174c:3f00:22bc:de7b:fa3d:1690",
+      "name": "URF645",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 6453,
+      "ipv4": "98.34.111.114",
+      "ipv6": "2600:1008:a030:5d35:be24:11ff:fe09:9c4b",
+      "name": "MIKE-LINK",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Cross-mode hub: P25 TG 6487 bridged to TGIF DMR 6487, AllStar 60568, and EchoLink 219957 (KQ4CCM-L). Live monitor: http://ragchew-p25.duckdns.org:8077/ &mdash; all licensed operators welcome.</p>",
+      "designator": 6487,
+      "ipv4": "76.49.176.102",
+      "ipv6": null,
+      "name": "RagChew P25 Hub",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Netoholics Network P25 reflector, Talkgroup 6749, connected to AllStarLink node 674982.</p>",
+      "designator": 6749,
+      "ipv4": "44.30.157.21",
+      "ipv6": null,
+      "name": "Netoholics Network",
+      "port": 51000
+    },
+    {
+      "country": "US",
+      "description": "<p>This reflector is attached to P25 Repeaters in Darke and Mercer Counties in Ohio, and Jay County Indiana.</p>\r\n<p>443.6875 (293) TG1 W8FLH/R in Greenville, Ohio<br>444.6875 (2A3) TG1 KB8SCR/R in Ft Recovery, Ohio<br>444.8125 (2A3) TG1 KB8SCR/R in Portland, Indiana</p>",
+      "designator": 6875,
+      "ipv4": "172.245.79.131",
+      "ipv6": null,
+      "name": "W8FLH-KB8SCR Link",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 6942,
+      "ipv4": "216.82.35.115",
+      "ipv6": null,
+      "name": "N0VRS Digital Voice Network",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Boston 700 P25 Reflector</p>",
+      "designator": 7000,
+      "ipv4": "173.255.230.83",
+      "ipv6": null,
+      "name": "Boston 700 P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Colarado Springs, Monument, Denver, Aurora primary coverage as well as Southern coverage as far east as Pueblo and as far North as Cheyenne.&nbsp; Eastern coverage to Limon.</p>",
+      "designator": 7075,
+      "ipv4": "24.9.218.8",
+      "ipv6": null,
+      "name": "147.075 Repeater in Monument, Denver, Aurora CO",
+      "port": 41006
+    },
+    {
+      "country": "PA",
+      "description": null,
+      "designator": 7144,
+      "ipv4": "190.140.37.105",
+      "ipv6": null,
+      "name": "Chiriqui Link Panama",
+      "port": 41000
+    },
+    {
+      "country": "PA",
+      "description": null,
+      "designator": 7145,
+      "ipv4": "66.154.126.141",
+      "ipv6": null,
+      "name": "GREMPA",
+      "port": 41000
+    },
+    {
+      "country": "PA",
+      "description": null,
+      "designator": 7146,
+      "ipv4": "149.56.98.154",
+      "ipv6": null,
+      "name": "UPRA",
+      "port": 41000
+    },
+    {
+      "country": "AR",
+      "description": "<p>\"Reflector experimental de Bell Ville, C&oacute;rdoba, ARGENTINA. Laboratorio abierto sin fines de lucro para pruebas de equipos, ajustes y QSOs. &iexcl;Todos los colegas son bienvenidos a utilizar y experimentar en el sistema!\"</p>",
+      "designator": 7221,
+      "ipv4": "200.126.190.107",
+      "ipv6": null,
+      "name": "URFARG",
+      "port": 41000
+    },
+    {
+      "country": "AR",
+      "description": null,
+      "designator": 7223,
+      "ipv4": "190.220.173.30",
+      "ipv6": null,
+      "name": "Argentina Network",
+      "port": 41000
+    },
+    {
+      "country": "BR",
+      "description": "<p>Refletor P25 conectado ao servidor DMR MASTER-SUL com transcodifica&ccedil;&atilde;o bidirecional simult&acirc;nea para YSF, NXDN e DMR.</p>",
+      "designator": 7240,
+      "ipv4": "191.252.191.246",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "BR",
+      "description": "<p>SAO PAULO</p>",
+      "designator": 7244,
+      "ipv4": "193.202.85.87",
+      "ipv6": null,
+      "name": "SAO PAULO",
+      "port": 41000
+    },
+    {
+      "country": "BR",
+      "description": "<p>* 7245 Multiprotocolo&nbsp;</p>",
+      "designator": 7245,
+      "ipv4": "155.117.46.188",
+      "ipv6": null,
+      "name": "7245 Brazil - Multiprotocolo",
+      "port": 41000
+    },
+    {
+      "country": "UY",
+      "description": "<p>Uruguay-Link P25 reflector for amateur radio operators in Uruguay. Operated by CX4AE. TG 7487. UDP port 41000.</p>",
+      "designator": 7487,
+      "ipv4": "117.55.234.131",
+      "ipv6": null,
+      "name": "Uruguay-Link P25",
+      "port": 41000
+    },
+    {
+      "country": "UY",
+      "description": null,
+      "designator": 7489,
+      "ipv4": "198.245.55.26",
+      "ipv6": null,
+      "name": "Uruguay.Net",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 7573,
+      "ipv4": "45.76.71.61",
+      "ipv6": null,
+      "name": "docksea",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Welcome! This is a public North Carolina hangout. We may periodically crosslink to other digital voice systems for interoperability.&nbsp; Please leave a brief pause between transmissions when linked so audio can pass cleanly. Currently linked to the TGIF (7620) CrossLink Talk Group.</p>",
+      "designator": 7620,
+      "ipv4": "71.217.33.217",
+      "ipv6": null,
+      "name": "NC CrossLink",
+      "port": 41000
+    },
+    {
+      "country": "RU",
+      "description": "<p>P25+P25TRS+YSF(<span style=\"text-decoration: underline;\"><strong>VW</strong></span>)+ZELLO&nbsp;</p>",
+      "designator": 7701,
+      "ipv4": "176.109.101.61",
+      "ipv6": null,
+      "name": "RU_RoIP DV",
+      "port": 41000
+    },
+    {
+      "country": "RU",
+      "description": "<p>&nbsp;P25+P25TRS+YSF(<span style=\"text-decoration: underline;\"><strong>VW</strong></span>)+ZELLO+ANALOG&nbsp;</p>",
+      "designator": 7702,
+      "ipv4": "176.109.101.61",
+      "ipv6": null,
+      "name": "RU_RoIP MIX",
+      "port": 41001
+    },
+    {
+      "country": "RU",
+      "description": "<p>&nbsp;P25+P25TRS+YSF(<span style=\"text-decoration: underline;\"><strong>VW</strong></span>)+ZELLO+ANALOG+PATCH&nbsp;</p>",
+      "designator": 7703,
+      "ipv4": "176.109.101.61",
+      "ipv6": null,
+      "name": "RU_RoIP AUX",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 7770,
+      "ipv4": "69.53.72.24",
+      "ipv6": null,
+      "name": "JesusSaves",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 8206,
+      "ipv4": "114.254.151.47",
+      "ipv6": "2408:8207:b438:db20:211:32ff:fe66:217a",
+      "name": "ham p25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Houston Multi-Mode Reflector</p>",
+      "designator": 8207,
+      "ipv4": "64.177.225.0",
+      "ipv6": null,
+      "name": "URFHOU",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 8208,
+      "ipv4": "47.105.33.47",
+      "ipv6": null,
+      "name": "HAM China P25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Under development and <strong>not </strong>in production at this time.&nbsp;&nbsp;</p>",
+      "designator": 8573,
+      "ipv4": "44.27.35.195",
+      "ipv6": null,
+      "name": "URFSEM",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 8610,
+      "ipv4": "199.66.149.2",
+      "ipv6": null,
+      "name": "CRHRC-TX",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 9050,
+      "ipv4": "74.196.158.133",
+      "ipv6": null,
+      "name": "W2ECR - East Coast Reflector",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 9101,
+      "ipv4": "150.107.73.56",
+      "ipv6": null,
+      "name": "VK2ADF Main",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 9102,
+      "ipv4": "150.107.73.56",
+      "ipv6": null,
+      "name": "VK2ADF Training 1",
+      "port": 41001
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 9103,
+      "ipv4": "150.107.73.56",
+      "ipv6": null,
+      "name": "VK2ADF Training 2",
+      "port": 41002
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 9104,
+      "ipv4": "150.107.73.56",
+      "ipv6": null,
+      "name": "VK2ADF Exercise",
+      "port": 41003
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 9105,
+      "ipv4": "150.107.73.56",
+      "ipv6": null,
+      "name": "VK2ADF Special",
+      "port": 41004
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 9106,
+      "ipv4": "150.107.73.56",
+      "ipv6": null,
+      "name": "VK2ADF Public Interop",
+      "port": 41005
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 9140,
+      "ipv4": "47.156.49.62",
+      "ipv6": null,
+      "name": "ARCA",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>M17 Project - M17-M17 C Reflector bridge</p>",
+      "designator": 9517,
+      "ipv4": "112.213.34.65",
+      "ipv6": null,
+      "name": null,
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 9564,
+      "ipv4": "155.138.208.22",
+      "ipv6": null,
+      "name": "NY1US Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<h2>Eastern-MI-Link multi-mode network.&nbsp; See urf106.com for details.</h2>",
+      "designator": 9846,
+      "ipv4": "24.127.204.177",
+      "ipv6": null,
+      "name": "URF106",
+      "port": 41001
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 10100,
+      "ipv4": "85.119.83.102",
+      "ipv6": null,
+      "name": "World Wide",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": "<p>Connects to a popular multimode network&nbsp;</p>",
+      "designator": 10120,
+      "ipv4": "81.150.10.62",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 North America</p>",
+      "designator": 10200,
+      "ipv4": "44.15.64.11",
+      "ipv6": null,
+      "name": "P25 North America",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 NA TAC 1</p>",
+      "designator": 10201,
+      "ipv4": "44.15.64.11",
+      "ipv6": null,
+      "name": "P25 NA TAC 1",
+      "port": 41010
+    },
+    {
+      "country": "US",
+      "description": "<p>TAC 10202&nbsp;<strong>P25 - K5HDM - Austin, TX</strong></p>",
+      "designator": 10202,
+      "ipv4": "99.71.64.255",
+      "ipv6": null,
+      "name": "K5HDM TAC 10202 Austin",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 10207,
+      "ipv4": "72.211.220.223",
+      "ipv6": null,
+      "name": "Southwest P25",
+      "port": 41001
+    },
+    {
+      "country": "FR",
+      "description": null,
+      "designator": 10208,
+      "ipv4": "82.64.201.234",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 10209,
+      "ipv4": "69.146.26.4",
+      "ipv6": null,
+      "name": "Fun Machine Linked Repeater System",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 10216,
+      "ipv4": "172.234.217.149",
+      "ipv6": null,
+      "name": "216 Cleveland",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>N6OCS</p>",
+      "designator": 10253,
+      "ipv4": "149.248.19.173",
+      "ipv6": null,
+      "name": "N6OCS",
+      "port": 41000
+    },
+    {
+      "country": "PL",
+      "description": "<p>&nbsp;</p>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>",
+      "designator": 10260,
+      "ipv4": "185.174.14.75",
+      "ipv6": null,
+      "name": "P25 TG-10260 Poland",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 10294,
+      "ipv4": "204.113.75.30",
+      "ipv6": null,
+      "name": "SkyHubLink System",
+      "port": 41000
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 10300,
+      "ipv4": "176.9.1.168",
+      "ipv6": null,
+      "name": "Europe",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 10301,
+      "ipv4": "84.127.123.185",
+      "ipv6": null,
+      "name": "P25 ESPAÑA",
+      "port": 41000
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 10320,
+      "ipv4": "137.226.79.122",
+      "ipv6": null,
+      "name": "Germany Internet",
+      "port": 41000
+    },
+    {
+      "country": "DE",
+      "description": "<p>Digital Voice Multimode Bridge to Pegasus1 (Pegasus Prime) via P25</p>\r\n<p>For more infos see at projekt-pegasus.net&nbsp;</p>\r\n<p>&nbsp;</p>",
+      "designator": 10328,
+      "ipv4": "5.9.59.26",
+      "ipv6": null,
+      "name": "DE-Pegasus-P25",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 10350,
+      "ipv4": "86.176.151.40",
+      "ipv6": null,
+      "name": "WARC",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 10363,
+      "ipv4": "51.83.98.154",
+      "ipv6": null,
+      "name": "REM-ESP P25Reflector",
+      "port": 41001
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 10365,
+      "ipv4": "62.171.178.202",
+      "ipv6": null,
+      "name": "ADER P25Reflector",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>10400 Pacific P25</p>",
+      "designator": 10400,
+      "ipv4": "103.1.185.223",
+      "ipv6": null,
+      "name": "Pacific p25 TG 10400",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>P25 Pacific Tac1 TG 10401</p>",
+      "designator": 10401,
+      "ipv4": "103.1.185.223",
+      "ipv6": null,
+      "name": "Pacific TG 10401",
+      "port": 41010
+    },
+    {
+      "country": "CN",
+      "description": "<p>Linked to BM TG46001</p>",
+      "designator": 10402,
+      "ipv4": "47.104.177.248",
+      "ipv6": null,
+      "name": "P25REF-10402",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": "<p>The next-generation of P25 reflector crosslinked to china talkgroups with best voice quality</p>",
+      "designator": 10403,
+      "ipv4": "123.56.185.242",
+      "ipv6": null,
+      "name": "CN-DRCC-P25NG-BJ",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>BAYSIDE CHAT MULTIMODE REFLECTOR for bdars.org.au sponsored by Martin - VK4MCU</p>",
+      "designator": 10404,
+      "ipv4": "150.107.73.51",
+      "ipv6": null,
+      "name": "BAYSIDE CHAT MULTIMODE REFLECTOR",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 10409,
+      "ipv4": "120.46.33.214",
+      "ipv6": null,
+      "name": "BI1LLM P25 bridge to 46001",
+      "port": 41000
+    },
+    {
+      "country": "TW",
+      "description": "<p>10411 P25 bridged to DMR TG-46601, hosted by VR2YEP.</p>",
+      "designator": 10411,
+      "ipv4": "219.78.59.38",
+      "ipv6": "2404:c805:65b1:7300::3",
+      "name": "P25 Reflector bridged to DMR TG 46601",
+      "port": 41000
+    },
+    {
+      "country": "DE",
+      "description": "<p><strong>DL-Nordwest Multigateway</strong></p>\r\n<p>DMR: BM TG26429, IPSC2 TG8421 (DMR-DL, DL-Rptr, DL-Hotspot, Ham-Cloud)<br>YSF: 54919, 26200 DG-ID 79<br>YCS: 262, DG-ID 79<br>Wires-X: 27741<br>D-Star: DCS421DL, XLX421DL<br>NXDN: TG20421<br>P25: TG10421<br>M17: URF421 D<br>Peanut: YSF-DLNW</p>\r\n<p>&nbsp;</p>\r\n<p>Sysops: Bernd DK5BS, Stephan 9V1LH/DG1BGS<br><em>for more information visit dl-nordwest.com</em></p>",
+      "designator": 10421,
+      "ipv4": "152.53.85.93",
+      "ipv6": null,
+      "name": "dl-nordwest.com",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>K8LRC Pioneer, OH &mdash; AllStar 1930 / hub 42121</p>",
+      "designator": 10428,
+      "ipv4": "155.138.217.111",
+      "ipv6": null,
+      "name": "P25-LRC",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": "<p>Fireside Chat Reflector. LinAn, China, CN.</p>",
+      "designator": 10473,
+      "ipv4": "115.205.49.87",
+      "ipv6": null,
+      "name": "Fireside Chat Reflector",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 10512,
+      "ipv4": "218.79.254.55",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>10700 Experimental P25 Reflector</p>",
+      "designator": 10700,
+      "ipv4": "159.196.34.242",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Texas P25 Reflector</p>",
+      "designator": 10888,
+      "ipv4": "136.49.203.222",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 10901,
+      "ipv4": "75.145.198.42",
+      "ipv6": null,
+      "name": "Ki4eki",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>DVSwitch test</p>",
+      "designator": 10902,
+      "ipv4": "45.42.215.8",
+      "ipv6": "2606:4700:3030::ac43:9065",
+      "name": "URF902",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>K&Oslash;CKS URF All-Mode Reflector</p>",
+      "designator": 10969,
+      "ipv4": "72.133.49.122",
+      "ipv6": null,
+      "name": "URF969",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 Group radio electronics and developement.</p>",
+      "designator": 11053,
+      "ipv4": "149.28.70.28",
+      "ipv6": null,
+      "name": "W6APX P25 Group",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>KK6RQ P25 Reflector</p>",
+      "designator": 11069,
+      "ipv4": "173.26.24.213",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "TR",
+      "description": null,
+      "designator": 11200,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "URFTUR",
+      "port": 42952
+    },
+    {
+      "country": "US",
+      "description": "<p>We are a group of friends who are passionate about digital radio, its numerous modes, networks and services.</p>\r\n<p>Somos un grupo de amigos que tenemos pasion por la radio digital, sus numerosas modalidades, redes y servicios</p>",
+      "designator": 11520,
+      "ipv4": "104.5.243.93",
+      "ipv6": null,
+      "name": "US D Friends",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p><strong>Emergency Radio Long Island </strong>provides a multi-modal hub for both the practice of and the enjoyment in Ham Radio and Emergency Communications.</p>\r\n<p>&nbsp;</p>\r\n<p>With approximately a dozen different nets either locally produced or re-broadcast Ham Radio Operators or supporters can listen (via Broadcasity) or participate.</p>\r\n<p>&nbsp;</p>\r\n<p><strong>Nets available on:<br>AllStar 62499 as well as TG 11710 for TGIF, YSF, P25 and NXDN, M17-117,<br>EchoLink KC2NJV-L and HOIP ext 15077 and Amateur Wire ext 90006&nbsp;<br></strong><br><em>Up to date info can be found at&nbsp;<a href=\"http://sbanetweb.com:8080/\" rel=\"noopener noreferrer nofollow\">SBANETWEB.com:8080</a></em></p>",
+      "designator": 11710,
+      "ipv4": "96.224.250.24",
+      "ipv6": null,
+      "name": "Emergency Radio Long Island",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": "<p>Reflector P25 espa&ntilde;ol La Galera</p>",
+      "designator": 12321,
+      "ipv4": "87.219.230.141",
+      "ipv6": null,
+      "name": "ES-LA-GALERA",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Welcome! Getting P25 up and running!</p>",
+      "designator": 12668,
+      "ipv4": "45.79.219.117",
+      "ipv6": null,
+      "name": "N7MKY P25",
+      "port": 41000
+    },
+    {
+      "country": "CA",
+      "description": "<p>SaDARA P25 Talkgroup 14640, hosted on the XLX640 multimode digital voice reflector in Saskatchewan, Canada.</p>\r\n<p>XLX640 module B provides interconnection with DMR, NXDN, YSF and D-STAR.</p>\r\n<p>P25 server: radio640.ve5aas.ca<br>UDP port: 41000<br>Dashboard: https://xlx640.ve5aas.ca</p>",
+      "designator": 14640,
+      "ipv4": "69.11.119.5",
+      "ipv6": null,
+      "name": "SaDARA XLX640",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>This is an installation of DVSwitch and P25Reflector. It links to Allstar Node 483561, which is connected to 483560 on our local 146.790 repeater. This bridge is meant to open a new avenue to our local repeater for remote users.&nbsp;</p>\r\n<p>The 146.790 repeater is located in Greenville, Ohio, and is sponsored by the Treaty City Amateur Radio Association, W8UMD. Adam, W8FLH is our repeater trustee.</p>\r\n<p>Our local Darke County ARES net meets every Monday evening at 7:00 PM ET on 146.790. Feel free to join us! For more info, see http://w8flh.net</p>",
+      "designator": 14679,
+      "ipv4": "38.194.126.252",
+      "ipv6": null,
+      "name": "Treaty City ARA",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>The Quadnet Digitial Voice Network, https://www.openquad.net</p>",
+      "designator": 15431,
+      "ipv4": "104.8.207.66",
+      "ipv6": "2600:1700:4e90:3be0::46",
+      "name": "URF587",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>The Quadnet Digital voice network, https://www.openquad.net</p>",
+      "designator": 15432,
+      "ipv4": "72.21.76.154",
+      "ipv6": "2001:470:4b:e0::307",
+      "name": "URF307",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 19570,
+      "ipv4": "73.120.108.193",
+      "ipv6": null,
+      "name": "KC3KMV Private P25 TG - ASL3 Node",
+      "port": 41000
+    },
+    {
+      "country": "SV",
+      "description": "<p>YS1AHL P25 REFLECTOR</p>",
+      "designator": 19650,
+      "ipv4": "182.255.89.243",
+      "ipv6": null,
+      "name": "YS1AHL P25 REFLECTOR",
+      "port": 41000
+    },
+    {
+      "country": "GR",
+      "description": "<p>GR-Hellas-ADN-P25</p>",
+      "designator": 20210,
+      "ipv4": "116.203.72.43",
+      "ipv6": "2606:4700:3037::ac43:a27f",
+      "name": "P25-2021.ADN.Systems.Greece",
+      "port": 41000
+    },
+    {
+      "country": "GR",
+      "description": null,
+      "designator": 20222,
+      "ipv4": "2.84.231.13",
+      "ipv6": null,
+      "name": "P25-2022.ADN.Systems.Hellas-Node",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 20570,
+      "ipv4": "159.223.71.113",
+      "ipv6": null,
+      "name": "HS8AC Chumphon",
+      "port": 41000
+    },
+    {
+      "country": "FR",
+      "description": "<p>Discussions en Fran&ccedil;ais autour de Linux</p>\r\n<p>host : p25.f4mzi.fr:41000&nbsp;</p>",
+      "designator": 20859,
+      "ipv4": "82.65.127.86",
+      "ipv6": null,
+      "name": "Linux France P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "FR",
+      "description": "<p>RI49 - Francemultiprotocole</p>",
+      "designator": 20899,
+      "ipv4": "82.66.121.200",
+      "ipv6": null,
+      "name": "URF399",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Bit By Bit Hams 277, part of the larger Bit By Bit Hams transoding network.</p>\r\n<p>&nbsp;</p>",
+      "designator": 21277,
+      "ipv4": "67.207.37.195",
+      "ipv6": null,
+      "name": "URF277",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 21406,
+      "ipv4": "143.47.45.133",
+      "ipv6": null,
+      "name": "Radioclub arex",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": "<p>Somos un grupo de amigos que tenemos pasi&oacute;n por la radio digital, sus numerosas modalidades, redes y servicios</p>",
+      "designator": 21413,
+      "ipv4": "62.84.187.225",
+      "ipv6": null,
+      "name": "D-FRIENDS",
+      "port": 41000
+    },
+    {
+      "country": "ES",
+      "description": "<p>P25 Reflector test</p>",
+      "designator": 21446,
+      "ipv4": "37.15.125.134",
+      "ipv6": null,
+      "name": "Com. Valenciana",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Pride Radio Network, a network by and for LGBTQIA+ hams and their allies. For information about our network, visit https://prideradionetwork.weebly.com</p>",
+      "designator": 21909,
+      "ipv4": "5.78.179.25",
+      "ipv6": "2a01:4ff:1f0:abd4::1",
+      "name": "PRIDE",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 Echo Test with Report.</p>",
+      "designator": 22022,
+      "ipv4": "24.229.253.31",
+      "ipv6": null,
+      "name": "US-PA Parrot",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22108,
+      "ipv4": "82.165.165.43",
+      "ipv6": null,
+      "name": "URF025",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22200,
+      "ipv4": "44.31.102.138",
+      "ipv6": null,
+      "name": "URFITA",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": "<p>IT Sardinia - linked TG 22202 BrandMeister</p>",
+      "designator": 22202,
+      "ipv4": "94.32.71.16",
+      "ipv6": null,
+      "name": "Sardinia Island",
+      "port": 41041
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22208,
+      "ipv4": "81.57.30.58",
+      "ipv6": null,
+      "name": "Italy Centro Digiland",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": "<p>Gruppo DMR Ossola&nbsp;</p>",
+      "designator": 22212,
+      "ipv4": "78.134.62.118",
+      "ipv6": null,
+      "name": "P25 Reflector Gruppo DMR Ossola TG 22212",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": "<p>P25-REFLECTOR INTERCONNECTED TO TG-222995</p>\r\n<p>IT-MULTIPROTOCOL-NETWORK</p>",
+      "designator": 22252,
+      "ipv4": "46.226.178.80",
+      "ipv6": null,
+      "name": "P25-REF-IT-MULTI-NET",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": "<p>TEST</p>",
+      "designator": 22270,
+      "ipv4": "130.78.58.210",
+      "ipv6": "2a07:7e87:1000:7381:1e23:a2ff:feaf:dc03",
+      "name": "URFDDC",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": "<p>Reflector P25 connesso al multiprotocollo IT-C4FM_BAT</p>\r\n<p>TG 22273 citt&agrave; di Barletta</p>",
+      "designator": 22273,
+      "ipv4": "82.85.236.36",
+      "ipv6": null,
+      "name": "P25-BAT",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": "<p>Riflettore Universale connesso a \"<em><strong>Trani Conference</strong></em>\"<br>Server DMR&nbsp; basato sul&nbsp; HBLINK , col TG 8,&nbsp; interconnesso a sua volta con le<br>reti DMR: FREEDMR, ADN, TGIF, col TG 22276.<br>Connesso anche al sistema AllStarLink nodo n. 556990, Echolink I7IGX-R ed al sistema SVXlink italiano, col TG 76.</p>",
+      "designator": 22276,
+      "ipv4": "44.31.102.133",
+      "ipv6": null,
+      "name": "URFBAT",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22355,
+      "ipv4": "31.70.193.222",
+      "ipv6": null,
+      "name": "MATRIX-DIGI-NET",
+      "port": 41000
+    },
+    {
+      "country": "RO",
+      "description": "<p>Clear P25 Romania</p>",
+      "designator": 22625,
+      "ipv4": "82.165.47.94",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "RO",
+      "description": "<p>P25Core TestChannel TG22633</p>",
+      "designator": 22633,
+      "ipv4": "92.5.136.39",
+      "ipv6": null,
+      "name": "P25Core TG22633",
+      "port": 41000
+    },
+    {
+      "country": "AT",
+      "description": null,
+      "designator": 23225,
+      "ipv4": "94.199.174.169",
+      "ipv6": null,
+      "name": "Austria P25 Group",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23402,
+      "ipv4": "57.128.190.202",
+      "ipv6": null,
+      "name": "2RF.UK Network",
+      "port": 41002
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23426,
+      "ipv4": "81.136.218.49",
+      "ipv6": null,
+      "name": "FreeSTAR UK",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 23456,
+      "ipv4": "45.79.143.117",
+      "ipv6": null,
+      "name": "DNET_P25_VPS",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>KA1VSC</p>",
+      "designator": 23501,
+      "ipv4": "64.176.206.81",
+      "ipv6": null,
+      "name": "KA1VSC",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": "<p>Loughton and Epping Forest Amateur Radio Society - LEFARS</p>",
+      "designator": 23511,
+      "ipv4": "45.76.130.186",
+      "ipv6": "2001:19f0:7400:2d21:5400:7ff:fe1a:58e2",
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": "Yorkshire Link P25 reflector mapped to the shared TG23530 conference.",
+      "designator": 23530,
+      "ipv4": "194.146.49.25",
+      "ipv6": null,
+      "name": "Yorkshire Link P25",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23534,
+      "ipv4": "89.240.4.99",
+      "ipv6": null,
+      "name": "CumbriaCQ.com",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23595,
+      "ipv4": "172.236.9.190",
+      "ipv6": "2600:3c13::f03c:94ff:fedd:516",
+      "name": "OZ-DMR Network",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 24033,
+      "ipv4": "64.255.189.58",
+      "ipv6": null,
+      "name": "Arkansas Radio Heads",
+      "port": 41000
+    },
+    {
+      "country": "LT",
+      "description": null,
+      "designator": 24601,
+      "ipv4": "49.13.22.224",
+      "ipv6": null,
+      "name": "Lithuania MultiMode",
+      "port": 41000
+    },
+    {
+      "country": "LV",
+      "description": null,
+      "designator": 24706,
+      "ipv4": "188.112.179.108",
+      "ipv6": null,
+      "name": "MultiMode",
+      "port": 41000
+    },
+    {
+      "country": "RU",
+      "description": null,
+      "designator": 25096,
+      "ipv4": "5.189.58.179",
+      "ipv6": null,
+      "name": "Ekaterinburg",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 25508,
+      "ipv4": "173.166.94.77",
+      "ipv6": null,
+      "name": "New England 25508",
+      "port": 41000
+    },
+    {
+      "country": "RU",
+      "description": "<p>P25 reflector from N.Caucasus</p>",
+      "designator": 25617,
+      "ipv4": "89.221.227.9",
+      "ipv6": null,
+      "name": "KAVKAZ",
+      "port": 41000
+    },
+    {
+      "country": "RU",
+      "description": null,
+      "designator": 25619,
+      "ipv4": "176.192.125.149",
+      "ipv6": null,
+      "name": "Volgodonsk",
+      "port": 41000
+    },
+    {
+      "country": "BY",
+      "description": null,
+      "designator": 25701,
+      "ipv4": "86.57.150.4",
+      "ipv6": null,
+      "name": "BY MultiMode",
+      "port": 41000
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 26230,
+      "ipv4": "89.183.224.226",
+      "ipv6": null,
+      "name": "DL-AFURegH",
+      "port": 41010
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 26231,
+      "ipv4": "89.183.224.226",
+      "ipv6": null,
+      "name": "DL-NI-Mitte",
+      "port": 41000
+    },
+    {
+      "country": "DE",
+      "description": "<p>the URF269 is used as main Reflector for the multimode Germany Hessen/RLP on Modul A. Currently the 2urfd version from N7TAE is used with local transcoding. Server is running in the HAMNET network but reachable via public internet.</p>",
+      "designator": 26269,
+      "ipv4": "44.31.0.6",
+      "ipv6": null,
+      "name": "URF269",
+      "port": 41000
+    },
+    {
+      "country": "DE",
+      "description": "<p>Eine Verbindung in das Funknetz-Celle ( FM 2m, FM 70cm, SSB KW*, FM-Funknetz TG26335, FM DB0CEL* , BM TG26334, YSF, NXDN, P25 )&nbsp;</p>\r\n<p>* nur zur OV-Runde aktiv&nbsp;</p>",
+      "designator": 26334,
+      "ipv4": "85.215.198.111",
+      "ipv6": null,
+      "name": "Funknetz-Celle",
+      "port": 41000
+    },
+    {
+      "country": "CH",
+      "description": null,
+      "designator": 26447,
+      "ipv4": "104.156.136.8",
+      "ipv6": "2a11:ca80:1:0:526b:4bff:fec5:fd98",
+      "name": "Bridge to XLX508",
+      "port": 41000
+    },
+    {
+      "country": "PL",
+      "description": null,
+      "designator": 26512,
+      "ipv4": "94.177.202.207",
+      "ipv6": null,
+      "name": "P25-26512 Warszawa Poland",
+      "port": 41000
+    },
+    {
+      "country": "PL",
+      "description": null,
+      "designator": 26555,
+      "ipv4": "91.134.132.221",
+      "ipv6": "2001:41d0:305:2100::55da",
+      "name": "P25-26555 WWL Wolomin Poland",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 27534,
+      "ipv4": "107.143.119.245",
+      "ipv6": null,
+      "name": "NZ3C P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>America Ragchew</p>",
+      "designator": 28299,
+      "ipv4": "24.14.165.246",
+      "ipv6": null,
+      "name": "America Ragchew",
+      "port": 41001
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 Turkiye Genel Reflector - YM2KT</p>",
+      "designator": 28600,
+      "ipv4": "31.57.33.9",
+      "ipv6": null,
+      "name": "P25 Turkiye",
+      "port": 41000
+    },
+    {
+      "country": "TR",
+      "description": "P25 Adiyaman",
+      "designator": 28602,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Adiyaman",
+      "port": 41002
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 Afyon Reflector - YM2KT</p>",
+      "designator": 28603,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Afyon",
+      "port": 41003
+    },
+    {
+      "country": "TR",
+      "description": "P25 Agri Reflektoru",
+      "designator": 28604,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Agri",
+      "port": 41004
+    },
+    {
+      "country": "TR",
+      "description": "P25 Amasya Reflektoru",
+      "designator": 28605,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Amasya",
+      "port": 41005
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 Ankara Reflector - YM2KT</p>",
+      "designator": 28606,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Ankara",
+      "port": 41006
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 Antalya Reflector - YM2KT</p>",
+      "designator": 28607,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Antalya",
+      "port": 41007
+    },
+    {
+      "country": "TR",
+      "description": "P25 Artvin Reflektoru",
+      "designator": 28608,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Artvin",
+      "port": 41008
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK P25 09 Reflektor Odasi</p>",
+      "designator": 28609,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Aydin",
+      "port": 41009
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 10 Reflektor Odasi",
+      "designator": 28610,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Balikesir",
+      "port": 41010
+    },
+    {
+      "country": "TR",
+      "description": "P25 Bilecik Reflektoru",
+      "designator": 28611,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Bilecik",
+      "port": 41011
+    },
+    {
+      "country": "TR",
+      "description": "P25 Bingol Reflektoru",
+      "designator": 28612,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Bingol",
+      "port": 41012
+    },
+    {
+      "country": "TR",
+      "description": "P25 Bitlis Reflektoru",
+      "designator": 28613,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Bitlis",
+      "port": 41013
+    },
+    {
+      "country": "TR",
+      "description": "P25 Bolu Reflektoru",
+      "designator": 28614,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Bolu",
+      "port": 41014
+    },
+    {
+      "country": "TR",
+      "description": "P25 Burdur Reflektoru",
+      "designator": 28615,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Burdur",
+      "port": 41015
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 16 Reflektor Odasi",
+      "designator": 28616,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Bursa",
+      "port": 41016
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 17 Reflektor Odasi",
+      "designator": 28617,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Canakkale",
+      "port": 41017
+    },
+    {
+      "country": "TR",
+      "description": "P25 Cankiri Reflektoru",
+      "designator": 28618,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Cankiri",
+      "port": 41018
+    },
+    {
+      "country": "TR",
+      "description": "P25 Corum Reflektoru",
+      "designator": 28619,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Corum",
+      "port": 41019
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 20 Reflektor Odasi",
+      "designator": 28620,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Denizli",
+      "port": 41020
+    },
+    {
+      "country": "TR",
+      "description": "P25 Diyarbakir Reflektoru",
+      "designator": 28621,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Diyarbakir",
+      "port": 41021
+    },
+    {
+      "country": "TR",
+      "description": "P25 Edirne Reflektoru",
+      "designator": 28622,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Edirne",
+      "port": 41022
+    },
+    {
+      "country": "TR",
+      "description": "P25 Elazig Reflektoru",
+      "designator": 28623,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Elazig",
+      "port": 41023
+    },
+    {
+      "country": "TR",
+      "description": "P25 Erzincan Reflektoru",
+      "designator": 28624,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Erzincan",
+      "port": 41024
+    },
+    {
+      "country": "TR",
+      "description": "P25 Erzurum Reflektoru",
+      "designator": 28625,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Erzurum",
+      "port": 41025
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 26 Reflektor Odasi",
+      "designator": 28626,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Eskisehir",
+      "port": 41026
+    },
+    {
+      "country": "TR",
+      "description": "P25 Gaziantep Reflektoru",
+      "designator": 28627,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Gaziantep",
+      "port": 41027
+    },
+    {
+      "country": "TR",
+      "description": "P25 Giresun Reflektoru",
+      "designator": 28628,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Giresun",
+      "port": 41028
+    },
+    {
+      "country": "TR",
+      "description": "P25 Gumushane Reflektoru",
+      "designator": 28629,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Gumushane",
+      "port": 41029
+    },
+    {
+      "country": "TR",
+      "description": "P25 Hakkari Reflektoru",
+      "designator": 28630,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Hakkari",
+      "port": 41030
+    },
+    {
+      "country": "TR",
+      "description": "P25 Hatay Reflektoru",
+      "designator": 28631,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Hatay",
+      "port": 41031
+    },
+    {
+      "country": "TR",
+      "description": "P25 Isparta Reflektoru",
+      "designator": 28632,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Isparta",
+      "port": 41032
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 33 Reflektor Odasi",
+      "designator": 28633,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Mersin",
+      "port": 41033
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 Istanbul Reflector - YM2KT</p>",
+      "designator": 28634,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Istanbul",
+      "port": 41034
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 Izmir Reflector - YM2KT</p>",
+      "designator": 28635,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Izmir",
+      "port": 41035
+    },
+    {
+      "country": "TR",
+      "description": "P25 Kars Reflektoru",
+      "designator": 28636,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kars",
+      "port": 41036
+    },
+    {
+      "country": "TR",
+      "description": "P25 Kastamonu Reflektoru",
+      "designator": 28637,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kastamonu",
+      "port": 41037
+    },
+    {
+      "country": "TR",
+      "description": "P25 Kayseri Reflektoru",
+      "designator": 28638,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kayseri",
+      "port": 41038
+    },
+    {
+      "country": "TR",
+      "description": "P25 Kirklareli Reflektoru",
+      "designator": 28639,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kirklareli",
+      "port": 41039
+    },
+    {
+      "country": "TR",
+      "description": "P25 Kirsehir Reflektoru",
+      "designator": 28640,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kirsehir",
+      "port": 41040
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 41 Reflektor Odasi",
+      "designator": 28641,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kocaeli",
+      "port": 41041
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 42 Reflektor Odasi",
+      "designator": 28642,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Konya",
+      "port": 41042
+    },
+    {
+      "country": "TR",
+      "description": "P25 Kutahya Reflektoru",
+      "designator": 28643,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kutahya",
+      "port": 41043
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 44 Reflektor Odasi",
+      "designator": 28644,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Malatya",
+      "port": 41044
+    },
+    {
+      "country": "TR",
+      "description": "P25 Manisa Reflektoru",
+      "designator": 28645,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Manisa",
+      "port": 41045
+    },
+    {
+      "country": "TR",
+      "description": "P25 Kahramanmaras Reflektoru",
+      "designator": 28646,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kahramanmaras",
+      "port": 41046
+    },
+    {
+      "country": "TR",
+      "description": "P25 Mardin Reflektoru",
+      "designator": 28647,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Mardin",
+      "port": 41047
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 Mugla Reflector - YM2KT</p>",
+      "designator": 28648,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Mugla",
+      "port": 41048
+    },
+    {
+      "country": "TR",
+      "description": "P25 Mus Reflektoru",
+      "designator": 28649,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Mus",
+      "port": 41049
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 Nevsehir Reflektoru</p>",
+      "designator": 28650,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Nevsehir",
+      "port": 41050
+    },
+    {
+      "country": "TR",
+      "description": "P25 Nigde Reflektoru",
+      "designator": 28651,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Nigde",
+      "port": 41051
+    },
+    {
+      "country": "TR",
+      "description": "P25 Ordu Reflektoru",
+      "designator": 28652,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Ordu",
+      "port": 41052
+    },
+    {
+      "country": "TR",
+      "description": "P25 Rize Reflektoru",
+      "designator": 28653,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Rize",
+      "port": 41053
+    },
+    {
+      "country": "TR",
+      "description": "P25 Sakarya Reflektoru",
+      "designator": 28654,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Sakarya",
+      "port": 41054
+    },
+    {
+      "country": "TR",
+      "description": "P25 Samsun Reflektoru",
+      "designator": 28655,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Samsun",
+      "port": 41055
+    },
+    {
+      "country": "TR",
+      "description": "P25 Siirt Reflektoru",
+      "designator": 28656,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Siirt",
+      "port": 41056
+    },
+    {
+      "country": "TR",
+      "description": "P25 Sinop Reflektoru",
+      "designator": 28657,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Sinop",
+      "port": 41057
+    },
+    {
+      "country": "TR",
+      "description": "P25 Sivas Reflektoru",
+      "designator": 28658,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Sivas",
+      "port": 41058
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 59 Reflektor Odasi",
+      "designator": 28659,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Tekirdag",
+      "port": 41059
+    },
+    {
+      "country": "TR",
+      "description": "P25 Tokat Reflektoru",
+      "designator": 28660,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Tokat",
+      "port": 41060
+    },
+    {
+      "country": "TR",
+      "description": "P25 Trabzon Reflektoru",
+      "designator": 28661,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Trabzon",
+      "port": 41061
+    },
+    {
+      "country": "TR",
+      "description": "P25 Tunceli Reflektoru",
+      "designator": 28662,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Tunceli",
+      "port": 41062
+    },
+    {
+      "country": "TR",
+      "description": "P25 Sanliurfa Reflektoru",
+      "designator": 28663,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Sanliurfa",
+      "port": 41063
+    },
+    {
+      "country": "TR",
+      "description": "P25 Usak Reflektoru",
+      "designator": 28664,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Usak",
+      "port": 41064
+    },
+    {
+      "country": "TR",
+      "description": "P25 Van Reflektoru",
+      "designator": 28665,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Van",
+      "port": 41065
+    },
+    {
+      "country": "TR",
+      "description": "P25 Yozgat Reflektoru",
+      "designator": 28666,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Yozgat",
+      "port": 41066
+    },
+    {
+      "country": "TR",
+      "description": "P25 Zonguldak Reflektoru",
+      "designator": 28667,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Zonguldak",
+      "port": 41067
+    },
+    {
+      "country": "TR",
+      "description": "P25 Aksaray Reflektoru",
+      "designator": 28668,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Aksaray",
+      "port": 41068
+    },
+    {
+      "country": "TR",
+      "description": "P25 Bayburt Reflektoru",
+      "designator": 28669,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Bayburt",
+      "port": 41069
+    },
+    {
+      "country": "TR",
+      "description": "P25 Karaman Reflektoru",
+      "designator": 28670,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Karaman",
+      "port": 41070
+    },
+    {
+      "country": "TR",
+      "description": "P25 Kirikkale Reflektoru",
+      "designator": 28671,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kirikkale",
+      "port": 41071
+    },
+    {
+      "country": "TR",
+      "description": "<p>P25 Batman Reflektoru</p>",
+      "designator": 28672,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Batman",
+      "port": 41072
+    },
+    {
+      "country": "TR",
+      "description": "P25 Sirnak Reflektoru",
+      "designator": 28673,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Sirnak",
+      "port": 41073
+    },
+    {
+      "country": "TR",
+      "description": "P25 Bartin Reflektoru",
+      "designator": 28674,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Bartin",
+      "port": 41074
+    },
+    {
+      "country": "TR",
+      "description": "P25 Ardahan Reflektoru",
+      "designator": 28675,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Ardahan",
+      "port": 41075
+    },
+    {
+      "country": "TR",
+      "description": "P25 Igdir Reflektoru",
+      "designator": 28676,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Igdir",
+      "port": 41076
+    },
+    {
+      "country": "TR",
+      "description": "<p><strong><br>T&Uuml;RKİYE URFYLV Multi-Mode Reflector &bull; D-STAR &bull; DMR &bull; YSF &bull; NXDN &bull; P25 &bull; M17 &bull; D Transcoder Module - ICOM-Terminal support<br><br>DMR T&Uuml;RKİYE<br></strong></p>",
+      "designator": 28677,
+      "ipv4": "85.107.37.143",
+      "ipv6": null,
+      "name": "URFYLV",
+      "port": 41000
+    },
+    {
+      "country": "TR",
+      "description": "P25 Karabuk Reflektoru",
+      "designator": 28678,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Karabuk",
+      "port": 41078
+    },
+    {
+      "country": "TR",
+      "description": "P25 Kilis Reflektoru",
+      "designator": 28679,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Kilis",
+      "port": 41079
+    },
+    {
+      "country": "TR",
+      "description": "P25 Osmaniye Reflektoru",
+      "designator": 28680,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Osmaniye",
+      "port": 41080
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK P25 81 Reflektor Odasi",
+      "designator": 28681,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "P25 Duzce",
+      "port": 41081
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 30043,
+      "ipv4": "147.182.219.238",
+      "ipv6": null,
+      "name": "URF043 P25",
+      "port": 41000
+    },
+    {
+      "country": "CA",
+      "description": "<p>Saskwarn/Parkland Radio Hub, Saskatchewan, Canada. Linked amateur radio network supporting AllStar node 512333, BrandMeister DMR TG30252, YSF reflector 51233 (CA-XLX304, module A), D-Star DCS304 module B, P25 TG30252 and NXDN TG30252. Operated by VE5AAS.</p>",
+      "designator": 30252,
+      "ipv4": "172.105.14.152",
+      "ipv6": null,
+      "name": "Saskwarn Parkland Radio Hub",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Digital side of the Appalachian Repeater Association</p>",
+      "designator": 30421,
+      "ipv4": "44.27.129.246",
+      "ipv6": null,
+      "name": "URFARA",
+      "port": 41000
+    },
+    {
+      "country": "CL",
+      "description": "<p data-start=\"215\" data-end=\"511\"><strong data-start=\"215\" data-end=\"256\">LYNK25 &ndash; Reflector P25</strong></p>\r\n<p data-start=\"166\" data-end=\"532\">LYNK25 es un Dashboard WEB<strong data-start=\"179\" data-end=\"227\"> basado en el reflector&nbsp; P25</strong>, ofrece un entorno moderno, con informacion en tiempo real, estad&iacute;sticas, monitoreo de estaciones conectadas y alertas autom&aacute;ticas.</p>\r\n<p data-start=\"513\" data-end=\"799\"><strong data-start=\"513\" data-end=\"528\">ZONA DMR CL</strong><br data-start=\"528\" data-end=\"531\">Comunidad de radioaficionados, dedicada a modos digitales (P25, DMR, YSF y m&aacute;s). Promovemos el aprendizaje, la integraci&oacute;n de tecnolog&iacute;as y el uso responsable del espectro.</p>",
+      "designator": 30444,
+      "ipv4": "200.54.43.82",
+      "ipv6": null,
+      "name": "ZONA DMR CL - LYNK25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Northern CA - NorCal P25</p>",
+      "designator": 30639,
+      "ipv4": "74.91.117.154",
+      "ipv6": null,
+      "name": "NorCal",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>US Severe Weather (P25/DMR)</p>",
+      "designator": 31000,
+      "ipv4": "69.62.69.117",
+      "ipv6": null,
+      "name": "US Severe Weather",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Part of the Alabama Link System. Established 2014.</p>",
+      "designator": 31010,
+      "ipv4": "96.47.95.121",
+      "ipv6": null,
+      "name": "Alabama Link",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Connected to AllStar Node 49050 this IP Network is connected fulltime to AllStar Node 460311, Brandmeister DMR TalkGroup 310311, TGIF DMR TalkGroup 310311, ADN Systems 3102 USA East TalkGroup 310311, DStar XLX-265 Module E, Echolink Node 327778, HamsOverIP PBX Phone Network by dialing 15000 and Amature Wire PBX by dialing 90051</p>",
+      "designator": 31031,
+      "ipv4": "149.28.118.87",
+      "ipv6": null,
+      "name": "EMA IP NETWORK",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31038,
+      "ipv4": "184.34.124.184",
+      "ipv6": null,
+      "name": "SRG Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31052,
+      "ipv4": "149.28.248.130",
+      "ipv6": null,
+      "name": "NA0D P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 reflector Soutwest Louisiana9</p>",
+      "designator": 31057,
+      "ipv4": "74.193.208.181",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31059,
+      "ipv4": "74.91.112.138",
+      "ipv6": null,
+      "name": "vidalia net",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31061,
+      "ipv4": "172.236.242.168",
+      "ipv6": null,
+      "name": "SoCalDigiTalk",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31062,
+      "ipv4": "50.209.95.193",
+      "ipv6": null,
+      "name": "Mountain West P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31068,
+      "ipv4": "99.43.91.148",
+      "ipv6": null,
+      "name": "P25 NorCal Talk Group",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>The talkgroup is hosted by The PAPA System in Southern California. We call this talkgroup \"PAPA Chat\" and is used for members to talk with each other. Guests are welcome on our P25 Net, Tuesdays at 7pm California Time.</p>",
+      "designator": 31077,
+      "ipv4": "209.112.244.27",
+      "ipv6": null,
+      "name": "PAPA Chat",
+      "port": 41007
+    },
+    {
+      "country": "US",
+      "description": "<p>The talkgroup is hosted by The PAPA System in Southern California. We call this talkgroup \"PAPA Bridge\" as it bridges to our analog system. This talkgroup is for PAPA members only.</p>",
+      "designator": 31078,
+      "ipv4": "209.112.244.27",
+      "ipv6": null,
+      "name": "PAPA Bridge",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31088,
+      "ipv4": "136.33.25.101",
+      "ipv6": null,
+      "name": "Colorado HD",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31128,
+      "ipv4": "172.104.11.160",
+      "ipv6": null,
+      "name": "Gulf of America Radio Network",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31138,
+      "ipv4": "74.91.112.127",
+      "ipv6": null,
+      "name": "KingsLand Local network",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Virginia Statewide Talk Group</p>",
+      "designator": 31161,
+      "ipv4": "98.244.95.99",
+      "ipv6": null,
+      "name": "Virginia",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>ILLINOIS LINK P25</p>\r\n<p>Multi mode digital P25 Reflector</p>",
+      "designator": 31171,
+      "ipv4": "66.29.131.169",
+      "ipv6": null,
+      "name": "ILLINOIS LINK",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Part of the W9WIN Linked Digital Repeater System and The Southern Indiana Network</p>",
+      "designator": 31188,
+      "ipv4": "64.112.234.163",
+      "ipv6": null,
+      "name": "URFSIN",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31201,
+      "ipv4": "192.3.98.184",
+      "ipv6": null,
+      "name": "BYRG",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31202,
+      "ipv4": "23.95.207.82",
+      "ipv6": null,
+      "name": "K0XM development",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>US-Foxhole Network</p>",
+      "designator": 31238,
+      "ipv4": "20.9.16.58",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31257,
+      "ipv4": "32.220.185.108",
+      "ipv6": null,
+      "name": "NEARC",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Southwest MO, Linked to BM 31291</p>",
+      "designator": 31291,
+      "ipv4": "136.35.153.57",
+      "ipv6": null,
+      "name": "Southwest Missouri",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>SW Missouri Skywarn, Linked to BM 31297</p>",
+      "designator": 31297,
+      "ipv4": "136.35.153.57",
+      "ipv6": null,
+      "name": "Southwest Missouri Skywarn",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 reflector linked to America's Kansas City Wide Digital network. Typically 500-800 other nodes connected, with bridges to Wires-X, DMR, YSF, DStar, and others. Over 30 weekly nets! See https://kansascitywide.com for more information.</p>",
+      "designator": 31313,
+      "ipv4": "172.238.171.106",
+      "ipv6": "2600:3c06::2000:24ff:fe1f:9600",
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>SWLA-LINK</p>\r\n<p>Southwest Louisiana Digital Link System</p>",
+      "designator": 31337,
+      "ipv4": "44.27.140.92",
+      "ipv6": null,
+      "name": "SWLA-LINK",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31340,
+      "ipv4": "66.175.215.217",
+      "ipv6": null,
+      "name": "CNJHAM",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31349,
+      "ipv4": "67.85.61.239",
+      "ipv6": null,
+      "name": "HKC IRC",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 Reflector connected to RADnet (Rochester Area Digital).&nbsp; Located near Rochester, NY USA.</p>",
+      "designator": 31366,
+      "ipv4": "72.230.174.143",
+      "ipv6": null,
+      "name": "RADnet P25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Foothills Wave Whisperers</p>",
+      "designator": 31377,
+      "ipv4": "67.213.34.230",
+      "ipv6": null,
+      "name": "Foothills Wave Whisperers",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Piedmont Traid Network</p>",
+      "designator": 31379,
+      "ipv4": "130.51.21.144",
+      "ipv6": null,
+      "name": "Piedmont Triad Network",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>TORCON WX - TORCON WEATHER TEAM</p>",
+      "designator": 31390,
+      "ipv4": "167.88.45.175",
+      "ipv6": null,
+      "name": "Torcon Weather",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>TORCON Amateur Radio Club</p>",
+      "designator": 31391,
+      "ipv4": "167.88.45.175",
+      "ipv6": null,
+      "name": "TORCON Amateur Radio Club",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>TORCON WX TAC - TORCON WEATHER TEAM TAC</p>",
+      "designator": 31392,
+      "ipv4": "167.88.45.175",
+      "ipv6": null,
+      "name": "TORCON Weather TAC",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31393,
+      "ipv4": "69.133.100.253",
+      "ipv6": null,
+      "name": "TORCON Weather Alerts",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Milwaukee, Wisconsin Universal Digital Voice Reflector. Module D provides cross-mode digital voice communications between M17, DMR, YSF, P25 and NXDN using software-based transcoding. Open to all licensed amateur radio operators worldwide.</p>\r\n<p>Operated by N9KRG.</p>",
+      "designator": 31414,
+      "ipv4": "172.238.188.161",
+      "ipv6": null,
+      "name": "URFMKE",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 reflector transcoded to DMR, and linked to XLX045A - TG 31425 - &nbsp;Pennsylvania Cross Mode. (primary reflector)</p>",
+      "designator": 31425,
+      "ipv4": "54.85.206.3",
+      "ipv6": null,
+      "name": null,
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31444,
+      "ipv4": "149.28.54.153",
+      "ipv6": null,
+      "name": "RI DIGITALINK",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31471,
+      "ipv4": "138.128.242.208",
+      "ipv6": null,
+      "name": "Midsouth P25",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p style=\"text-align: center;\"><strong>Tennessee Amateur Communications System&nbsp;<br><br>TN TAC System is an interoperable statewide system for amateur use. Hosted by The Tennessee Amateur Radio Association&nbsp;<br><br>DMR 3196460 Brandmister&nbsp;<br>All Star Link Node 610750&nbsp;<br>YSF: TN TAC System 31473<br>WIRESX: TARA-TACS 83330<br>P25: TG 31473 NAC$293&nbsp;<br>NXDN: REF 31473 RAN0&nbsp;<br>HOIP: Ext 15097</strong></p>",
+      "designator": 31473,
+      "ipv4": "44.27.135.140",
+      "ipv6": null,
+      "name": "TN TAC System",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Utah 314900 Bridge - AmComm DMR 314900, AmComm YCS-313 DG-ID 49, Wires-X UTDRN-BRG, YSF 31490 (Standard), YSF 31590 (Voice Wide), P25 31490, NXDN 31490, D-Star REF029B, M17-UT0 B, ASL 29630</p>\r\n<p>Net on Wednesdays at 1800 hrs mountain time</p>",
+      "designator": 31490,
+      "ipv4": "164.92.99.19",
+      "ipv6": null,
+      "name": "Utah DRN 00 Bridge",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Utah 01 Bridge: AmComm 314901, YSF 31491 (Standard), YSF 31591 (Voice Wide), P25 31491, NXDN 31491, D-Star REF029C, M17-UT0 C, ASL 29631</p>\r\n<p>Net on Sundays at 2000 hrs mountain time, Wires-X UTDRN-BRG linked for this net and then returned to the 00 bridge.&nbsp;</p>",
+      "designator": 31491,
+      "ipv4": "146.190.158.77",
+      "ipv6": null,
+      "name": "Utah DRN 01 Bridge",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>Utah 05 Bridge: AmComm 314905, YSF 31495 (Standard), YSF 31595 (Voice Wide), P25 31495, NXDN 31495, D-Star REF029D, M17-UT0 D</p>",
+      "designator": 31495,
+      "ipv4": "166.70.96.67",
+      "ipv6": null,
+      "name": "Utah DRN 05 Bridge",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": "<p>A place for 900 MHz P25 activity</p>",
+      "designator": 31499,
+      "ipv4": "166.70.96.67",
+      "ipv6": null,
+      "name": "Utah 900",
+      "port": 41004
+    },
+    {
+      "country": "US",
+      "description": "<p>A reflector/talkgroup ran by W7PBC for Oregon hams and clubs! This TG is open to everyone to hang out and chat, and linked on the W7PBC digital repeater in Alsea!&nbsp;</p>",
+      "designator": 31521,
+      "ipv4": "107.174.220.60",
+      "ipv6": null,
+      "name": "P25 Oregon Talkgroup",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>USA-Digital User Network of Wisconsin</p>",
+      "designator": 31551,
+      "ipv4": "172.234.200.178",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31555,
+      "ipv4": "13.58.128.112",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>UPNS TECH</p>",
+      "designator": 31590,
+      "ipv4": "205.121.52.125",
+      "ipv6": null,
+      "name": "UPNS 00",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>UPNS NORTH</p>",
+      "designator": 31591,
+      "ipv4": "44.27.139.172",
+      "ipv6": null,
+      "name": "UPNS NORTH",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>UPNS CENTRAL</p>",
+      "designator": 31592,
+      "ipv4": "44.27.139.172",
+      "ipv6": null,
+      "name": "UPNS CENTRAL",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": "<p>UPNS SOUTH</p>",
+      "designator": 31593,
+      "ipv4": "44.27.139.172",
+      "ipv6": null,
+      "name": "UPNS SOUTH",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": "<p>UPNS EVENT</p>",
+      "designator": 31594,
+      "ipv4": "44.27.139.172",
+      "ipv6": null,
+      "name": "UPNS EVENT",
+      "port": 41004
+    },
+    {
+      "country": "US",
+      "description": "<p>UPNS IT</p>",
+      "designator": 31595,
+      "ipv4": "44.27.139.172",
+      "ipv6": null,
+      "name": "UPNS IT",
+      "port": 41005
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31605,
+      "ipv4": "216.16.42.87",
+      "ipv6": null,
+      "name": "Sioux Falls SD",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31611,
+      "ipv4": "45.77.124.145",
+      "ipv6": null,
+      "name": "Halo-Halo Network",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31644,
+      "ipv4": "108.49.64.214",
+      "ipv6": null,
+      "name": "P25 KB1AJT",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>W9WDX P25 reflector linked to XLXWDX module C for cross-mode conversations with D-Star, YSF, DMR/TGIF and AllStar. Use P25 TG 31670 via a P25-capable hotspot or gateway.</p>",
+      "designator": 31670,
+      "ipv4": "165.232.157.210",
+      "ipv6": null,
+      "name": "W9WDX P25 to XLXWDX C",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31672,
+      "ipv4": "213.171.214.2",
+      "ipv6": null,
+      "name": "Pi-Star Multi-Mode Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>p25 input for catawba valley reflector system.&nbsp;</p>",
+      "designator": 31678,
+      "ipv4": "155.138.229.19",
+      "ipv6": null,
+      "name": "Catawba Valley Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p><strong><span style=\"text-decoration: underline;\">TriStateDMR.org Multimode (IL, IN, WI)</span></strong></p>\r\n<p>DMR+ REF 4641</p>\r\n<p>AmComm/TGIF TG 31691</p>\r\n<p>DStar REF312B/DCS312B</p>\r\n<p>NXDN 31691</p>\r\n<p>P25 31691</p>\r\n<p>Fusion WiresX 40911 and YSF 31691</p>\r\n<p>Allstar 45417</p>\r\n<p>Echolink 7641</p>",
+      "designator": 31691,
+      "ipv4": "192.241.160.183",
+      "ipv6": null,
+      "name": "TriState DMR (IL-IN-WI multimode)",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Starfleet Amateur Radio Group - Trek Talk - N6SFI</p>\r\n<p>Tied to Allstar Node 61172</p>",
+      "designator": 31701,
+      "ipv4": "45.79.74.165",
+      "ipv6": null,
+      "name": "Starfleet Amateur Radio Group - Trek Talk - 31701",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>DX-LINK SYSTEM Multi Mode Digital/Analog Experimenters Network.</p>",
+      "designator": 31777,
+      "ipv4": "108.61.191.101",
+      "ipv6": null,
+      "name": "DX-LINK SYSTEM",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>https://www.11cats.org</p>\r\n<p>PAW is a YSF Master:&nbsp; Connect to urfpaw.11cats.org, use DGID 10 for module A.</p>",
+      "designator": 31845,
+      "ipv4": "216.128.141.250",
+      "ipv6": null,
+      "name": "URFPAW",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31910,
+      "ipv4": "172.233.211.93",
+      "ipv6": null,
+      "name": "LMRNET",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Missouri Digital Calling Network</p>",
+      "designator": 31947,
+      "ipv4": "136.35.153.57",
+      "ipv6": null,
+      "name": "Missouri Digital Calling Network",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<div>DVMIS: Ham Radio Digital VoIP Multimode Interlink System ... Bridged to:</div>\r\n<div>\r\n<ul>\r\n<li>AllStar Link: 50394</li>\r\n<li>AmateurWire: 90004</li>\r\n<li>EchoLink: *DVMIS* 600008</li>\r\n<li>Hams Over IP: 15010</li>\r\n<li>DMR: HB_US_K8JTK-HUB-DVMIS_DMO talkgroup 31983 timeslot 2</li>\r\n<li>DMR: BrandMeister talkgroup 3172783</li>\r\n<li>DMR: TGIF talkgroup 31983</li>\r\n<li>D-STAR: XLX/DCS983A</li>\r\n<li>M17: M17-983A</li>\r\n<li>NXDN: TG 31983</li>\r\n<li>P25: TG 31983</li>\r\n<li>YSF: US-DVMIS 31983</li>\r\n<li>Wires-X: K8JTK-ROOM 40680</li>\r\n</ul>\r\n<p>System details: http://www.k8jtk.org/ham-radio/k8jtk-hub-digital-voip-mutimode-interlink-system/</p>\r\n</div>",
+      "designator": 31983,
+      "ipv4": "45.76.228.241",
+      "ipv6": "2001:19f0:5c01:1fe3:5400:2ff:fef0:bfed",
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>550 is a YSF Master, connect to urf550.hanafarm.biz , use DGID 10 for module A.&nbsp; Module A is bridged to ASL3 Node 590810 and EchoLink KY4VC-L Node 450801.</p>",
+      "designator": 31985,
+      "ipv4": "70.35.200.63",
+      "ipv6": null,
+      "name": "URF550",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>This reflector is connected to the MNRADIO Multi-Mode linked system.</p>\r\n<p>Also bridged with the HANDIHAM echolink Conf server.</p>",
+      "designator": 31990,
+      "ipv4": "149.154.51.234",
+      "ipv6": null,
+      "name": "MNRADIO",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>CW Ops / CW Academy / CW</p>",
+      "designator": 32103,
+      "ipv4": "74.91.122.211",
+      "ipv6": null,
+      "name": "CW Ops - CW Academy - CW",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>KN4YDL Amateur Radio Talk Group (Soon TBF Northeast Coastal Florida).</p>",
+      "designator": 32136,
+      "ipv4": "65.34.52.22",
+      "ipv6": null,
+      "name": "KN4YDL Amateur Radio Group TG32136",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 32178,
+      "ipv4": "44.27.144.40",
+      "ipv6": null,
+      "name": "drycreek east tn",
+      "port": 41000
+    },
+    {
+      "country": "MX",
+      "description": null,
+      "designator": 33420,
+      "ipv4": "142.44.211.133",
+      "ipv6": null,
+      "name": "DURANGO",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Net Talk</p>",
+      "designator": 33581,
+      "ipv4": "162.248.94.115",
+      "ipv6": null,
+      "name": "NET TALK - P25",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 34075,
+      "ipv4": "44.31.102.149",
+      "ipv6": null,
+      "name": "URFSCP",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>URF reflector Oklahoma ARES.</p>",
+      "designator": 34109,
+      "ipv4": "155.138.236.64",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 34567,
+      "ipv4": "104.251.212.150",
+      "ipv6": null,
+      "name": "SKYSCRAPER",
+      "port": 41000
+    },
+    {
+      "country": "HT",
+      "description": "<p>Haiti Digital Communications League (HDCL - HH2MJF, HH2MJF@Yahoo.com)</p>",
+      "designator": 37225,
+      "ipv4": "3.215.215.169",
+      "ipv6": null,
+      "name": null,
+      "port": 41011
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 37300,
+      "ipv4": "138.197.217.135",
+      "ipv6": null,
+      "name": "URF373",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Northeast Kansas reflector for local use. No wide area linking please</p>",
+      "designator": 40046,
+      "ipv4": "44.27.140.174",
+      "ipv6": null,
+      "name": "NEK-Local",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Link System</p>",
+      "designator": 41120,
+      "ipv4": "216.128.136.176",
+      "ipv6": null,
+      "name": "LoneStarLinkSystem",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>N1OMJ Multi Mode - YSF, DMR &amp; P25</p>",
+      "designator": 41266,
+      "ipv4": "24.61.244.98",
+      "ipv6": null,
+      "name": "N1OMJ Multi YSF DMR P25",
+      "port": 41000
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 42021,
+      "ipv4": "194.163.172.108",
+      "ipv6": null,
+      "name": "P25-TEST",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>US WCARS URF668. Operated by N9HXR for the Windy City Amateur Radio Society. https://wcars.radio/</p>",
+      "designator": 42069,
+      "ipv4": "44.27.59.84",
+      "ipv6": null,
+      "name": "URF668",
+      "port": 41000
+    },
+    {
+      "country": "NL",
+      "description": null,
+      "designator": 42555,
+      "ipv4": "78.141.219.36",
+      "ipv6": null,
+      "name": "4X Allstar to P25 Cloud Bridge",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 42707,
+      "ipv4": "44.30.10.54",
+      "ipv6": null,
+      "name": "Everything Net",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>SouthEast Link Bridge System - https://lmarc.net</p>",
+      "designator": 43389,
+      "ipv4": "64.177.51.75",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "Ohio multimode hub - P25 transcoded to DMR, YSF and AllStar on urfd URF424 module A.",
+      "designator": 43701,
+      "ipv4": "74.208.190.12",
+      "ipv6": null,
+      "name": "Ohio Multimode P25",
+      "port": 41000
+    },
+    {
+      "country": "KZ",
+      "description": null,
+      "designator": 43715,
+      "ipv4": "147.30.249.47",
+      "ipv6": null,
+      "name": "Kazakhstan P25",
+      "port": 41000
+    },
+    {
+      "country": "JP",
+      "description": null,
+      "designator": 44000,
+      "ipv4": "153.130.179.107",
+      "ipv6": null,
+      "name": "Japan",
+      "port": 41000
+    },
+    {
+      "country": "JP",
+      "description": null,
+      "designator": 44064,
+      "ipv4": "116.91.197.3",
+      "ipv6": null,
+      "name": "JP-JAPAN",
+      "port": 41000
+    },
+    {
+      "country": "JP",
+      "description": null,
+      "designator": 44120,
+      "ipv4": "153.172.125.46",
+      "ipv6": null,
+      "name": "Japan 44120",
+      "port": 41000
+    },
+    {
+      "country": "KR",
+      "description": null,
+      "designator": 45000,
+      "ipv4": "222.110.59.176",
+      "ipv6": null,
+      "name": "450IPSC2-P25",
+      "port": 41000
+    },
+    {
+      "country": "KR",
+      "description": "<p>&lt;p&gt;DS5QDR DV HAM World&lt;/p&gt;</p>",
+      "designator": 45001,
+      "ipv4": "158.180.80.27",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "HK",
+      "description": null,
+      "designator": 45401,
+      "ipv4": "34.168.119.91",
+      "ipv6": null,
+      "name": "TG-45401 Hong Kong",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": "<p>46001 P25 Link TG46001, China</p>",
+      "designator": 46001,
+      "ipv4": "222.128.4.82",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46002,
+      "ipv4": "39.96.117.224",
+      "ipv6": null,
+      "name": "46002",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": "<p>&nbsp;TG46005,China</p>",
+      "designator": 46005,
+      "ipv4": "47.109.24.90",
+      "ipv6": null,
+      "name": "P25-TG46005",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": "<p>P25 Link to BM TG46008, Region 8 of China</p>",
+      "designator": 46008,
+      "ipv4": "8.154.40.3",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": "<p>46010 P25 Link TG46010, Beijing, China</p>",
+      "designator": 46010,
+      "ipv4": "222.128.4.82",
+      "ipv6": null,
+      "name": null,
+      "port": 41002
+    },
+    {
+      "country": "CN",
+      "description": "<p>P25 Link to BM TG46020, Region 7 of China</p>",
+      "designator": 46020,
+      "ipv4": "8.163.29.23",
+      "ipv6": null,
+      "name": "CROSS TG46020",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": "<p>Link to BM TG46023, Chongqing, China</p>",
+      "designator": 46023,
+      "ipv4": "47.109.55.52",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46085,
+      "ipv4": "120.76.96.210",
+      "ipv6": null,
+      "name": "P25 TG46085 BM46085",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46087,
+      "ipv4": "8.137.160.70",
+      "ipv6": null,
+      "name": "P25_46087",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": "<p>P25 TG46351 ( 此反射器与DMR BM TG46351 互通）</p>",
+      "designator": 46351,
+      "ipv4": "47.93.5.94",
+      "ipv6": null,
+      "name": "Cross 2 BM46351",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46666,
+      "ipv4": "47.104.203.194",
+      "ipv6": null,
+      "name": "DMRISGOOD",
+      "port": 41000
+    },
+    {
+      "country": "CN",
+      "description": "<p>纯p25模式通联</p>",
+      "designator": 46888,
+      "ipv4": "106.55.226.111",
+      "ipv6": null,
+      "name": "TG46888 only P25",
+      "port": 41000
+    },
+    {
+      "country": "BD",
+      "description": null,
+      "designator": 47070,
+      "ipv4": "44.27.133.131",
+      "ipv6": null,
+      "name": "S21ALT P25 74070 Test",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>Virginia Statewide Operations</p>",
+      "designator": 47100,
+      "ipv4": "178.156.171.181",
+      "ipv6": null,
+      "name": "Virginia Ops Primary TG 7A",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>\"Seven Bravo\" | Virginia TAC 1 [Secondary 1]</p>",
+      "designator": 47101,
+      "ipv4": "178.156.171.181",
+      "ipv6": null,
+      "name": "Virginia TAC 1 7B",
+      "port": 41002
+    },
+    {
+      "country": "US",
+      "description": "<p>\"Seven Charlie\" | Virginia TAC 2 [Secondary 2]</p>",
+      "designator": 47102,
+      "ipv4": "178.156.171.181",
+      "ipv6": null,
+      "name": "Virginia TAC 2 7C",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": "<p>\"Seven Delta\" | Virginia TAC 3 [Secondary 3]<br>DMR X-Mode to 3161 BM Richmond Metro&nbsp;</p>",
+      "designator": 47103,
+      "ipv4": "178.156.171.181",
+      "ipv6": "2a01:4ff:f0:b588::1",
+      "name": "Virginia TAC 3 7D DMR X-MODE",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>P25 reflector for the Sin City Repeater Group, Inc. in Las Vegas, Nevada. Operated by N4NJJ and provided for amateur radio communications throughout Southern Nevada and beyond.</p>",
+      "designator": 47366,
+      "ipv4": "172.235.49.240",
+      "ipv6": null,
+      "name": "Sin City Repeater Group",
+      "port": 41000
+    },
+    {
+      "country": "MY",
+      "description": "<table class=\"wikitable table table-striped table-bordered\">\r\n<tbody>\r\n<tr>\r\n<td>Malaysia-NET Wires-X Room 24060 &amp; YSF Bridge (#59331 #11714 #18807) &amp; DSTAR XLX/DCS/REF/XRF 522D &amp; P25 TG50210</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "designator": 50210,
+      "ipv4": "103.197.58.223",
+      "ipv6": null,
+      "name": "Malaysia-NET Digital P25 Room",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p><em>This reflector is connected to an allstar network and tgif network. Connections can be changed via the dashboard.</em></p>",
+      "designator": 50224,
+      "ipv4": "137.220.63.74",
+      "ipv6": null,
+      "name": "KG4NWE HUB",
+      "port": 41000
+    },
+    {
+      "country": "MY",
+      "description": "<p>Malaysia Canton Channel - TG50288</p>\r\n<p>D-Star XLX522-Y &lt;&gt; P25-TG50288 &lt;&gt; NXDN-50288 &lt;&gt; DMR-TG50288</p>\r\n<p>Special thanks to 9W2LWK for all the effort, and to 9W3SPY for providing the NXDN host.</p>",
+      "designator": 50288,
+      "ipv4": "103.197.58.223",
+      "ipv6": null,
+      "name": "Malaysia Canton Channel",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p data-path-to-node=\"2,0\"><strong data-path-to-node=\"2,0\" data-index-in-node=\"0\">Welcome to the [ALL IS WELCOME/50405] P25 Reflector!</strong></p>\r\n<p data-path-to-node=\"2,1\">This reflector is an open, friendly digital hub created to bridge operators across the globe. Powered by Project 25 digital audio, our goal is to provide clear, reliable communications and a welcoming space for technical discussion, ragchewing, and testing.</p>\r\n<p data-path-to-node=\"2,2\">Whether you&rsquo;re keying up through a local MMDVM hotspot or a full-power P25 repeater system, all licensed amateur radio operators are welcome to link in and join the conversation. Jump on, drop your callsign, and say hello!</p>",
+      "designator": 50405,
+      "ipv4": "74.140.246.32",
+      "ipv6": null,
+      "name": "ALL IS WELCOME",
+      "port": 41896
+    },
+    {
+      "country": "AU",
+      "description": "<p><strong>VK Nets Hub</strong><br><strong>M17</strong>: 434 E, <strong>ASL</strong>: 572982, <strong>YSF</strong>: 50500 (AU-VK-DVAU50500), <strong>NXDN</strong>: 50500, bridged to DVAU DMR 50500</p>",
+      "designator": 50500,
+      "ipv4": "45.124.54.132",
+      "ipv6": null,
+      "name": "VK Nets Hub",
+      "port": 41001
+    },
+    {
+      "country": "AU",
+      "description": "<p><strong>VK Calling Hub</strong><br><strong>M17</strong>: 434 B, <strong>ASL</strong>: 572981, <strong>YSF</strong>: 50505 (AU-VK-DVAU505), <strong>NXDN</strong>: 50505, bridged to DVAU DMR 505</p>",
+      "designator": 50505,
+      "ipv4": "45.124.54.132",
+      "ipv6": null,
+      "name": "VK Calling Hub",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>50525 P25 Reflector</p>",
+      "designator": 50525,
+      "ipv4": "103.1.187.140",
+      "ipv6": null,
+      "name": "50525 P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>Pride Network Multimode Reflector</p>",
+      "designator": 50535,
+      "ipv4": "112.213.34.65",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>FreeSTAR System-X VK P25</p>",
+      "designator": 50536,
+      "ipv4": "112.213.34.65",
+      "ipv6": null,
+      "name": null,
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": "<p>This is going to be a p25 reflector for the Kilowatt Amateur Radio Club K0KWC&nbsp;</p>",
+      "designator": 50592,
+      "ipv4": "38.255.155.72",
+      "ipv6": null,
+      "name": "Kilowatt Amateur Radio Club p25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 50964,
+      "ipv4": "45.32.218.77",
+      "ipv6": null,
+      "name": "LARK",
+      "port": 41000
+    },
+    {
+      "country": "ID",
+      "description": null,
+      "designator": 51051,
+      "ipv4": "45.198.151.5",
+      "ipv6": null,
+      "name": "DGI P25",
+      "port": 41003
+    },
+    {
+      "country": "ID",
+      "description": "<p>Indonesia P25 Reflector linked to DMR TG 51075</p>",
+      "designator": 51075,
+      "ipv4": "103.89.6.27",
+      "ipv6": null,
+      "name": "Indonesia P25 Talkgroup 51075",
+      "port": 41000
+    },
+    {
+      "country": "ID",
+      "description": null,
+      "designator": 51091,
+      "ipv4": "45.198.151.5",
+      "ipv6": null,
+      "name": "DGI Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 51547,
+      "ipv4": "107.152.46.246",
+      "ipv6": null,
+      "name": null,
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 52001,
+      "ipv4": "103.91.204.59",
+      "ipv6": null,
+      "name": "10Watts Conferences",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": "<p>Thailand P25 talkgroup 52012 operated by the Volunteer Radio Association (VRA), sysop E25FGL. It is peered into XLXE2H module B, so P25 users can talk with D-STAR, DMR, YSF, M17 and NXDN TG 52012 users.</p>",
+      "designator": 52012,
+      "ipv4": "209.15.117.65",
+      "ipv6": null,
+      "name": "E2HUB Thailand - VRA",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": "<p>P25 Link XLX149 Modules C</p>",
+      "designator": 52032,
+      "ipv4": "122.154.140.136",
+      "ipv6": "2001:c38:9307:0:226:b9ff:fe36:32e6",
+      "name": null,
+      "port": 41009
+    },
+    {
+      "country": "TH",
+      "description": "<p>Interlink to XLX138 Module P<br><a href=\"https://xlx138.freeddns.org/\">https://xlx138.freeddns.org</a></p>",
+      "designator": 52138,
+      "ipv4": "103.195.7.20",
+      "ipv6": null,
+      "name": "XLX138 Module P",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": "<p>P25 Link XLX149 Modules R</p>",
+      "designator": 52149,
+      "ipv4": "122.154.140.136",
+      "ipv6": "2001:c38:9307:0:226:b9ff:fe36:32e6",
+      "name": null,
+      "port": 41005
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 52515,
+      "ipv4": "71.126.12.187",
+      "ipv6": null,
+      "name": "N2UGS the MIGHTY 444 WA2HKS",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": "<p>Bridged to DVNZ DMR 530</p>",
+      "designator": 53035,
+      "ipv4": "45.124.54.132",
+      "ipv6": null,
+      "name": "NZ Calling",
+      "port": 41003
+    },
+    {
+      "country": "US",
+      "description": "<p>Waltham MA P25 Users</p>",
+      "designator": 53347,
+      "ipv4": "66.228.41.19",
+      "ipv6": "2600:3c03::2000:f7ff:fee4:fab7",
+      "name": "Waltham P25",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 54100,
+      "ipv4": "124.122.253.167",
+      "ipv6": null,
+      "name": "THAILAND Bridge to XLX727C",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 54159,
+      "ipv4": "174.103.235.12",
+      "ipv6": null,
+      "name": "Northeast Wisconsin",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 56169,
+      "ipv4": "57.138.142.16",
+      "ipv6": null,
+      "name": "N5QP NE Oklahoma P25",
+      "port": 41000
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 56429,
+      "ipv4": "217.155.217.4",
+      "ipv6": null,
+      "name": "Wyre Forest P25 Link",
+      "port": 41000
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 58907,
+      "ipv4": "44.32.81.27",
+      "ipv6": null,
+      "name": "URF162",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 60606,
+      "ipv4": "162.230.255.145",
+      "ipv6": null,
+      "name": "W8VD",
+      "port": 41020
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 60777,
+      "ipv4": "162.230.255.145",
+      "ipv6": null,
+      "name": "US-WHOCARES",
+      "port": 41001
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 61668,
+      "ipv4": "73.2.133.99",
+      "ipv6": null,
+      "name": "All Are Welcome",
+      "port": 41010
+    },
+    {
+      "country": "US",
+      "description": "<p>926.775 P25 (Phase 1) TG62238 NAC293 in Middle River, Maryland, USA near the Chesapeake Bay. KC3YGF ALL BANDS - ALL MODES</p>",
+      "designator": 62238,
+      "ipv4": "71.179.96.25",
+      "ipv6": null,
+      "name": "KC3YGF Middle River, Maryland, USA",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>NC4ES Workgroup Cluster Radio System:</p>\r\n<p>Our mission is to ensure the delivery of healthcare services that protect the health and well-being of the residents and guests of North Carolina before, during, and after events that may overwhelm the healthcare system.</p>",
+      "designator": 62437,
+      "ipv4": "165.227.189.229",
+      "ipv6": null,
+      "name": "NC4ES",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p>KE7WIL P25 Reflector 64189 bridged to AllStarLink node 641890.</p>",
+      "designator": 64189,
+      "ipv4": "72.222.219.41",
+      "ipv6": null,
+      "name": "KE7WIL P25 TG 64189",
+      "port": 41010
+    },
+    {
+      "country": "RE",
+      "description": null,
+      "designator": 64701,
+      "ipv4": "84.247.131.227",
+      "ipv6": null,
+      "name": "64701 REUNION ISLAND",
+      "port": 41000
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 65050,
+      "ipv4": "101.167.170.95",
+      "ipv6": null,
+      "name": "P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": "<p><strong data-start=\"180\" data-end=\"232\" data-is-only-node=\"\">65102 Utah High Desert Amateur Radio Club Bridge</strong> &mdash; based in Salt Lake and Utah Counties, this system links our local 220 MHz repeaters (plus two additional repeaters in St George, UT) with <strong data-start=\"373\" data-end=\"398\">DMR talk-group 313040, YSF 65102</strong> and the <strong data-start=\"407\" data-end=\"446\">EchoLink conference server <em data-start=\"436\" data-end=\"444\">KF7KGN</em></strong>, providing seamless P25 &harr; DMR &harr; EchoLink connectivity for amateurs across the Wasatch Front and southern Utah.</p>",
+      "designator": 65102,
+      "ipv4": "44.27.137.117",
+      "ipv6": null,
+      "name": "Utah High Desert Amateur Radio Club Bridge",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 65123,
+      "ipv4": "45.33.22.225",
+      "ipv6": null,
+      "name": "MRN P25 Reflector",
+      "port": 41000
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 65300,
+      "ipv4": "163.245.222.15",
+      "ipv6": null,
+      "name": "KQ4WZE Reflector",
+      "port": 41000
+    }
+  ]
+}

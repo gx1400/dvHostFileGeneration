@@ -1,0 +1,4436 @@
+{
+  "_attribution": "Reflector data provided by DVRef — https://dvref.com/",
+  "_generated_at": "2026-12-26T22:11:32Z",
+  "_license": "CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/",
+  "_modified": "Reformatted by dvHostFileGeneration: fields renamed, normalised and validated; unusable records removed.",
+  "reflectors": [
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 12,
+      "ipv4": "217.160.209.125",
+      "ipv6": null,
+      "name": "TG12 SPAIN LOCAL",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": "<p><strong>(WWW) Spanish NXDN</strong> <strong class=\"Yjhzub\">World Wide Reflector&nbsp; ONLY NXDN&nbsp;</strong></p>",
+      "designator": 14,
+      "ipv4": "57.131.25.19",
+      "ipv6": null,
+      "name": "(WWW) Spanish NXDN",
+      "port": 41401
+    },
+    {
+      "country": "BR",
+      "description": "<p>NXDN TG 26 do XLX026 Brasil, ligado ao m&oacute;dulo G, junto com D-STAR, DMR, C4FM/YSF, M17 e P25. Porta UDP 41400. Para desconectar: TG 9999. Instru&ccedil;&otilde;es: https://xlx026.net/modulos. Respons&aacute;vel: PU2PNY. | English: NXDN TG 26 of XLX026 Brazil, bridged to module G together with D-STAR, DMR, C4FM/YSF, M17 and P25.</p>",
+      "designator": 26,
+      "ipv4": "82.152.175.30",
+      "ipv6": null,
+      "name": "XLX026 Brasil",
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": "<p><span style=\"vertical-align: inherit;\"><span style=\"vertical-align: inherit;\">Interlink XLX138 Module B&nbsp;</span></span><br><a href=\"https://xlx138.freeddns.org/\"><span style=\"vertical-align: inherit;\"><span style=\"vertical-align: inherit;\">https://xlx138.freeddns.org</span></span></a><br><br>Analog Digital Radio Thailand Team</p>",
+      "designator": 38,
+      "ipv4": "103.195.7.20",
+      "ipv6": null,
+      "name": "XLX138 Module B",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p>XLX049C-REF049C-BM TG 312543</p>",
+      "designator": 49,
+      "ipv4": "54.237.10.173",
+      "ipv6": "2600:1f18:26b8:4a00:6245:7d20:9e02:f216",
+      "name": "XLX049 NXDN bridged to XLX049C",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>XLX.TNHAMS.NET Californa XLX LINK WITH TENNESSE&nbsp;</p>",
+      "designator": 76,
+      "ipv4": "15.204.116.55",
+      "ipv6": null,
+      "name": "XLX Californa Tennesee",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 88,
+      "ipv4": "51.195.202.172",
+      "ipv6": null,
+      "name": "Cumbriacq-VEX",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 91,
+      "ipv4": "194.164.167.181",
+      "ipv6": null,
+      "name": "World Wide",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p>New England Digital Radio KC1VAX</p>\r\n<p>&nbsp;</p>",
+      "designator": 97,
+      "ipv4": "140.82.24.7",
+      "ipv6": null,
+      "name": "URF097",
+      "port": 41400
+    },
+    {
+      "country": "GR",
+      "description": null,
+      "designator": 100,
+      "ipv4": "79.129.234.51",
+      "ipv6": null,
+      "name": "NXDN 100",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>KR9RK multi-mode reflector. &nbsp;Linked to our repeaters daily @ 5PM CST/DST for the Happy Hour Un-Net.</p>",
+      "designator": 104,
+      "ipv4": "209.225.101.170",
+      "ipv6": "2606:4700:3035::6815:3f52",
+      "name": "URF104",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": "<p>NXDN TG 116. Connected to TGIF TG116, SystemX TG116 &amp; IPSC2-FreeSTAR TG116 SLOT1.</p>",
+      "designator": 116,
+      "ipv4": "81.136.218.49",
+      "ipv6": null,
+      "name": "116 TGIF",
+      "port": 41403
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 121,
+      "ipv4": "82.88.0.128",
+      "ipv6": null,
+      "name": "XLX121 NXDN  TG121",
+      "port": 41401
+    },
+    {
+      "country": "ES",
+      "description": "<p>Multireflector Galicia</p>",
+      "designator": 127,
+      "ipv4": "83.37.116.42",
+      "ipv6": null,
+      "name": "NXDN EA1RKF",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Central Wisconsin Digital Network</p>\r\n<p>Call - TG 4001 | DG-ID 10 | P25 TG 131 | NXDN TG 131</p>\r\n<p>Tac 1 - TG 4002 | DG-ID 11 | P25 TG 1311 | NXDN TG 1311</p>\r\n<p>Tac 2 - TG 4003 | DG-ID 12 | P25 TG 1312 | NXDN TG 1312&nbsp;</p>\r\n<p>&nbsp;</p>\r\n<p>P25 TG 1311 | Tac 1</p>\r\n<p>P25 TG 1312 | Tac 2</p>\r\n<p>NXDN TG 131 | Call</p>\r\n<p>NXDN TG 1311 | Tac 1</p>\r\n<p>NXDN TG 1312 | Tac 2</p>",
+      "designator": 131,
+      "ipv4": "68.115.14.213",
+      "ipv6": null,
+      "name": "CenWis Call",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 137,
+      "ipv4": "78.138.0.61",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": "<p>Interlink to XLX138 Module X<br><a href=\"https://xlx138.freeddns.org/\">https://xlx138.freeddns.org</a><br><br>Analog Digital Radio Thailand Team</p>",
+      "designator": 138,
+      "ipv4": "103.195.7.20",
+      "ipv6": null,
+      "name": "XLX138 XNexus",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 139,
+      "ipv4": "35.182.55.222",
+      "ipv6": null,
+      "name": "Maine 139 NXDN",
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": "<p>NXDN Link XLX148 Modules X-Nexus</p>",
+      "designator": 148,
+      "ipv4": "122.154.141.51",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": "<p>NXDN Link XLX149 Modules X-Nexus</p>",
+      "designator": 149,
+      "ipv4": "122.154.140.136",
+      "ipv6": "2001:c38:9307:0:226:b9ff:fe36:32e6",
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "GR",
+      "description": "<p>NXDN 165 Reflector of Digital Voice GREECE.</p>",
+      "designator": 165,
+      "ipv4": "46.12.10.89",
+      "ipv6": null,
+      "name": "NXDN165-Digital Voice GREECE",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": "<p>Recently upgraded from XLXd, our reflector is now based in URFd and supports all available modes.</p>\r\n<p>It is also linked to ASL-621821, TGIF TG178, EchoLink G4BUX-L, Peanut XLX178A and GB3HH.</p>\r\n<p>We are currently implementing a \"Live Stream\" but it has only just gone live and in a very early testing phase.</p>",
+      "designator": 178,
+      "ipv4": "80.229.161.124",
+      "ipv6": "2606:4700:3031::ac43:dd42",
+      "name": "URF178",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 184,
+      "ipv4": "44.27.143.69",
+      "ipv6": null,
+      "name": "AARN NXDN",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 186,
+      "ipv4": "45.76.70.28",
+      "ipv6": null,
+      "name": "FLEX RADIO MULTIMODE NETWORK",
+      "port": 41400
+    },
+    {
+      "country": "NL",
+      "description": "<p>VEX-NLD TG200</p>",
+      "designator": 200,
+      "ipv4": "159.173.136.37",
+      "ipv6": null,
+      "name": "VEX-NL-NXDN",
+      "port": 41400
+    },
+    {
+      "country": "GR",
+      "description": "<p>NXDN - TG202&nbsp; HELLAS Zone Net!</p>",
+      "designator": 202,
+      "ipv4": "46.59.68.211",
+      "ipv6": null,
+      "name": "HELLAS Zone",
+      "port": 41400
+    },
+    {
+      "country": "NL",
+      "description": null,
+      "designator": 204,
+      "ipv4": "185.94.244.38",
+      "ipv6": null,
+      "name": "Nxdn NL",
+      "port": 41400
+    },
+    {
+      "country": "NL",
+      "description": "<p>Talkgroup Almere</p>\r\n<p>http://nxdn-almere</p>",
+      "designator": 205,
+      "ipv4": "87.106.80.104",
+      "ipv6": "2a01:239:45d:e800::1",
+      "name": "Talkgroup Almere",
+      "port": 42400
+    },
+    {
+      "country": "NL",
+      "description": "<div class=\"n4sEPd\">\r\n<div class=\"FFpbKc\">\r\n<div class=\"xMmqsf\">\r\n<div class=\"nidPne\">\r\n<div data-show-delay-ms=\"250\" data-append-to-body=\"true\" data-propagate-tooltip-mouseover-events=\"true\" data-anchor-corner=\"bottom-left\" data-enable-skip-handler=\"true\" data-popup-corner=\"top-left\">\r\n<div class=\"dig2sb\">\r\n<div class=\"scLCMd\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n<div class=\"QcsUad BDJ8fb BLojaf sMVRZe hCXDsb wneUed\">\r\n<div class=\"usGWQd\">\r\n<div class=\"KkbLmb\">\r\n<div class=\"lRu31\" dir=\"ltr\"><span class=\"HwtZe\" lang=\"en\"><span class=\"jCAhz ChMk0b\"><span class=\"ryNqvb\">NXDN reflector&nbsp;</span></span><span class=\"jCAhz ChMk0b\"><span class=\"ryNqvb\">on a Raspberry Pi 4. The intention is to keep the reflector active 24/7.</span></span> </span></div>\r\n<div class=\"lRu31\" dir=\"ltr\"><span class=\"HwtZe\" lang=\"en\"><span class=\"jCAhz ChMk0b\"><span class=\"ryNqvb\">The reflector is sometimes offline for maintenance,</span></span></span></div>\r\n</div>\r\n</div>\r\n</div>\r\n<p>&nbsp;</p>",
+      "designator": 207,
+      "ipv4": "62.131.153.244",
+      "ipv6": "2a02:a45b:5b1f:0:d26d:c9ff:fefc:a9c0",
+      "name": "Talkgroup Nieuwegein",
+      "port": 41400
+    },
+    {
+      "country": "AD",
+      "description": "<p>Andorra Multiprotocol</p>",
+      "designator": 213,
+      "ipv4": "143.47.34.183",
+      "ipv6": null,
+      "name": "URF213",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 214,
+      "ipv4": "161.97.73.43",
+      "ipv6": null,
+      "name": "NXDN Treehouse SPAIN",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p>Minimalist multimode XLX reflector supporting D-STAR, DMR, M17, NXDN, P25, YSF and AllStar.&nbsp;</p>\r\n<p style=\"padding-left: 40px;\">Module B has full transcoding</p>\r\n<p style=\"padding-left: 40px;\">All other modules are mode specific</p>",
+      "designator": 217,
+      "ipv4": "71.114.76.141",
+      "ipv6": null,
+      "name": "URF217",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>NXDN Bridge to the Chaverim XLX218 reflector.</p>",
+      "designator": 218,
+      "ipv4": "138.128.247.74",
+      "ipv6": null,
+      "name": "Chaverim NXDN Bridge",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 224,
+      "ipv4": "57.131.25.19",
+      "ipv6": null,
+      "name": "TG 224 NXDN",
+      "port": 41402
+    },
+    {
+      "country": "RO",
+      "description": "<p>Romania YO 226 NXDN Reflector</p>",
+      "designator": 226,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": "Romania NXDN YO",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Southwest Florida NXDN Reflector (239) - Part of the SWFL-Link system sponsored by Fort Myers Amateur Radio Club.</p>\r\n<p>&nbsp;</p>",
+      "designator": 239,
+      "ipv4": "108.253.236.228",
+      "ipv6": null,
+      "name": "SW Florida NXDN Reflector",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": "<p>Welcome.</p>\r\n<p>This is our \"test\" reflector such that we can validate any updates/tweaks before applying to our main reflector URF178.</p>\r\n<p>We welcome all to use either/both URF178 and URFBUX which are usually peered/linked.</p>",
+      "designator": 241,
+      "ipv4": "89.22.197.39",
+      "ipv6": null,
+      "name": "URFBUX",
+      "port": 41400
+    },
+    {
+      "country": "FI",
+      "description": "<p>Cross-mode NXDN reflector for Finland, bridged to DMR and Fusion. NXDN group calls to TG 244 are converted to DMR TG 9 and Fusion (YSF 00244) and back, so NXDN, DMR and Fusion users can talk to each other. Open reflector, no password. Host 5.61.88.113, port 41400.</p>",
+      "designator": 244,
+      "ipv4": "5.61.88.113",
+      "ipv6": null,
+      "name": "Cross-mode DMR link",
+      "port": 41400
+    },
+    {
+      "country": "JP",
+      "description": null,
+      "designator": 245,
+      "ipv4": "153.164.33.128",
+      "ipv6": null,
+      "name": "URF245",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 247,
+      "ipv4": "84.18.237.117",
+      "ipv6": null,
+      "name": "UK RAGCHEW",
+      "port": 41400
+    },
+    {
+      "country": "UA",
+      "description": "<p>URF256 is a multimode digital voice reflector operated by Odessa Radio Link in Ukraine. Supports D-Star, DMR, YSF, M17, NXDN and P25. Part of the ORLink and PTT Voice infrastructure.</p>",
+      "designator": 255,
+      "ipv4": "178.136.97.107",
+      "ipv6": null,
+      "name": "URF256",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 256,
+      "ipv4": "45.32.172.166",
+      "ipv6": null,
+      "name": "WX4ALA",
+      "port": 41400
+    },
+    {
+      "country": "UA",
+      "description": "<p>NXDN talkgroup 257 of the Ukrainian XLX257 multiprotocol reflector. It is bridged to XLX257 module A (UA National), which also links BrandMeister TG 2555, YSF 96005, D-STAR XLX257 A and the other modes of XLX257. Sysop: UW0WU. Dashboard: <a href=\"https://xlxd257.uw0wu.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://xlxd257.uw0wu.com/</a></p>",
+      "designator": 257,
+      "ipv4": "45.89.91.89",
+      "ipv6": null,
+      "name": "UA National - XLX257-A - BM TG2555",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 278,
+      "ipv4": "44.27.138.44",
+      "ipv6": null,
+      "name": "XLX278",
+      "port": 41400
+    },
+    {
+      "country": "BG",
+      "description": "<p>NXDN2DMR&nbsp; &nbsp;ADN systems BG TG284</p>",
+      "designator": 284,
+      "ipv4": "77.77.61.52",
+      "ipv6": null,
+      "name": "URF284",
+      "port": 41400
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN T&Uuml;RKİYE 286<br><br></p>",
+      "designator": 286,
+      "ipv4": "93.186.113.147",
+      "ipv6": "2a00:1d32:5b0:16a7:46a8:ac79:ad14:9c15",
+      "name": "NXDN TÜRKİYE",
+      "port": 41400
+    },
+    {
+      "country": "SI",
+      "description": "<p>Slovenian Talk Group - connected to DMR TG293.</p>",
+      "designator": 293,
+      "ipv4": "193.189.165.122",
+      "ipv6": "2a00:ee2:6100:1810::22",
+      "name": "NXDN Slovenia 293",
+      "port": 41400
+    },
+    {
+      "country": "MK",
+      "description": null,
+      "designator": 294,
+      "ipv4": "46.217.85.116",
+      "ipv6": null,
+      "name": "NXDN-MKD",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": "<p>Hosted in Perth, Western Australia.</p>\r\n<p>Module A transcoded with tcd and DVStick30</p>",
+      "designator": 306,
+      "ipv4": "103.1.187.251",
+      "ipv6": null,
+      "name": "URF306",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>I am building a server that can connect many modes.&nbsp; It is currently in beta and being tested.&nbsp; Feel free to test it out and let me know what issues you find so I can fix them.</p>",
+      "designator": 312,
+      "ipv4": "44.27.44.254",
+      "ipv6": null,
+      "name": "URF312",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>QuadNet NXDN Reflector Bridged to QuadNet Array TG-320</p>",
+      "designator": 320,
+      "ipv4": "3.21.215.45",
+      "ipv6": null,
+      "name": "QuadNet NXDN Reflector",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 327,
+      "ipv4": "64.177.61.233",
+      "ipv6": null,
+      "name": "URF327",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 333,
+      "ipv4": "44.27.139.150",
+      "ipv6": null,
+      "name": "W2NJR Linked Repeater System",
+      "port": 43000
+    },
+    {
+      "country": "US",
+      "description": "<p>SWLA-LINK NXDN 337</p>",
+      "designator": 337,
+      "ipv4": "144.202.25.92",
+      "ipv6": null,
+      "name": "SWLA-LINK",
+      "port": 41400
+    },
+    {
+      "country": "BG",
+      "description": "<p>Linked to ADN Systems Bulgaria TG284</p>",
+      "designator": 359,
+      "ipv4": "46.10.205.134",
+      "ipv6": null,
+      "name": "URF359",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 396,
+      "ipv4": "96.44.137.162",
+      "ipv6": null,
+      "name": "US-KEYWORK",
+      "port": 41040
+    },
+    {
+      "country": "US",
+      "description": "<p>LINKED TO YSF 99797, P25 TG400 and TGIF 239</p>",
+      "designator": 401,
+      "ipv4": "68.229.91.170",
+      "ipv6": null,
+      "name": "N1LMA DIGITAL",
+      "port": 41400
+    },
+    {
+      "country": "CA",
+      "description": null,
+      "designator": 405,
+      "ipv4": "66.179.209.30",
+      "ipv6": null,
+      "name": "XLX405 - NXDN",
+      "port": 41405
+    },
+    {
+      "country": "US",
+      "description": "<p>KN6RBP Experimental Bridge</p>",
+      "designator": 418,
+      "ipv4": "47.181.192.141",
+      "ipv6": null,
+      "name": "URF418",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 419,
+      "ipv4": "38.179.42.63",
+      "ipv6": null,
+      "name": "Toledo Amateur Digital Association",
+      "port": 41040
+    },
+    {
+      "country": "CA",
+      "description": null,
+      "designator": 420,
+      "ipv4": "173.246.29.165",
+      "ipv6": null,
+      "name": "VE2SUS REF420",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Parker County Regional Radio &amp; Meshtastic Network</p>",
+      "designator": 425,
+      "ipv4": "155.138.252.204",
+      "ipv6": null,
+      "name": "URF425",
+      "port": 41400
+    },
+    {
+      "country": "CA",
+      "description": null,
+      "designator": 427,
+      "ipv4": "74.208.73.126",
+      "ipv6": null,
+      "name": "XLX427A - NXDN TG427",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 440,
+      "ipv4": "107.172.92.67",
+      "ipv6": null,
+      "name": "NC-440",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Multi-mode transcoded reflector - D-STAR, DMR, YSF, P25, NXDN and M17 all meet on module A.</p>",
+      "designator": 450,
+      "ipv4": "192.129.133.84",
+      "ipv6": null,
+      "name": "URF666",
+      "port": 41400
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 461,
+      "ipv4": "120.197.207.2",
+      "ipv6": null,
+      "name": "URFPRC",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 478,
+      "ipv4": "35.232.151.255",
+      "ipv6": null,
+      "name": "URF478",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 482,
+      "ipv4": "44.27.17.237",
+      "ipv6": null,
+      "name": "XLX482 Module B",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>DMR, YSF, NXDN and P25 modes supported and bridged together (cross-mode).</p>\n<p>YSF Default Module is \"E\" (DMR XLX 493 Module E); the WPSD Chat... bridged with DMR, YSF-00493, YSF-80364 and NXDN/P25 TG 493.</p>\n<p>And all modes are also bridged to DMR SystemX TG 493</p>",
+      "designator": 493,
+      "ipv4": "104.218.221.46",
+      "ipv6": null,
+      "name": "WPSD-VEX493",
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": "<p>NXDN Reflector 505 Thailand By HS9STL</p>",
+      "designator": 505,
+      "ipv4": "44.32.81.15",
+      "ipv6": null,
+      "name": "NXDN 505 Reflector Thailand",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 517,
+      "ipv4": "66.153.152.203",
+      "ipv6": null,
+      "name": "URF517",
+      "port": 41400
+    },
+    {
+      "country": "NZ",
+      "description": null,
+      "designator": 530,
+      "ipv4": "119.224.24.141",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>External NXDN Reflector transcoded to DMR, and &nbsp;linked to URF045E</p>",
+      "designator": 545,
+      "ipv4": "54.85.206.3",
+      "ipv6": null,
+      "name": null,
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 609,
+      "ipv4": "67.205.135.215",
+      "ipv6": null,
+      "name": "Southern NJ Area",
+      "port": 41040
+    },
+    {
+      "country": "US",
+      "description": "<p>HRCC Link is a system of linked DV modes created for the<br>Ham Radio Crash Course community.</p>",
+      "designator": 621,
+      "ipv4": "15.218.44.59",
+      "ipv6": null,
+      "name": "URF621",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>https://n2fed.net</p>",
+      "designator": 654,
+      "ipv4": "45.79.175.220",
+      "ipv6": null,
+      "name": "N2FED",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>KK6RQ TAC-2</p>",
+      "designator": 665,
+      "ipv4": "173.26.24.213",
+      "ipv6": null,
+      "name": null,
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 693,
+      "ipv4": "44.27.131.126",
+      "ipv6": null,
+      "name": "QQ-NET",
+      "port": 41040
+    },
+    {
+      "country": "NL",
+      "description": "<p>Experimental Reflector of PD3RFR</p>",
+      "designator": 700,
+      "ipv4": "217.122.135.52",
+      "ipv6": null,
+      "name": "URF700",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Rural Minnesota 707 - linked to P25, YSF, DMR (via TGIF network)</p>",
+      "designator": 707,
+      "ipv4": "208.107.151.85",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "NL",
+      "description": null,
+      "designator": 711,
+      "ipv4": "94.72.113.36",
+      "ipv6": null,
+      "name": "NXDN Global by David PA7LIM",
+      "port": 41400
+    },
+    {
+      "country": "JP",
+      "description": null,
+      "designator": 712,
+      "ipv4": "194.233.84.116",
+      "ipv6": null,
+      "name": "NXDN Reflector 712",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 718,
+      "ipv4": "66.45.238.67",
+      "ipv6": null,
+      "name": "URF718",
+      "port": 41400
+    },
+    {
+      "country": "CL",
+      "description": null,
+      "designator": 730,
+      "ipv4": "186.64.123.59",
+      "ipv6": null,
+      "name": "BM TG730 Chile",
+      "port": 41400
+    },
+    {
+      "country": "CO",
+      "description": null,
+      "designator": 732,
+      "ipv4": "190.67.249.205",
+      "ipv6": null,
+      "name": "Café Digital Colombia",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>DVMproject MM - KN6TYF</p>",
+      "designator": 747,
+      "ipv4": "108.64.76.86",
+      "ipv6": null,
+      "name": null,
+      "port": 41401
+    },
+    {
+      "country": "UY",
+      "description": null,
+      "designator": 748,
+      "ipv4": "198.245.55.26",
+      "ipv6": null,
+      "name": "UYURUGUAY.NET",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>URF760</p>\r\n<p>With a <strong>Halo Halo Network</strong>, it celebrates diversity and connection, mixing voices and cultures like the famous Filipino dessert: colorful, layered, and always refreshing. Add in the <strong>XPR Pinoy spirit</strong>, and you get a reflector that&rsquo;s proudly community‑driven, welcoming operators worldwide while keeping a strong Pinoy identity at its core.</p>\r\n<p><strong>In short:</strong> URF isn&rsquo;t just about linking modes&mdash;it&rsquo;s about linking people, networks, and cultures into one vibrant digital space.</p>",
+      "designator": 760,
+      "ipv4": "47.6.86.199",
+      "ipv6": null,
+      "name": "URF760",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 777,
+      "ipv4": "69.53.72.24",
+      "ipv6": null,
+      "name": "JesusSaves",
+      "port": 41401
+    },
+    {
+      "country": "AT",
+      "description": null,
+      "designator": 801,
+      "ipv4": "80.108.189.28",
+      "ipv6": null,
+      "name": "XLX-801",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>W4END multimode bridge - linked to TGIF TG 35749, AllStar 481550 and NXDN/P25 805</p>",
+      "designator": 805,
+      "ipv4": "173.17.194.7",
+      "ipv6": null,
+      "name": "W4END 805",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 822,
+      "ipv4": "74.207.225.34",
+      "ipv6": null,
+      "name": "NC VA Fusion NXDN",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": "<p>One of the 2 core reflectors on the UK NWMG multimode digital voice network.</p>",
+      "designator": 825,
+      "ipv4": "82.68.53.241",
+      "ipv6": null,
+      "name": "URFLAN",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>URF847 is a universal, multi-protocol digital voice reflector that supports D-Star protocols (DPlus, DCS, DExtra and G3), DMR protocols (MMDVMHost, DMR+ and NXDN), M17, P25 (using IMBE) and YSF.<br>&nbsp;<br>DCS847 A<br>REF847 A<br>XLX847 A<br>XRF847 A<br>&nbsp;<br>M17-847<br>NXDN TG 847<br>P25 TG 847<br>TGIF 30847<br>YSF 00847<br>&nbsp;<br>https://chandlerhams.org/reflector<br>&nbsp;<br>Chandler Ham Radio Club (N7CHN)</p>",
+      "designator": 847,
+      "ipv4": "98.171.104.209",
+      "ipv6": null,
+      "name": "URF847",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 850,
+      "ipv4": "98.28.196.189",
+      "ipv6": null,
+      "name": "US-HAMLINK",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Modules in use (no transcoding):<br><br>A - DMR MAIN *<br>B - DMR TAC-1<br>C - DMR TAC-2<br>D - NXDN MAIN<br>E - P25 MAIN **<br><br>* Also linked fulltime to TGIF talkgroup 865<br>** Currently experimenting with patching to my DVM core, available for use otherwise</p>",
+      "designator": 865,
+      "ipv4": "44.27.26.34",
+      "ipv6": null,
+      "name": "URF865",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>https://groups.io/g/AR902MHz/</p>",
+      "designator": 902,
+      "ipv4": "44.15.64.11",
+      "ipv6": null,
+      "name": "NXDN AR902MHz",
+      "port": 41902
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 909,
+      "ipv4": "44.32.128.17",
+      "ipv6": null,
+      "name": "XLX909 NXDN",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>910 Washington DC - Virginia - Maryland</p>",
+      "designator": 910,
+      "ipv4": "138.128.241.3",
+      "ipv6": null,
+      "name": "DC - MD -VA XLX910D",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": "<p>914 Latin America</p>",
+      "designator": 914,
+      "ipv4": "80.211.78.17",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 918,
+      "ipv4": "44.32.128.14",
+      "ipv6": "2606:4700:3032::ac43:9b9b",
+      "name": "XLX918 NXDN",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 921,
+      "ipv4": "57.128.190.202",
+      "ipv6": null,
+      "name": "CumbriaCQ.com",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 925,
+      "ipv4": "185.26.243.94",
+      "ipv6": null,
+      "name": "URF925",
+      "port": 41400
+    },
+    {
+      "country": "GR",
+      "description": "<p>2021_ADN_SYSTEMS_GREECE</p>",
+      "designator": 930,
+      "ipv4": "57.129.48.4",
+      "ipv6": null,
+      "name": "Hellenic NXDN Chat",
+      "port": 41400
+    },
+    {
+      "country": "FR",
+      "description": null,
+      "designator": 933,
+      "ipv4": "51.254.33.194",
+      "ipv6": null,
+      "name": "URF933",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>N6LKA SoCal Reflector</p>\r\n<p>This reflector is used to connect the N6LKA and AD5MT repeaters for each mode. Others are welcome to connect to this reflector.</p>",
+      "designator": 936,
+      "ipv4": "149.248.9.150",
+      "ipv6": null,
+      "name": "URFLKA",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": "<p>XLX942 NXDN</p>",
+      "designator": 942,
+      "ipv4": "18.170.163.13",
+      "ipv6": "2a05:d01c:188:4e00:75ee:eaf7:f32f:9e16",
+      "name": "XLX942",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": "<p>Ullastre NXDN Reflector TG 946 - EB6GB - Llucmajor, Mallorca, Balearic Islands, Spain. Part of the Ullastre digital amateur radio project (XLX946, YSF 00946 and AllStarLink 44944).</p>",
+      "designator": 946,
+      "ipv4": "83.49.129.138",
+      "ipv6": null,
+      "name": "ES-ULLASTRE - Mallorca",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Small Group in Temecula, CA.</p>",
+      "designator": 951,
+      "ipv4": "108.61.206.156",
+      "ipv6": null,
+      "name": "IEARG",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>NorCal - Gray</p>",
+      "designator": 960,
+      "ipv4": "104.153.109.233",
+      "ipv6": null,
+      "name": "NorCal Gray",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 1200,
+      "ipv4": "103.1.186.204",
+      "ipv6": null,
+      "name": "Florida",
+      "port": 41400
+    },
+    {
+      "country": "NL",
+      "description": null,
+      "designator": 1224,
+      "ipv4": "87.209.129.197",
+      "ipv6": null,
+      "name": "PI1DAF Almere",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 1300,
+      "ipv4": "69.133.100.253",
+      "ipv6": null,
+      "name": "Stooges",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p>Central Wisconsin Digital Network</p>\r\n<p>Call - TG 4001 | DG-ID 10 | P25 TG 131 | NXDN TG 131</p>\r\n<p>Tac 1 - TG 4002 | DG-ID 11 | P25 TG 1311 | NXDN TG 1311</p>\r\n<p>Tac 2 - TG 4003 | DG-ID 12 | P25 TG 1312 | NXDN TG 1312&nbsp;</p>\r\n<p>&nbsp;</p>",
+      "designator": 1311,
+      "ipv4": "68.115.14.213",
+      "ipv6": null,
+      "name": "CenWis Tac 1",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p>Central Wisconsin Digital Network</p>\r\n<p>Call - TG 4001 | DG-ID 10 | P25 TG 131 | NXDN TG 131</p>\r\n<p>Tac 1 - TG 4002 | DG-ID 11 | P25 TG 1311 | NXDN TG 1311</p>\r\n<p>Tac 2 - TG 4003 | DG-ID 12 | P25 TG 1312 | NXDN TG 1312&nbsp;</p>\r\n<p>&nbsp;</p>",
+      "designator": 1312,
+      "ipv4": "68.115.14.213",
+      "ipv6": null,
+      "name": "CenWis Tac 2",
+      "port": 41402
+    },
+    {
+      "country": "US",
+      "description": "<p>TG1337 K6EF</p>",
+      "designator": 1337,
+      "ipv4": "173.244.195.22",
+      "ipv6": null,
+      "name": "K6EF",
+      "port": 41040
+    },
+    {
+      "country": "TR",
+      "description": null,
+      "designator": 1453,
+      "ipv4": "141.144.206.211",
+      "ipv6": null,
+      "name": "URFTRK",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 1523,
+      "ipv4": "44.27.138.102",
+      "ipv6": null,
+      "name": "URF276",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": "<p>RF Revolution REVNET</p>",
+      "designator": 1700,
+      "ipv4": "103.142.159.46",
+      "ipv6": null,
+      "name": "URF308",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 1701,
+      "ipv4": "112.213.34.65",
+      "ipv6": null,
+      "name": "SFARG",
+      "port": 41402
+    },
+    {
+      "country": "TR",
+      "description": "Turkiye 1923",
+      "designator": 1923,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Turkiye 1923",
+      "port": 41923
+    },
+    {
+      "country": "GR",
+      "description": "<p><strong>AETHER HELLAS</strong>&nbsp;is an experimental&nbsp;<strong>Greek</strong> NXDN digital voice project.</p>\r\n<p>Initiated and currently operated by a licensed radio amateur,<br>it openly invites fellow system operators to interconnect and collaborate,<br>as well as licensed radio amateurs to connect via hotspots<br>for testing, experimentation and on-air communication.</p>\r\n<h5>What is \"Aether Hellas\"?</h5>\r\n<p>In Greek Mythology,&nbsp;<strong>Aether</strong>&nbsp;was the personification of the upper air breathed by the Gods. In early physics, it was believed to be the medium that fills the universe, allowing waves to propagate through space.<br>For us,&nbsp;<strong>Aether Hellas</strong> represents the \"invisible web\" that connects Greece to the world. It is our digital gateway that transforms the air into communication, bridging the distances between Rhodes, Thessaly, and Central Greece, uniting people and technology under a shared amateur radio vision.</p>",
+      "designator": 2021,
+      "ipv4": "157.173.36.81",
+      "ipv6": null,
+      "name": "GR-AETHER-HELLAS-NXDN",
+      "port": 41402
+    },
+    {
+      "country": "NL",
+      "description": "<p>NXDN NL-Oost Reflector</p>",
+      "designator": 2044,
+      "ipv4": "51.83.46.75",
+      "ipv6": null,
+      "name": "NXDN NL-Oost Reflector",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 2140,
+      "ipv4": "217.154.97.237",
+      "ipv6": null,
+      "name": "2140 Multi",
+      "port": 41401
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 2147,
+      "ipv4": "203.88.124.105",
+      "ipv6": null,
+      "name": "TG217",
+      "port": 41401
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 2261,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": null,
+      "port": 41401
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 2262,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": null,
+      "port": 41402
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 2263,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": null,
+      "port": 41403
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 2264,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": null,
+      "port": 41404
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 2265,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": null,
+      "port": 41405
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 2266,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": null,
+      "port": 41406
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 2267,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": null,
+      "port": 41407
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 2268,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": null,
+      "port": 41408
+    },
+    {
+      "country": "RO",
+      "description": null,
+      "designator": 2269,
+      "ipv4": "130.162.36.6",
+      "ipv6": null,
+      "name": null,
+      "port": 41409
+    },
+    {
+      "country": "US",
+      "description": "<p>Northern Michigan Linked Repeater Network URF reflector!</p>",
+      "designator": 2272,
+      "ipv4": "44.15.7.5",
+      "ipv6": null,
+      "name": "URFD7A",
+      "port": 41400
+    },
+    {
+      "country": "CZ",
+      "description": "<p>Hobby Test</p>",
+      "designator": 2301,
+      "ipv4": "80.211.223.145",
+      "ipv6": null,
+      "name": "CZ-NXDN",
+      "port": 41400
+    },
+    {
+      "country": "CZ",
+      "description": "<p>Multimode reflector by OK2USB. Module B: all modes, transcoded (D-Star, DMR, YSF, NXDN, P25, M17). Module D: D-Star. Module M: DMR TG 4013 + YSF DG-ID 22. Module Z: echo test.</p>",
+      "designator": 2302,
+      "ipv4": "185.33.145.102",
+      "ipv6": null,
+      "name": "URF144",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 2350,
+      "ipv4": "81.136.218.49",
+      "ipv6": null,
+      "name": "ChatterBOX 2350",
+      "port": 41401
+    },
+    {
+      "country": "GB",
+      "description": "<p>Bridge to Southern England for NXDN</p>",
+      "designator": 2359,
+      "ipv4": "151.241.74.132",
+      "ipv6": null,
+      "name": "Southern England 88688",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 2416,
+      "ipv4": "44.15.7.19",
+      "ipv6": null,
+      "name": "D7AUXTAC",
+      "port": 41400
+    },
+    {
+      "country": "RU",
+      "description": null,
+      "designator": 2567,
+      "ipv4": "92.241.103.46",
+      "ipv6": null,
+      "name": "Smolensk Obl. Digital network",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": "<p>URF Multimode reflector GRM [Grodzisk Mazowiecki]</p>",
+      "designator": 2605,
+      "ipv4": "83.238.162.244",
+      "ipv6": null,
+      "name": "URFGRM",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 2700,
+      "ipv4": "23.95.170.178",
+      "ipv6": null,
+      "name": "Old Melbourne Repeater Association",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3115,
+      "ipv4": "71.114.76.141",
+      "ipv6": null,
+      "name": "AlohaNet NXDN Bridge",
+      "port": 41402
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3118,
+      "ipv4": "44.27.35.194",
+      "ipv6": null,
+      "name": "URFALD",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>NXDN External Reflector for TG 3142 (not transcoded / not linked)</p>",
+      "designator": 3142,
+      "ipv4": "3.215.215.169",
+      "ipv6": null,
+      "name": "PennLink Group PA-Wide NXDN",
+      "port": 41402
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3146,
+      "ipv4": "216.16.42.87",
+      "ipv6": null,
+      "name": "South Dakota",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3175,
+      "ipv4": "144.202.37.96",
+      "ipv6": "2001:19f0:9000:2a8f:5400:5ff:fe9f:c370",
+      "name": "The Fog Multi mode system XLX073",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 3241,
+      "ipv4": "192.253.246.39",
+      "ipv6": null,
+      "name": "URF324",
+      "port": 41400
+    },
+    {
+      "country": "MX",
+      "description": "<p>NXDN-3341 TGIF</p>",
+      "designator": 3341,
+      "ipv4": "89.117.61.236",
+      "ipv6": null,
+      "name": "NXDN-XE1JMB",
+      "port": 41100
+    },
+    {
+      "country": "US",
+      "description": "<p>Dr.Parrot's Office</p>",
+      "designator": 3690,
+      "ipv4": "216.225.197.186",
+      "ipv6": null,
+      "name": "XLX239 Multiprotocol Reflector",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>NXDN REFLECTOR BRIDGE OPEN FOR USE</p>",
+      "designator": 4014,
+      "ipv4": "24.104.209.133",
+      "ipv6": null,
+      "name": "XLX NXDN REFLECTOR",
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 4302,
+      "ipv4": "44.32.81.27",
+      "ipv6": null,
+      "name": "URF162",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>KC6NKK NXDN Reflector Barstow, CA Linked to DMR TG-31304</p>",
+      "designator": 4610,
+      "ipv4": "45.49.185.171",
+      "ipv6": null,
+      "name": "KC6NKK NXDN",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Tennessee Statewide NXDN Reflector</p>",
+      "designator": 4700,
+      "ipv4": "184.102.167.22",
+      "ipv6": null,
+      "name": "W4YI",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>KK7GKG Developmental System</p>\r\n<p>Managed by KK7GKG</p>",
+      "designator": 5031,
+      "ipv4": "205.121.52.125",
+      "ipv6": null,
+      "name": "KK7GKG ASL Bridge 2",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": "<p><strong>VK5 Sth. Aust. Hub</strong><br><strong>M17: </strong>434 C, <strong>ASL</strong>: 572983, <strong>YSF</strong>: 05055 (AU-VK5-DVAU5055), <strong>P25</strong>: 5055, bridged to&nbsp; DVAU DMR 5055</p>",
+      "designator": 5055,
+      "ipv4": "45.124.54.132",
+      "ipv6": null,
+      "name": "Australia - SA",
+      "port": 41402
+    },
+    {
+      "country": "US",
+      "description": "<p>550 is a YSF Master, connect to urf550.hanafarm.biz , use DGID 10 for module A.&nbsp; Module A is bridged to ASL3 Node 590810 and EchoLink KY4VC-L Node 450801.</p>",
+      "designator": 5383,
+      "ipv4": "70.35.200.63",
+      "ipv6": null,
+      "name": "URF550",
+      "port": 41400
+    },
+    {
+      "country": "CA",
+      "description": null,
+      "designator": 5519,
+      "ipv4": "99.236.132.17",
+      "ipv6": null,
+      "name": "URF519",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>This Reflector offers a connection to Brandmeister DMR on Module A. &nbsp;For more information see https://info.pennlinkgroup.com</p>",
+      "designator": 6381,
+      "ipv4": "70.44.20.24",
+      "ipv6": null,
+      "name": "URF045",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>URF645 is a full service, trancoded URF Cloud based Reflector</p>",
+      "designator": 6382,
+      "ipv4": "34.196.134.215",
+      "ipv6": "2600:1f18:174c:3f00:22bc:de7b:fa3d:1690",
+      "name": "URF645",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Netoholics Network NXDN reflector, Talkgroup 6749, linked to AllStarLink node 674982.</p>",
+      "designator": 6749,
+      "ipv4": "44.30.157.21",
+      "ipv6": null,
+      "name": "Netoholics Network",
+      "port": 51400
+    },
+    {
+      "country": "PA",
+      "description": null,
+      "designator": 7144,
+      "ipv4": "190.140.37.105",
+      "ipv6": null,
+      "name": "Chiriqui Link Panama",
+      "port": 41400
+    },
+    {
+      "country": "PA",
+      "description": null,
+      "designator": 7145,
+      "ipv4": "66.154.126.141",
+      "ipv6": null,
+      "name": "NXDN GREMPA",
+      "port": 41400
+    },
+    {
+      "country": "PA",
+      "description": null,
+      "designator": 7146,
+      "ipv4": "149.56.98.154",
+      "ipv6": null,
+      "name": "UPRA",
+      "port": 41400
+    },
+    {
+      "country": "AR",
+      "description": "<p>\"Reflector experimental de Bell Ville, C&oacute;rdoba, ARGENTINA. Laboratorio abierto sin fines de lucro para pruebas de equipos, ajustes y QSOs. &iexcl;Todos los colegas son bienvenidos a utilizar y experimentar en el sistema!\"</p>",
+      "designator": 7221,
+      "ipv4": "200.126.190.107",
+      "ipv6": null,
+      "name": "URFARG",
+      "port": 41400
+    },
+    {
+      "country": "AR",
+      "description": null,
+      "designator": 7223,
+      "ipv4": "64.176.17.106",
+      "ipv6": null,
+      "name": "ARG-NETWORK - LINK BM TG 7223",
+      "port": 41400
+    },
+    {
+      "country": "AR",
+      "description": null,
+      "designator": 7224,
+      "ipv4": "140.238.184.113",
+      "ipv6": null,
+      "name": "Conferencia NAUTICA",
+      "port": 41400
+    },
+    {
+      "country": "BR",
+      "description": "<p>Refletor NXDN conectado ao servidor DMR MASTER-SUL com transcodifica&ccedil;&atilde;o bidirecional simult&acirc;nea para YSF, P25 e DMR.</p>",
+      "designator": 7240,
+      "ipv4": "191.252.191.246",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "BR",
+      "description": "<p>* 7245&nbsp; Multiprotocolo - Super Link Brasil</p>",
+      "designator": 7245,
+      "ipv4": "155.117.46.188",
+      "ipv6": null,
+      "name": "7245 Brazil - Multiprotocolo",
+      "port": 41400
+    },
+    {
+      "country": "NL",
+      "description": null,
+      "designator": 7300,
+      "ipv4": "82.75.170.78",
+      "ipv6": null,
+      "name": "NXDN Reflector Dashboard TG 7300 Apeldoorn",
+      "port": 41400
+    },
+    {
+      "country": "CL",
+      "description": null,
+      "designator": 7309,
+      "ipv4": "186.64.123.59",
+      "ipv6": null,
+      "name": "BM TG 73099 CHILE-LINK",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 7320,
+      "ipv4": "136.33.25.101",
+      "ipv6": null,
+      "name": "Octane Network NXDN",
+      "port": 41400
+    },
+    {
+      "country": "VE",
+      "description": "<p>Unificando protocolos en nuestro MCC ADNs</p>",
+      "designator": 7344,
+      "ipv4": "157.173.207.130",
+      "ipv6": null,
+      "name": "NXDN MCC-YV",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 7486,
+      "ipv4": "162.213.130.93",
+      "ipv6": null,
+      "name": "Mid South NXDN",
+      "port": 41400
+    },
+    {
+      "country": "UY",
+      "description": "<p>Uruguay Link NXDN Reflector for Uruguay<br>Operated by CX4AE<br>Talkgroup 7487 Uruguay International<br>FQDN nxdn.uruguay-link.com</p>",
+      "designator": 7487,
+      "ipv4": "117.55.234.131",
+      "ipv6": null,
+      "name": "Uruguay Link NXDN",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 7573,
+      "ipv4": "45.76.71.61",
+      "ipv6": null,
+      "name": "Westlink",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 7770,
+      "ipv4": "69.53.72.24",
+      "ipv6": null,
+      "name": "JesusSaves_Linked",
+      "port": 41402
+    },
+    {
+      "country": "US",
+      "description": "<p>Houston Multi-Mode Reflector</p>",
+      "designator": 8207,
+      "ipv4": "64.177.225.0",
+      "ipv6": null,
+      "name": "URFHOU",
+      "port": 41400
+    },
+    {
+      "country": "EC",
+      "description": null,
+      "designator": 8465,
+      "ipv4": "159.223.103.212",
+      "ipv6": null,
+      "name": "ECUADOR NDXN Reflector",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Under development and <strong>not </strong>in production at this time.&nbsp;&nbsp;</p>",
+      "designator": 8573,
+      "ipv4": "44.27.35.195",
+      "ipv6": null,
+      "name": "URFSEM",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 9140,
+      "ipv4": "47.156.49.62",
+      "ipv6": null,
+      "name": "ARCA",
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 9449,
+      "ipv4": "103.91.205.89",
+      "ipv6": null,
+      "name": "SISAKET THAILAND",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>n6jet.com/urfjetpurpose.html&nbsp; &nbsp; P25 9511 is not in use at this time.&nbsp;</p>",
+      "designator": 9511,
+      "ipv4": "5.161.18.189",
+      "ipv6": null,
+      "name": "URFJET",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": "<p>M17 Project - M17-M17 C Reflector bridge</p>",
+      "designator": 9517,
+      "ipv4": "112.213.34.65",
+      "ipv6": null,
+      "name": null,
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p>https://www.11cats.org</p>\r\n<p>PAW is a YSF Master:&nbsp; Connect to urfpaw.11cats.org, use DGID 10 for module A.</p>",
+      "designator": 9774,
+      "ipv4": "216.128.141.250",
+      "ipv6": null,
+      "name": "URFPAW",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<h2>Eastern-MI-Link multi-mode network.&nbsp; See urf106.com for details.</h2>",
+      "designator": 9846,
+      "ipv4": "24.127.204.177",
+      "ipv6": null,
+      "name": "URF106",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p>NXDN North America</p>",
+      "designator": 10200,
+      "ipv4": "44.15.64.11",
+      "ipv6": null,
+      "name": "NXDN North America",
+      "port": 42400
+    },
+    {
+      "country": "US",
+      "description": "<p>NXDN - N.A. Tac - TG10201</p>",
+      "designator": 10201,
+      "ipv4": "162.248.93.74",
+      "ipv6": null,
+      "name": "North America Tac - TG-10201",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>NXDN Bridged Talkgroup into the SkyHubLink system Via Allstar Node 600798</p>\r\n<p>Managed by KK7GKG and W0SKY</p>",
+      "designator": 10294,
+      "ipv4": "204.113.75.30",
+      "ipv6": null,
+      "name": "SkyHubLink",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 10301,
+      "ipv4": "84.127.123.185",
+      "ipv6": null,
+      "name": "Spain OLE",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 10350,
+      "ipv4": "86.176.151.40",
+      "ipv6": null,
+      "name": "WARC",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": "<p>Pacific NXDN TG 10400</p>",
+      "designator": 10400,
+      "ipv4": "103.1.185.223",
+      "ipv6": null,
+      "name": "Pacific NXDN 10400",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>DVSwitch test</p>",
+      "designator": 10902,
+      "ipv4": "45.42.215.8",
+      "ipv6": "2606:4700:3030::ac43:9065",
+      "name": "URF902",
+      "port": 41902
+    },
+    {
+      "country": "GB",
+      "description": "<p>Connects to a popular multimode network.&nbsp;</p>",
+      "designator": 10922,
+      "ipv4": "81.150.10.62",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>K&Oslash;CKS URF All-Mode Reflector</p>",
+      "designator": 10969,
+      "ipv4": "72.133.49.122",
+      "ipv6": null,
+      "name": "URF969",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>NXDN repeater group. Moto talk</p>",
+      "designator": 11053,
+      "ipv4": "149.28.70.28",
+      "ipv6": null,
+      "name": "W6APX NXDN Group",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>KK6RQ NXDN Reflector</p>",
+      "designator": 11069,
+      "ipv4": "173.26.24.213",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "TR",
+      "description": null,
+      "designator": 11200,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "URFTUR",
+      "port": 42951
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 11349,
+      "ipv4": "69.53.72.24",
+      "ipv6": null,
+      "name": "JesusSaves",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>We are a group of friends who are passionate about digital radio, its numerous modes, networks and services.</p>\r\n<p>Somos un grupo de amigos que tenemos pasion por la radio digital, sus numerosas modalidades, redes y servicios</p>",
+      "designator": 11520,
+      "ipv4": "104.5.243.93",
+      "ipv6": null,
+      "name": "US D Friends",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p class=\"MsoNormal\"><strong><span style=\"font-size: 11.0pt;\">Emergency Radio Long Island </span></strong><span style=\"font-size: 11.0pt;\">provides a multi-modal hub for both the practice of and the enjoyment in Ham Radio and Emergency Communications.</span></p>\r\n<p class=\"MsoNormal\"><span style=\"font-size: 11.0pt;\">&nbsp;</span></p>\r\n<p class=\"MsoNormal\"><span style=\"font-size: 11.0pt;\">With approximately a dozen different nets either locally produced or re-broadcast Ham Radio Operators or supporters can listen (via Broadcasity) or participate.</span></p>\r\n<p class=\"MsoNormal\"><span style=\"font-size: 11.0pt;\">&nbsp;</span></p>\r\n<p class=\"MsoNormal\"><strong><span style=\"font-size: 11.0pt;\">Nets available on:<br>AllStar 62499 as well as TG 11710 for TGIF, YSF, P25 and NXDN, M17-117,<br>EchoLink KC2NJV-L and HOIP ext 15077 and Amateur Wire ext 90006&nbsp;</span></strong></p>\r\n<p class=\"MsoNormal\"><span style=\"font-size: 11.0pt;\"><br><em>Up to date info can be found at&nbsp;<a href=\"http://sbanetweb.com:8080/\">SBANETWEB.com:8080</a></em></span></p>",
+      "designator": 11710,
+      "ipv4": "96.224.250.24",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": "<p>Reflector NXDN espa&ntilde;ol LA GALERA</p>",
+      "designator": 12321,
+      "ipv4": "87.219.230.141",
+      "ipv6": null,
+      "name": "ES-LA-GALERA",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 12668,
+      "ipv4": "45.79.219.117",
+      "ipv6": null,
+      "name": "N7MKY NXDN TG",
+      "port": 41400
+    },
+    {
+      "country": "CA",
+      "description": "<div>\r\n<div>\r\n<p>SaDARA (Saskatchewan Digital Amateur Radio Association) NXDN Talkgroup 14640, hosted on the XLX640 multimode digital voice reflector in Saskatchewan, Canada.</p>\r\n<p>XLX640 module B provides interconnection with DMR, P25, YSF and D-STAR.</p>\r\n<p>NXDN server: radio640.ve5aas.ca</p>\r\n<p>UDP port: 41400</p>\r\n<p>Dashboard: <a href=\"https://xlx640.ve5aas.ca?utm_source=chatgpt.com\">https://xlx640.ve5aas.ca</a></p>\r\n</div>\r\n</div>",
+      "designator": 14640,
+      "ipv4": "69.11.119.5",
+      "ipv6": null,
+      "name": "SaDARA XLX640",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>The Quadnet Digitial Voice Network, https://www.openquad.net</p>",
+      "designator": 15431,
+      "ipv4": "104.8.207.66",
+      "ipv6": "2600:1700:4e90:3be0::46",
+      "name": "URF587",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>The Quadnet Digital voice network, https://www.openquad.net</p>",
+      "designator": 15432,
+      "ipv4": "72.21.76.154",
+      "ipv6": "2001:470:4b:e0::307",
+      "name": "URF307",
+      "port": 41400
+    },
+    {
+      "country": "CA",
+      "description": "<p>NXDN&nbsp; London Ontario Canada</p>",
+      "designator": 15509,
+      "ipv4": "209.142.25.73",
+      "ipv6": null,
+      "name": "London ON CA",
+      "port": 41405
+    },
+    {
+      "country": "US",
+      "description": "<p>KE7WIL NXDN TG 15846 bridged to AllStarLink node 641890.</p>",
+      "designator": 15846,
+      "ipv4": "72.222.219.41",
+      "ipv6": null,
+      "name": "KE7WIL NXDN TG 15846",
+      "port": 41400
+    },
+    {
+      "country": "SV",
+      "description": "<p>YS1AHL NXDN REFLECTOR</p>",
+      "designator": 19650,
+      "ipv4": "182.255.89.243",
+      "ipv6": null,
+      "name": "YS1AHL NXDN REFLECTOR",
+      "port": 41400
+    },
+    {
+      "country": "AT",
+      "description": null,
+      "designator": 20000,
+      "ipv4": "89.185.97.38",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "GR",
+      "description": null,
+      "designator": 20200,
+      "ipv4": "91.250.248.216",
+      "ipv6": "2a09:cd43:f:4294::1",
+      "name": "GV-MULTIMODE-DV",
+      "port": 41401
+    },
+    {
+      "country": "GR",
+      "description": "<p>GR-Hellas-ADN-NXDN</p>",
+      "designator": 20218,
+      "ipv4": "192.227.190.153",
+      "ipv6": "2606:4700:3032::6815:2a8c",
+      "name": "NXDN-2021.ADN.Systems.Greece",
+      "port": 41400
+    },
+    {
+      "country": "GR",
+      "description": null,
+      "designator": 20222,
+      "ipv4": "2.84.231.13",
+      "ipv6": null,
+      "name": "NXDN-2022.ADN.Systems.Hellas-Node",
+      "port": 41400
+    },
+    {
+      "country": "GR",
+      "description": null,
+      "designator": 20281,
+      "ipv4": "91.250.248.216",
+      "ipv6": "2a09:cd43:f:4294::1",
+      "name": "GR-KERKYRA-DV",
+      "port": 41400
+    },
+    {
+      "country": "DE",
+      "description": "<p>Bridge to Projekt Pegasus&nbsp; #Pegasus Prime (Pegasus1) via NXDN</p>\r\n<p>For more infos see at projekt-pegasus.net&nbsp;</p>",
+      "designator": 20328,
+      "ipv4": "5.9.59.26",
+      "ipv6": null,
+      "name": "DE-Pegasus-NXDN",
+      "port": 41400
+    },
+    {
+      "country": "DE",
+      "description": "<p><strong>DL-Nordwest Multigateway</strong></p>\r\n<p>DMR: BM TG26429, IPSC2 TG8421 (DMR-DL, DL-Rptr, DL-Hotspot, Ham-Cloud)<br>YSF: 54919, 26200 DG-ID 79<br>YCS: 262, DG-ID 79<br>Wires-X: 27741<br>D-Star: DCS421DL, XLX421DL<br>NXDN: TG20421<br>P25: TG10421<br>M17: URF421 D<br>Peanut: YSF-DLNW</p>\r\n<p>&nbsp;</p>\r\n<p>Sysops: Bernd DK5BS, Stephan 9V1LH/DG1BGS<br><em>for more information visit dl-nordwest.com</em></p>",
+      "designator": 20421,
+      "ipv4": "152.53.85.93",
+      "ipv6": null,
+      "name": "dl-nordwest.com",
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 20570,
+      "ipv4": "159.223.71.113",
+      "ipv6": null,
+      "name": "HS8AC Chumphon",
+      "port": 41400
+    },
+    {
+      "country": "GR",
+      "description": null,
+      "designator": 20600,
+      "ipv4": "178.105.140.155",
+      "ipv6": null,
+      "name": "GR GREECE NXDN",
+      "port": 41402
+    },
+    {
+      "country": "BE",
+      "description": null,
+      "designator": 20612,
+      "ipv4": "213.219.147.227",
+      "ipv6": null,
+      "name": "NXDN VLAANDEREN WAASLAND ON8PMO",
+      "port": 41400
+    },
+    {
+      "country": "BE",
+      "description": "<p><strong>XLX Wallonie - <em>Belgique</em><em> francophone</em></strong><br>XLXD Multiprotocol Gateway Reflector (DMR C4FM D-STAR NXDN).</p>\r\n<p><strong>No transcoding.</strong></p>",
+      "designator": 20698,
+      "ipv4": "95.182.247.26",
+      "ipv6": null,
+      "name": "URF898",
+      "port": 41400
+    },
+    {
+      "country": "FR",
+      "description": "<p>Discussions en Fran&ccedil;ais autour de Linux</p>\r\n<p>host : nxdn.f4mzi.fr:41400&nbsp;</p>",
+      "designator": 20859,
+      "ipv4": "82.65.127.86",
+      "ipv6": null,
+      "name": "Linux France NXDN Reflector",
+      "port": 41400
+    },
+    {
+      "country": "FR",
+      "description": "<p>RI49 - Francemultiprotocole</p>",
+      "designator": 20899,
+      "ipv4": "82.66.121.200",
+      "ipv6": null,
+      "name": "URF399",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Bit By Bit Hams 277, part of the larger Bit By Bit Hams transoding network.</p>\r\n<p>&nbsp;</p>",
+      "designator": 21277,
+      "ipv4": "67.207.37.195",
+      "ipv6": null,
+      "name": "URF277",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": "<p>Enlace al sistema dmr de acceso del radioclub arex</p>",
+      "designator": 21406,
+      "ipv4": "143.47.45.133",
+      "ipv6": null,
+      "name": "Radioclub arex",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": "<p>Un punto de encuentro para QSO&nbsp; y para la celebraci&oacute;n de actividades de radio digital.</p>",
+      "designator": 21412,
+      "ipv4": "79.112.60.255",
+      "ipv6": null,
+      "name": "VALLATELLÓN un punto de encuentro para QSO, QSL...",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": "<p>Somos un grupo de amigos que tenemos pasi&oacute;n por la radio digital, sus numerosas modalidades, redes y servicios</p>",
+      "designator": 21413,
+      "ipv4": "62.84.187.225",
+      "ipv6": null,
+      "name": "D-FRIENDS",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 21463,
+      "ipv4": "51.83.98.154",
+      "ipv6": null,
+      "name": "REM NXDNReflector",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 21465,
+      "ipv4": "62.171.178.202",
+      "ipv6": null,
+      "name": "ADER",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Pride Radio Network, a network by and for LGBTQIA+ hams and their allies. For information about our network, visit https://prideradionetwork.weebly.com</p>",
+      "designator": 21909,
+      "ipv4": "5.78.179.25",
+      "ipv6": "2a01:4ff:1f0:abd4::1",
+      "name": "PRIDE",
+      "port": 41400
+    },
+    {
+      "country": "NF",
+      "description": null,
+      "designator": 22022,
+      "ipv4": "24.229.253.31",
+      "ipv6": null,
+      "name": "PA Parrot - Echo with audio level report",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22108,
+      "ipv4": "217.160.132.234",
+      "ipv6": null,
+      "name": "Savona Network NXDN",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22200,
+      "ipv4": "44.31.102.138",
+      "ipv6": null,
+      "name": "URFITA",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>22202 IT Sardinia - Linked TG 22202 BrandMeister</p>",
+      "designator": 22202,
+      "ipv4": "94.32.71.16",
+      "ipv6": null,
+      "name": "Sardinia Island",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p><strong>Rete multiprotocollo IT AOT ONDA TELEMANICA</strong></p>\r\n<p><strong>I nostri accessi:</strong></p>\r\n<p>DMR BM 22206</p>\r\n<p>XLX390 B</p>\r\n<p>NXDN 22206</p>\r\n<p>YSF 41403</p>\r\n<p>WIRES-X 41403</p>\r\n<p>YCS 22206-89</p>\r\n<p>Allstarlink 57714</p>\r\n<p>PEANUT XLX390B</p>\r\n<p>ECHOLINKIQ6PP-L (NODE: 234855)</p>\r\n<p>Le dashboard : http://xlx390.ddns.net:8080/index.php</p>",
+      "designator": 22206,
+      "ipv4": "82.59.131.65",
+      "ipv6": null,
+      "name": "IT-AOT",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>Rete multiprotocollo Italy Centro Digiland.</p>\r\n<p>I nostri accessi:</p>\r\n<p>DMR BM 22208</p>\r\n<p>XLX093 C - XLX001 A - XLX157 C</p>\r\n<p>NXDN 22208</p>\r\n<p>P25 22208</p>\r\n<p>M17-ITC</p>\r\n<p>YSF 22208</p>\r\n<p>WIRES-X 88755</p>\r\n<p>FCS 22286</p>\r\n<p>YCS 22201-86</p>\r\n<p>ZELLO MP-ITAC</p>\r\n<p>ASL 521372</p>\r\n<p>PEANUT XLX001A</p>\r\n<p>ECHOLINK IZ0THD-R</p>\r\n<p>Le dashboard : http://185.203.119.229/db.php</p>",
+      "designator": 22208,
+      "ipv4": "217.160.155.85",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<div class=\"col-10\">\r\n<div class=\"card\">\r\n<div class=\"card-header\">\r\n<h3>IT Radio Group - Network</h3>\r\n</div>\r\n<p>Network radioamatoriale multiprotocollo</p>\r\n<p>DMR = TG 22209 &lt;-&gt; YSF = #22209 &lt;-&gt; NXDN = TG 22209 &lt;-&gt; Room Wires-X = #06350</p>\r\n<p>Da un idea di IN3GID - IT9SKY - IZ2NBD - IU2KUL</p>\r\n</div>\r\n</div>",
+      "designator": 22209,
+      "ipv4": "80.211.144.146",
+      "ipv6": null,
+      "name": "IT Radio Group - Network",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22215,
+      "ipv4": "87.106.152.249",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22220,
+      "ipv4": "185.203.217.7",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>Brescia Network</p>",
+      "designator": 22222,
+      "ipv4": "185.58.194.23",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22231,
+      "ipv4": "44.31.102.57",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22232,
+      "ipv4": "80.180.31.42",
+      "ipv6": null,
+      "name": "IT-XLX232 Multi-mode AMBE",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22233,
+      "ipv4": "82.88.0.128",
+      "ipv6": null,
+      "name": "NXDN TG 22233 Veneto",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22234,
+      "ipv4": "85.215.153.178",
+      "ipv6": "fe80::1:77ff:fe1b:2d26",
+      "name": "IT 22234",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>Gruppo DMR Ossola&nbsp;</p>",
+      "designator": 22245,
+      "ipv4": "78.134.62.118",
+      "ipv6": null,
+      "name": "NXDN Piedmont Gruppo DMR Ossola TG22245",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>NXDN-REFLECTOR INTERCONNECTED TO TG-222995</p>\r\n<p>IT-MULTIPROTOCOL-NETWORK</p>",
+      "designator": 22252,
+      "ipv4": "46.226.178.80",
+      "ipv6": null,
+      "name": "NXDN-REF-IT-MULTI-NET",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>Reflector NXDN NetRadioStar di IZ5IIN (Santa Maria a Monte, Toscana). Collegato all'app web NetRadioStar: ogni utente trasmette con il proprio nominativo e ID NXDN. Benvenuti radio e hotspot!</p>",
+      "designator": 22253,
+      "ipv4": "185.177.59.32",
+      "ipv6": null,
+      "name": "NetRadioStar",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>TEST</p>",
+      "designator": 22270,
+      "ipv4": "130.78.58.210",
+      "ipv6": "2a07:7e87:1000:7381:1e23:a2ff:feaf:dc03",
+      "name": "URFDDC",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>Reflector NXDN connesso al multiprotocollo IT-C4FM_BAT</p>\r\n<p><span style=\"vertical-align: inherit;\"><span style=\"vertical-align: inherit;\">TG 22273 citt&agrave; di Barletta&nbsp;</span></span></p>",
+      "designator": 22273,
+      "ipv4": "82.85.236.36",
+      "ipv6": null,
+      "name": "NXDN-BAT",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>Riflettore Universale connesso a \"<em><strong>Trani Conference</strong></em>\"<br>Server DMR&nbsp; basato sul&nbsp; HBLINK , col TG 8,&nbsp; interconnesso a sua volta con le<br>reti DMR: FREEDMR, ADN, TGIF, col TG 22276.<br>Connesso anche al sistema AllStarLink nodo n. 556990, Echolink I7IGX-R ed al sistema SVXlink italiano, col TG 76.</p>",
+      "designator": 22276,
+      "ipv4": "44.31.102.133",
+      "ipv6": null,
+      "name": "URFBAT",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22277,
+      "ipv4": "80.211.135.179",
+      "ipv6": null,
+      "name": "NXDN REFLECTOR SALENTO",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22355,
+      "ipv4": "87.106.28.163",
+      "ipv6": null,
+      "name": "MATRIX DIGI-NET",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22367,
+      "ipv4": "87.5.42.169",
+      "ipv6": null,
+      "name": "Ham Network",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<p>YSF #22222<br>D-Star XLXEMO<br>C4FM IR4UA-ROOM<br>DMR TG 222456 @BM<br>SVXLINK IR4UAV-L</p>",
+      "designator": 22456,
+      "ipv4": "217.160.38.80",
+      "ipv6": null,
+      "name": "Emilia Ovest Network",
+      "port": 41400
+    },
+    {
+      "country": "RO",
+      "description": "<p>NXDN Core server - multiple TG available TG 1, 91, 22633</p>",
+      "designator": 22633,
+      "ipv4": "92.5.136.39",
+      "ipv6": null,
+      "name": "NXDN Core",
+      "port": 41400
+    },
+    {
+      "country": "CH",
+      "description": null,
+      "designator": 22825,
+      "ipv4": "212.237.33.114",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 22890,
+      "ipv4": "91.92.136.119",
+      "ipv6": null,
+      "name": "CONF. ITALIA - Rete Multiprotocollo",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23402,
+      "ipv4": "57.128.190.202",
+      "ipv6": null,
+      "name": "2RF.UK Network",
+      "port": 41402
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23416,
+      "ipv4": "81.136.218.49",
+      "ipv6": null,
+      "name": "400Club",
+      "port": 41402
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23426,
+      "ipv4": "81.136.218.49",
+      "ipv6": null,
+      "name": "FreeSTAR UK",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23450,
+      "ipv4": "78.110.165.56",
+      "ipv6": null,
+      "name": "YorkshireNetUK",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>KA1VSC</p>",
+      "designator": 23501,
+      "ipv4": "64.176.206.81",
+      "ipv6": null,
+      "name": "KA1VSC",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": "<p>Loughton and Epping Forest Amateur Radio Society - LEFARS</p>",
+      "designator": 23511,
+      "ipv4": "45.76.130.186",
+      "ipv6": "2001:19f0:7400:2d21:5400:7ff:fe1a:58e2",
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23522,
+      "ipv4": "84.64.253.34",
+      "ipv6": null,
+      "name": "CLancs-Raynet",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": "<p>The Extended Freedom Network is a Multimode Amateur Radio Network allowing a diverse range of Amateur Operators to come together via different and normally incompatible modes, with connections spanning the globe to bring people together making those QSO's happen.</p>\r\n<p>You can connect to the Extended Freedom Network via a number of ways. Our primary route is via the Allstar system, node no&rsquo;s. <strong>2195 &amp; 2197</strong>.</p>\r\n<p>We have connectivity using EchoLink, DMR, Yaesu Fusion (YSF), Teamspeak, Hamshack Hotline and our own VoIP Network Extended Freedom SIP.</p>",
+      "designator": 23525,
+      "ipv4": "88.97.140.8",
+      "ipv6": null,
+      "name": null,
+      "port": 41401
+    },
+    {
+      "country": "GB",
+      "description": "Yorkshire Link NXDN reflector on talkgroup 23530.",
+      "designator": 23530,
+      "ipv4": "194.146.49.25",
+      "ipv6": null,
+      "name": "Yorkshire Link",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23534,
+      "ipv4": "57.128.190.202",
+      "ipv6": null,
+      "name": "CumbriaCQ",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": "<p>hello, I've just noticed the hostfile handling has changed, we have a nxdn talkgroup could you please add our hostfile to the list. It's been active for serveral years.</p>\r\n<p>many thanks</p>\r\n<p>regards&nbsp;</p>\r\n<p>Carl Joyce MM0HJX</p>",
+      "designator": 23551,
+      "ipv4": "77.101.58.108",
+      "ipv6": null,
+      "name": "NXDN Scotland",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23556,
+      "ipv4": "185.219.142.236",
+      "ipv6": null,
+      "name": "DVSPh",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 23595,
+      "ipv4": "172.236.9.190",
+      "ipv6": "2600:3c13::f03c:94ff:fedd:516",
+      "name": "OZ-DMR NETWORK (UK)",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 24033,
+      "ipv4": "64.255.189.58",
+      "ipv6": null,
+      "name": "Arkansas Radio Heads",
+      "port": 41400
+    },
+    {
+      "country": "LT",
+      "description": null,
+      "designator": 24601,
+      "ipv4": "49.13.22.224",
+      "ipv6": null,
+      "name": "Lithuania MultiMode",
+      "port": 41400
+    },
+    {
+      "country": "LT",
+      "description": null,
+      "designator": 24622,
+      "ipv4": "65.108.95.159",
+      "ipv6": null,
+      "name": "LT HAM talks",
+      "port": 41400
+    },
+    {
+      "country": "LV",
+      "description": null,
+      "designator": 24706,
+      "ipv4": "188.112.179.108",
+      "ipv6": null,
+      "name": "MultiMode",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 25000,
+      "ipv4": "173.166.94.77",
+      "ipv6": null,
+      "name": "New England 25000",
+      "port": 41400
+    },
+    {
+      "country": "UA",
+      "description": null,
+      "designator": 25504,
+      "ipv4": "134.249.84.243",
+      "ipv6": null,
+      "name": "UA-Dnipro",
+      "port": 41400
+    },
+    {
+      "country": "RU",
+      "description": "<p>NXDN Reflector from Northern Caucasus</p>",
+      "designator": 25617,
+      "ipv4": "89.221.227.9",
+      "ipv6": null,
+      "name": "KAVKAZ",
+      "port": 41400
+    },
+    {
+      "country": "RU",
+      "description": null,
+      "designator": 25619,
+      "ipv4": "176.192.125.149",
+      "ipv6": null,
+      "name": "Volgodonsk",
+      "port": 41400
+    },
+    {
+      "country": "BY",
+      "description": null,
+      "designator": 25701,
+      "ipv4": "86.57.150.4",
+      "ipv6": null,
+      "name": "BY MultiMode",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": "<p>&nbsp;</p>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>",
+      "designator": 26000,
+      "ipv4": "185.174.14.75",
+      "ipv6": null,
+      "name": "NXDN-26000 Poland",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": null,
+      "designator": 26059,
+      "ipv4": "5.249.151.6",
+      "ipv6": null,
+      "name": "NXDN-26059 Poland",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": "<p>Poland &ndash; Warsaw. SP5PA NXDN Reflector, TG 26074. Part of the XLX474 amateur radio network.</p>",
+      "designator": 26074,
+      "ipv4": "34.138.116.246",
+      "ipv6": null,
+      "name": "SP5PA NXDN Reflector",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": "<p>&nbsp;</p>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>",
+      "designator": 26078,
+      "ipv4": "77.237.7.125",
+      "ipv6": null,
+      "name": "NXDN-26078 Poland",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": "<p>&nbsp;</p>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>\r\n<div id=\"sconnect-is-installed\" style=\"display: none;\">2.14.0.0</div>",
+      "designator": 26079,
+      "ipv4": "185.119.210.19",
+      "ipv6": null,
+      "name": "NXDN-26079 Poland",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": null,
+      "designator": 26099,
+      "ipv4": "94.231.5.39",
+      "ipv6": null,
+      "name": "NXDN-26099 Poland",
+      "port": 41400
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 26200,
+      "ipv4": "82.165.170.27",
+      "ipv6": null,
+      "name": "NXDN-26200 - Deutschland",
+      "port": 41400
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 26221,
+      "ipv4": "93.240.83.53",
+      "ipv6": null,
+      "name": "Hamburg-City",
+      "port": 41400
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 26230,
+      "ipv4": "82.165.170.27",
+      "ipv6": null,
+      "name": "26230 - AFU Reg Hannover",
+      "port": 41410
+    },
+    {
+      "country": "DE",
+      "description": "<p>Eine Verbindung in das Funknetz-Celle ( FM 2m, FM 70cm, SSB KW*, FM-Funknetz TG26335, FM DB0CEL* , BM TG26334, YSF, NXDN, P25 )&nbsp;</p>\r\n<p>* nur zur OV-Runde aktiv&nbsp;</p>",
+      "designator": 26235,
+      "ipv4": "85.215.198.111",
+      "ipv6": null,
+      "name": "Funknetz-Celle",
+      "port": 41400
+    },
+    {
+      "country": "DE",
+      "description": "<p>the URF269 is used as main Reflector for the multimode Germany Hessen/RLP on Modul A. Currently the 2urfd version from N7TAE is used with local transcoding. Server is running in the HAMNET network but reachable via public internet.</p>",
+      "designator": 26269,
+      "ipv4": "44.31.0.6",
+      "ipv6": null,
+      "name": "URF269",
+      "port": 41400
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 26275,
+      "ipv4": "87.106.79.174",
+      "ipv6": null,
+      "name": "DE-RAMSES-NXDN",
+      "port": 41400
+    },
+    {
+      "country": "DE",
+      "description": "<p>URF363 - Saarland - Multimode Bridge (XLX363)</p>",
+      "designator": 26363,
+      "ipv4": "212.88.149.244",
+      "ipv6": "2a02:5a0:f006:4520:10::10",
+      "name": "URF363",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": null,
+      "designator": 26512,
+      "ipv4": "94.177.202.207",
+      "ipv6": null,
+      "name": "NXDN-26512 Warszawa Poland",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": null,
+      "designator": 26555,
+      "ipv4": "91.134.132.221",
+      "ipv6": "2001:41d0:305:2100::55da",
+      "name": "NXDN -26555 WWL Wolomin  Poland",
+      "port": 41400
+    },
+    {
+      "country": "PT",
+      "description": null,
+      "designator": 26810,
+      "ipv4": "185.11.166.158",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>America Ragchew</p>",
+      "designator": 28299,
+      "ipv4": "24.14.165.246",
+      "ipv6": null,
+      "name": "America Ragchew",
+      "port": 41400
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Turkiye Genel Reflector - YM2KG</p>",
+      "designator": 28600,
+      "ipv4": "31.57.33.9",
+      "ipv6": null,
+      "name": "NXDN Turkiye Genel",
+      "port": 41400
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Adana Reflector - YM2KG</p>",
+      "designator": 28601,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Adana",
+      "port": 41401
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Adiyaman",
+      "designator": 28602,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Adiyaman",
+      "port": 41402
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Afyon Reflector - YM2KG</p>",
+      "designator": 28603,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Afyon",
+      "port": 41403
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Agri Reflektoru",
+      "designator": 28604,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Agri",
+      "port": 41404
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Amasya Reflektoru",
+      "designator": 28605,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Amasya",
+      "port": 41405
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Ankara Reflector - YM2KG</p>",
+      "designator": 28606,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Ankara",
+      "port": 41406
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Antalya Reflector - YM2KG</p>",
+      "designator": 28607,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Antalya",
+      "port": 41407
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Artvin Reflektoru</p>",
+      "designator": 28608,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Artvin",
+      "port": 41408
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 09 Reflektor Odasi</p>",
+      "designator": 28609,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Aydin",
+      "port": 41409
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 10 Reflektor Odasi</p>",
+      "designator": 28610,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Balikesir",
+      "port": 41410
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Bilecik Reflektoru</p>",
+      "designator": 28611,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Bilecik",
+      "port": 41411
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Bingol Reflektoru</p>",
+      "designator": 28612,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Bingol",
+      "port": 41412
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Bitlis Reflektoru</p>",
+      "designator": 28613,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Bitlis",
+      "port": 41413
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Bolu Reflektoru</p>",
+      "designator": 28614,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Bolu",
+      "port": 41414
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Burdur Reflektoru</p>",
+      "designator": 28615,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Burdur",
+      "port": 41415
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 16 Reflektor Odasi</p>",
+      "designator": 28616,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Bursa",
+      "port": 41416
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 17 Reflektor Odasi</p>",
+      "designator": 28617,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Canakkale",
+      "port": 41417
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Cankiri Reflektoru</p>",
+      "designator": 28618,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Cankiri",
+      "port": 41418
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Corum Reflektoru</p>",
+      "designator": 28619,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Corum",
+      "port": 41419
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 20 Reflektor Odasi</p>",
+      "designator": 28620,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Denizli",
+      "port": 41420
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Diyarbakir Reflektoru</p>",
+      "designator": 28621,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Diyarbakir",
+      "port": 41421
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Edirne Reflektoru</p>",
+      "designator": 28622,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Edirne",
+      "port": 41422
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Elazig Reflektoru</p>",
+      "designator": 28623,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Elazig",
+      "port": 41423
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Erzincan Reflektoru</p>",
+      "designator": 28624,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Erzincan",
+      "port": 41424
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Erzurum Reflektoru</p>",
+      "designator": 28625,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Erzurum",
+      "port": 41425
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 26 Reflektor Odasi</p>",
+      "designator": 28626,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Eskisehir",
+      "port": 41426
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Gaziantep Reflektoru</p>",
+      "designator": 28627,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Gaziantep",
+      "port": 41427
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Giresun Reflektoru</p>",
+      "designator": 28628,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Giresun",
+      "port": 41428
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Gumushane Reflektoru</p>",
+      "designator": 28629,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Gumushane",
+      "port": 41429
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Hakkari Reflektoru</p>",
+      "designator": 28630,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Hakkari",
+      "port": 41430
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Hatay Reflektoru</p>",
+      "designator": 28631,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Hatay",
+      "port": 41431
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Isparta Reflektoru</p>",
+      "designator": 28632,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Isparta",
+      "port": 41432
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 33 Reflektor Odasi</p>",
+      "designator": 28633,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Mersin",
+      "port": 41433
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Istanbul Reflector - YM2KG</p>",
+      "designator": 28634,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Istanbul",
+      "port": 41434
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Izmir Reflector - YM2KG</p>",
+      "designator": 28635,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Izmir",
+      "port": 41435
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Kars Reflektoru</p>",
+      "designator": 28636,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kars",
+      "port": 41436
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Kastamonu Reflektoru</p>",
+      "designator": 28637,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kastamonu",
+      "port": 41437
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Kayseri Reflektoru</p>",
+      "designator": 28638,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kayseri",
+      "port": 41438
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Kirklareli Reflektoru</p>",
+      "designator": 28639,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kirklareli",
+      "port": 41439
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Kirsehir Reflektoru</p>",
+      "designator": 28640,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kirsehir",
+      "port": 41440
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 41 Reflektor Odasi</p>",
+      "designator": 28641,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kocaeli",
+      "port": 41441
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 42 Reflektor Odasi</p>",
+      "designator": 28642,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Konya",
+      "port": 41442
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Kutahya Reflektoru</p>",
+      "designator": 28643,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kutahya",
+      "port": 41443
+    },
+    {
+      "country": "TR",
+      "description": "<p>TurkLINK NXDN 44 Reflektor Odasi</p>",
+      "designator": 28644,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Malatya",
+      "port": 41444
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Manisa Reflektoru</p>",
+      "designator": 28645,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Manisa",
+      "port": 41445
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Kahramanmaras Reflektoru</p>",
+      "designator": 28646,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kahramanmaras",
+      "port": 41446
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Mardin Reflektoru</p>",
+      "designator": 28647,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Mardin",
+      "port": 41447
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Mugla Reflector - YM2KG</p>",
+      "designator": 28648,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Mugla",
+      "port": 41448
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Mus Reflektoru</p>",
+      "designator": 28649,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Mus",
+      "port": 41449
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Nevsehir Reflektoru</p>",
+      "designator": 28650,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Nevsehir",
+      "port": 41450
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Nigde Reflektoru</p>",
+      "designator": 28651,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Nigde",
+      "port": 41451
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Ordu Reflektoru</p>",
+      "designator": 28652,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Ordu",
+      "port": 41452
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Rize Reflektoru</p>",
+      "designator": 28653,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Rize",
+      "port": 41453
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Sakarya Reflektoru</p>",
+      "designator": 28654,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Sakarya",
+      "port": 41454
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Samsun Reflektoru</p>",
+      "designator": 28655,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Samsun",
+      "port": 41455
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Siirt Reflektoru</p>",
+      "designator": 28656,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Siirt",
+      "port": 41456
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Sinop Reflektoru</p>",
+      "designator": 28657,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Sinop",
+      "port": 41457
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Sivas Reflektoru",
+      "designator": 28658,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Sivas",
+      "port": 41458
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK NXDN 59 Reflektor Odasi",
+      "designator": 28659,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Tekirdag",
+      "port": 41459
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Tokat Reflektoru",
+      "designator": 28660,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Tokat",
+      "port": 41460
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Trabzon Reflektoru",
+      "designator": 28661,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Trabzon",
+      "port": 41461
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Tunceli Reflektoru",
+      "designator": 28662,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Tunceli",
+      "port": 41462
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Sanliurfa Reflektoru",
+      "designator": 28663,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Sanliurfa",
+      "port": 41463
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Usak Reflektoru",
+      "designator": 28664,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Usak",
+      "port": 41464
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Van Reflektoru",
+      "designator": 28665,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Van",
+      "port": 41465
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Yozgat Reflektoru",
+      "designator": 28666,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Yozgat",
+      "port": 41466
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Zonguldak Reflektoru",
+      "designator": 28667,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Zonguldak",
+      "port": 41467
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Aksaray Reflektoru",
+      "designator": 28668,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Aksaray",
+      "port": 41468
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Bayburt Reflektoru</p>",
+      "designator": 28669,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Bayburt",
+      "port": 41469
+    },
+    {
+      "country": "TR",
+      "description": "<p>NXDN Karaman Reflektoru</p>",
+      "designator": 28670,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Karaman",
+      "port": 41470
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Kirikkale Reflektoru",
+      "designator": 28671,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kirikkale",
+      "port": 41471
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Batman Reflektoru",
+      "designator": 28672,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Batman",
+      "port": 41472
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Sirnak Reflektoru",
+      "designator": 28673,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Sirnak",
+      "port": 41473
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Ardahan Reflektoru",
+      "designator": 28675,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Ardahan",
+      "port": 41475
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Igdir Reflektoru",
+      "designator": 28676,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Igdir",
+      "port": 41476
+    },
+    {
+      "country": "TR",
+      "description": "<p><strong><br>T&Uuml;RKİYE URFYLV Multi-Mode Reflector &bull; D-STAR &bull; DMR &bull; YSF &bull; NXDN &bull; P25 &bull; M17 &bull; D Transcoder Module - ICOM-Terminal support<br><br>DMR T&Uuml;RKİYE<br></strong></p>",
+      "designator": 28677,
+      "ipv4": "85.107.37.143",
+      "ipv6": null,
+      "name": "URFYLV",
+      "port": 41400
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Karabuk Reflektoru",
+      "designator": 28678,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Karabuk",
+      "port": 41478
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Kilis Reflektoru",
+      "designator": 28679,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Kilis",
+      "port": 41479
+    },
+    {
+      "country": "TR",
+      "description": "NXDN Osmaniye Reflektoru",
+      "designator": 28680,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Osmaniye",
+      "port": 41480
+    },
+    {
+      "country": "TR",
+      "description": "TurkLINK NXDN 81 Reflektor Odasi",
+      "designator": 28681,
+      "ipv4": "141.148.224.184",
+      "ipv6": null,
+      "name": "NXDN Duzce",
+      "port": 41481
+    },
+    {
+      "country": "TR",
+      "description": "<p>T&Uuml;RKİYE NXDN TG 28690 QRV73.COM</p>",
+      "designator": 28690,
+      "ipv4": "188.119.41.252",
+      "ipv6": null,
+      "name": "NXDN-28690",
+      "port": 41400
+    },
+    {
+      "country": "SI",
+      "description": "<p>Slovenian Talk Group - NXDN Only.</p>",
+      "designator": 29314,
+      "ipv4": "193.189.165.122",
+      "ipv6": null,
+      "name": "NXDN Slovenia 29314",
+      "port": 41402
+    },
+    {
+      "country": "SI",
+      "description": "<h1>NXDN Slovenia - connected to Multimode-Cross-Link:&nbsp;<br>DMR TG29320,<br>YSF: Slovenia2,<br>WIRES-X: SLOVENIA-ROOM,<br>D-Star: XLX511 B</h1>",
+      "designator": 29320,
+      "ipv4": "193.189.165.122",
+      "ipv6": "2a00:ee2:6100:1810::22",
+      "name": "NXDN Slovenia 29320",
+      "port": 41401
+    },
+    {
+      "country": "CA",
+      "description": "<p>Saskwarn/Parkland Radio Hub, Saskatchewan, Canada. Linked amateur radio network supporting AllStar node 512333, BrandMeister DMR TG30252, YSF reflector 51233 (CA-XLX304, module A), D-Star DCS304 module B, P25 TG30252 and NXDN TG30252. Operated by VE5AAS.</p>",
+      "designator": 30252,
+      "ipv4": "172.105.14.152",
+      "ipv6": null,
+      "name": "Saskwarn Parkland Radio Hub",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Digital side of the Appalachian Repeater Association</p>",
+      "designator": 30420,
+      "ipv4": "44.27.129.246",
+      "ipv6": null,
+      "name": "URFARA",
+      "port": 41400
+    },
+    {
+      "country": "CL",
+      "description": null,
+      "designator": 30444,
+      "ipv4": "200.54.43.82",
+      "ipv6": null,
+      "name": "ZONA DMR CL  NXDN PROJECT",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>NorCal - NXDN - TG-30639</p>",
+      "designator": 30639,
+      "ipv4": "74.91.117.154",
+      "ipv6": null,
+      "name": "NorCal - TG-30639",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Part of the Alabama Link System. Established 2014.</p>",
+      "designator": 31010,
+      "ipv4": "96.47.95.121",
+      "ipv6": null,
+      "name": "Alabama Link",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Linked to the EMA-IP Network&nbsp;</p>",
+      "designator": 31031,
+      "ipv4": "45.32.220.209",
+      "ipv6": null,
+      "name": "EMA IP NETWORK",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31059,
+      "ipv4": "74.91.112.138",
+      "ipv6": null,
+      "name": "vidalia net",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31068,
+      "ipv4": "99.43.91.148",
+      "ipv6": null,
+      "name": "NXDN NorCal  Talk Group",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31081,
+      "ipv4": "69.146.26.4",
+      "ipv6": null,
+      "name": "Fun Machine Linked Repeater System",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31138,
+      "ipv4": "74.91.112.127",
+      "ipv6": null,
+      "name": "KingsLand Local",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>ILLINOIS LINK NXDN REFLECTOR&nbsp;</p>\r\n<p>Multimode Reflector</p>",
+      "designator": 31171,
+      "ipv4": "66.29.131.169",
+      "ipv6": null,
+      "name": "ILLINOIS LINK",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Part of the W9WIN Linked Digital Repeater System and The Southern Indiana Network</p>",
+      "designator": 31188,
+      "ipv4": "64.112.234.163",
+      "ipv6": null,
+      "name": "URFSIN",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31201,
+      "ipv4": "66.212.21.145",
+      "ipv6": null,
+      "name": "BYRG",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31202,
+      "ipv4": "192.210.141.213",
+      "ipv6": null,
+      "name": "BYRG Chat and Testing",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31203,
+      "ipv4": "23.95.207.82",
+      "ipv6": null,
+      "name": "K0XM development",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31226,
+      "ipv4": "51.222.159.205",
+      "ipv6": null,
+      "name": "World Wide Chat",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>US-Foxhole Network</p>",
+      "designator": 31238,
+      "ipv4": "20.9.16.58",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31257,
+      "ipv4": "32.220.185.108",
+      "ipv6": null,
+      "name": "NEARC",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>SW Missouri, Linked to P25 &amp; BM 31291</p>",
+      "designator": 31291,
+      "ipv4": "136.35.153.57",
+      "ipv6": null,
+      "name": "Southwest Missouri",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31297,
+      "ipv4": "159.65.225.188",
+      "ipv6": null,
+      "name": "SWMO Skywarn",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31313,
+      "ipv4": "172.236.106.61",
+      "ipv6": null,
+      "name": "KCWide NXDN",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>US WCARS URF668. Operated by N9HXR for the Windy City Amateur Radio Society. https://wcars.radio/</p>",
+      "designator": 31337,
+      "ipv4": "44.27.59.84",
+      "ipv6": null,
+      "name": "URF668",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31340,
+      "ipv4": "66.175.215.217",
+      "ipv6": null,
+      "name": "CNJHAM",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31349,
+      "ipv4": "67.85.61.239",
+      "ipv6": null,
+      "name": "HKC IRC",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31363,
+      "ipv4": "15.204.233.214",
+      "ipv6": null,
+      "name": "Adirondack",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Foothills Wave Whisperers</p>",
+      "designator": 31377,
+      "ipv4": "67.213.34.230",
+      "ipv6": null,
+      "name": "Foothills Wave Whisperers",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Piedmont Triad Network</p>",
+      "designator": 31379,
+      "ipv4": "107.152.43.53",
+      "ipv6": null,
+      "name": "Piedmont Triad Network",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31393,
+      "ipv4": "69.133.100.253",
+      "ipv6": null,
+      "name": "TORCON Weather Alert Network",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>RCWA NXDN</p>",
+      "designator": 31403,
+      "ipv4": "3.208.70.29",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Milwaukee, Wisconsin Universal Digital Voice Reflector. Module D provides cross-mode digital voice communications between M17, DMR, YSF, P25 and NXDN using software-based transcoding. Open to all licensed amateur radio operators worldwide.</p>\r\n<p>Operated by N9KRG.</p>",
+      "designator": 31414,
+      "ipv4": "172.238.188.161",
+      "ipv6": null,
+      "name": "URFMKE",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>External NXDN Reflector, transcoded to DMR, and linked to XLX045A for Talk Group 31425 - Pennsylvania Cross Mode Talk Group.</p>",
+      "designator": 31425,
+      "ipv4": "54.85.206.3",
+      "ipv6": null,
+      "name": "PennLink Group X-Mode XLX045A",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31444,
+      "ipv4": "18.219.32.21",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31473,
+      "ipv4": "98.34.111.114",
+      "ipv6": "2600:1008:a030:5d35:be24:11ff:fe09:9c4b",
+      "name": "TN TAC System",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Utah 314900 Bridge - AmComm DMR 314900, AmComm YCS-313 DG-ID 49, Wires-X UTDRN-BRG, YSF 31490 (Standard), YSF 31590 (Voice Wide), P25 31490, NXDN 31490, D-Star REF029B, M17-UT0 B, ASL 29630<br><br>Net on Wednesdays at 1800 hrs mountain time&nbsp;</p>",
+      "designator": 31490,
+      "ipv4": "164.92.99.19",
+      "ipv6": null,
+      "name": "Utah DRN 00 Bridge",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Utah 01 Bridge: AmComm 314901, YSF 31491 (Standard), YSF 31591 (Voice Wide), P25 31491, NXDN 31491, D-Star REF029C, M17-UT0 C, ASL 29631</p>\r\n<p>&nbsp;</p>\r\n<p>Net on Sundays at 2000 hrs mountain time, Wires-X UTDRN-BRG linked for this net and then returned to the 00 bridge.&nbsp;</p>",
+      "designator": 31491,
+      "ipv4": "146.190.158.77",
+      "ipv6": null,
+      "name": "Utah DRN 01 Bridge",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p>Utah 05 Bridge: AmComm 314905, YSF 31495 (Standard), YSF 31595 (Voice Wide), P25 31495, NXDN 31495, D-Star REF029D, M17-UT0 D</p>",
+      "designator": 31495,
+      "ipv4": "166.70.96.67",
+      "ipv6": null,
+      "name": "Utah DRN 05 Bridge",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31521,
+      "ipv4": "107.174.220.60",
+      "ipv6": null,
+      "name": "NXDN Oregon Talkgroup",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p style=\"padding-left: 40px; text-align: center;\"><strong>Wisconsin DMR(Digital Mode Reflector)</strong></p>\r\n<p style=\"padding-left: 40px; text-align: center;\"><span style=\"text-decoration: underline;\">The following are all linked on XLX315A :</span></p>\r\n<p style=\"padding-left: 40px; text-align: center;\">DMR TG 31555 via CLAND IPSC2</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">P25 TG 31555 via WI Regional P25 Reflector</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">NXDN TG 31555 via NXCore</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">YSF31555 via XLXD</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">M17-315 via XLXD</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">-------------------------------------</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">XLXD Server is hosted by WX9KVH</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">IPSC2 is hosted by N9OIG</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">P25 Reflector is hosted by N9FBF</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">-------------------------------------</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">Visit wisconsindmr.com for more info.</p>\r\n<p style=\"padding-left: 40px; text-align: center;\">&nbsp;</p>",
+      "designator": 31555,
+      "ipv4": "64.177.123.35",
+      "ipv6": null,
+      "name": "Wisconsin DMR(Digital Mode Reflector)  The followi",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31605,
+      "ipv4": "216.16.42.87",
+      "ipv6": null,
+      "name": "Sioux Falls SD",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p data-sourcepos=\"5:1-5:42\"><strong>Welcome to Our NXDN Ham Radio Network!</strong></p>\r\n<p data-sourcepos=\"7:1-7:145\">You've joined a vibrant and growing part of the amateur radio community! Our NXDN network leverages cutting-edge digital technology to bring you:</p>\r\n<ul data-sourcepos=\"9:1-12:0\">\r\n<li data-sourcepos=\"9:1-9:104\"><strong>Exceptional Audio Quality:</strong> Enjoy clear, crisp voice communications, even at the edges of coverage.</li>\r\n<li data-sourcepos=\"10:1-10:117\"><strong>Efficient Spectrum Use:</strong> NXDN's narrow banding allows us to make the most of our valuable ham radio frequencies.</li>\r\n<li data-sourcepos=\"11:1-12:0\"><strong>Experimentation &amp; Innovation:</strong> NXDN is a fantastic mode for those who love to explore and build upon digital radio.</li>\r\n</ul>\r\n<p data-sourcepos=\"13:1-13:78\">We're excited to have you on board and look forward to hearing you on the air!</p>",
+      "designator": 31611,
+      "ipv4": "198.13.41.243",
+      "ipv6": null,
+      "name": "XPR Pinoy Network",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 31672,
+      "ipv4": "213.171.214.2",
+      "ipv6": null,
+      "name": "Pi-Star Multi-Mode Reflector",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p><strong><span style=\"text-decoration: underline;\">TriStateDMR.org Multimode (IL, IN, WI)</span></strong></p>\r\n<p>DMR+ REF 4641</p>\r\n<p>AmComm/TGIF TG 31691</p>\r\n<p>DStar REF312B/DCS312B</p>\r\n<p>NXDN 31691</p>\r\n<p>P25 31691</p>\r\n<p>Fusion WiresX 40911 and YSF 31691</p>\r\n<p>Allstar 45417</p>\r\n<p>Echolink 7641</p>",
+      "designator": 31691,
+      "ipv4": "192.241.160.183",
+      "ipv6": null,
+      "name": "TriStateDMR (IL-IN-WI Multimode)",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Starfleet Amateur Radio Group - Trek Talk - N6SFI</p>",
+      "designator": 31701,
+      "ipv4": "45.79.74.165",
+      "ipv6": null,
+      "name": "Starfleet Amateur Radio Group - Trek Talk - 31701",
+      "port": 41040
+    },
+    {
+      "country": "US",
+      "description": "<p>DX-LINK SYSTEM Multi Mode Digital/Analog Experimenters Network.</p>",
+      "designator": 31777,
+      "ipv4": "108.61.191.101",
+      "ipv6": null,
+      "name": "DX-LINK SYSTEM",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>LMRNET is a multimode network for the LMR Talkaround discord community.</p>",
+      "designator": 31910,
+      "ipv4": "172.233.211.93",
+      "ipv6": null,
+      "name": "LMRNET",
+      "port": 41040
+    },
+    {
+      "country": "US",
+      "description": "<p>Missouri Digital Calling Netwrok</p>",
+      "designator": 31947,
+      "ipv4": "136.35.153.57",
+      "ipv6": null,
+      "name": "Missouri Digital Calling Network",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<div>DVMIS: Ham Radio Digital VoIP Multimode Interlink System ... Bridged to:</div>\r\n<div>\r\n<ul>\r\n<li>AllStar Link: 50394</li>\r\n<li>AmateurWire: 90004</li>\r\n<li>EchoLink: *DVMIS* 600008</li>\r\n<li>Hams Over IP: 15010</li>\r\n<li>DMR: HB_US_K8JTK-HUB-DVMIS_DMO talkgroup 31983 timeslot 2</li>\r\n<li>DMR: BrandMeister talkgroup 3172783</li>\r\n<li>DMR: TGIF talkgroup 31983</li>\r\n<li>D-STAR: XLX/DCS983A</li>\r\n<li>M17: M17-983A</li>\r\n<li>NXDN: TG 31983</li>\r\n<li>P25: TG 31983</li>\r\n<li>YSF: K8JTK-Hub 31983</li>\r\n<li>Wires-X: K8JTK-ROOM 40680</li>\r\n</ul>\r\n</div>",
+      "designator": 31983,
+      "ipv4": "45.76.228.241",
+      "ipv6": "2001:19f0:5c01:1fe3:5400:2ff:fef0:bfed",
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 32100,
+      "ipv4": "79.21.190.232",
+      "ipv6": null,
+      "name": "NXDN-GMR",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>CW Ops - CW Academy - CW</p>",
+      "designator": 32103,
+      "ipv4": "74.91.122.211",
+      "ipv6": null,
+      "name": "CW Ops - CW Academy - CW",
+      "port": 41400
+    },
+    {
+      "country": "MX",
+      "description": null,
+      "designator": 33420,
+      "ipv4": "142.44.211.133",
+      "ipv6": null,
+      "name": "Durango",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Net Talk - NXDN</p>",
+      "designator": 33581,
+      "ipv4": "162.248.94.115",
+      "ipv6": null,
+      "name": "NET TALK",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 34075,
+      "ipv4": "44.31.102.149",
+      "ipv6": null,
+      "name": "URFSCP",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>URF reflector Oklahoma ARES.</p>",
+      "designator": 34109,
+      "ipv4": "155.138.236.64",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 37300,
+      "ipv4": "138.197.217.135",
+      "ipv6": null,
+      "name": "URF373",
+      "port": 41400
+    },
+    {
+      "country": "KZ",
+      "description": "<p>KZ NXDN Reflector</p>",
+      "designator": 40102,
+      "ipv4": "82.115.48.79",
+      "ipv6": null,
+      "name": "KZ NXDN Reflector",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 42021,
+      "ipv4": "194.163.172.108",
+      "ipv6": null,
+      "name": "NXDN-TEST",
+      "port": 41402
+    },
+    {
+      "country": "US",
+      "description": "<p>SouthEast Link Bridge System - https://lmarc.net</p>",
+      "designator": 43389,
+      "ipv4": "64.177.51.75",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "KZ",
+      "description": null,
+      "designator": 43715,
+      "ipv4": "147.30.249.47",
+      "ipv6": null,
+      "name": "Kazakhstan NXDN",
+      "port": 41400
+    },
+    {
+      "country": "JP",
+      "description": null,
+      "designator": 44000,
+      "ipv4": "153.172.125.46",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "JP",
+      "description": null,
+      "designator": 44120,
+      "ipv4": "116.91.197.3",
+      "ipv6": null,
+      "name": "JP-JAPAN",
+      "port": 41400
+    },
+    {
+      "country": "JP",
+      "description": "<p>YSF-NAGOYA-2/TGIF TG-310 / WIRES-X 42314 / XLX298 Y /XLX098 H /M17-LIM L /PEANUT XLX561 P</p>",
+      "designator": 44155,
+      "ipv4": "122.133.230.246",
+      "ipv6": null,
+      "name": "NXDN-NAGOYA",
+      "port": 41400
+    },
+    {
+      "country": "KR",
+      "description": null,
+      "designator": 45000,
+      "ipv4": "222.110.59.176",
+      "ipv6": null,
+      "name": "450IPSC2-NXDN",
+      "port": 41400
+    },
+    {
+      "country": "KR",
+      "description": "<p>DS5QDR DV HAM World</p>",
+      "designator": 45001,
+      "ipv4": "158.180.80.27",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "HK",
+      "description": null,
+      "designator": 45401,
+      "ipv4": "34.168.119.91",
+      "ipv6": null,
+      "name": "TG-45401 Hong Kong",
+      "port": 41400
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46001,
+      "ipv4": "222.128.4.82",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46002,
+      "ipv4": "39.96.117.224",
+      "ipv6": null,
+      "name": "46002",
+      "port": 41400
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46008,
+      "ipv4": "8.156.86.189",
+      "ipv6": null,
+      "name": "Cross To BM_TG46008",
+      "port": 41400
+    },
+    {
+      "country": "CN",
+      "description": "<p>46010 NXDN Link TG46010, Beijing, China</p>",
+      "designator": 46010,
+      "ipv4": "222.128.4.82",
+      "ipv6": null,
+      "name": null,
+      "port": 41402
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46018,
+      "ipv4": "47.103.95.163",
+      "ipv6": null,
+      "name": "TG46018 Only NXDN",
+      "port": 41400
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46020,
+      "ipv4": "8.163.29.23",
+      "ipv6": null,
+      "name": "Guangzhou DMR TG46020",
+      "port": 41400
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46085,
+      "ipv4": "120.76.96.210",
+      "ipv6": null,
+      "name": "NXDN TO BM 46085",
+      "port": 41400
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46087,
+      "ipv4": "8.137.160.70",
+      "ipv6": null,
+      "name": "YN-46087",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>Northern Indiana Hams United &mdash; An open NXDN amateur radio reflector operated by the ALTBS Digital Voice Network. All licensed amateur radio operators are welcome.</p>",
+      "designator": 46540,
+      "ipv4": "170.203.141.65",
+      "ipv6": null,
+      "name": "Northern Indiana Hams United",
+      "port": 41400
+    },
+    {
+      "country": "TW",
+      "description": null,
+      "designator": 46601,
+      "ipv4": "219.78.59.38",
+      "ipv6": "2404:c805:65b1:7300::3",
+      "name": "NXDN to DMR TG46601",
+      "port": 41400
+    },
+    {
+      "country": "CN",
+      "description": null,
+      "designator": 46666,
+      "ipv4": "47.104.203.194",
+      "ipv6": null,
+      "name": "DMRISGOOD",
+      "port": 41400
+    },
+    {
+      "country": "MY",
+      "description": "<p>Malaysia NXDN Reflector</p>",
+      "designator": 50210,
+      "ipv4": "43.156.121.49",
+      "ipv6": null,
+      "name": "Malaysia NXDN Reflector",
+      "port": 41401
+    },
+    {
+      "country": "MY",
+      "description": "<p>Malaysia Canton Channel - TG50288</p>\r\n<p>D-Star XLX522-Y &lt;&gt; P25-TG50288 &lt;&gt; NXDN-50288 &lt;&gt; DMR-TG50288</p>\r\n<p>Special thanks to 9W2LWK for all the effort, and to 9W3SPY for providing the NXDN host.</p>",
+      "designator": 50288,
+      "ipv4": "43.156.121.49",
+      "ipv6": null,
+      "name": "Malaysia Canton Channel",
+      "port": 41402
+    },
+    {
+      "country": "AU",
+      "description": "<p><strong>VK Calling Hub</strong><br><strong>M17: </strong>434 E, <strong>ASL</strong>: 572982, <strong>YSF</strong>: 50500 (AU-VK-DVAU50500), <strong>P25</strong>: 50500, bridged to DVAU DMR 50500</p>",
+      "designator": 50500,
+      "ipv4": "45.124.54.132",
+      "ipv6": null,
+      "name": "VK Calling Hub",
+      "port": 41401
+    },
+    {
+      "country": "AU",
+      "description": "<p><strong>VK Calling Hub</strong><br><strong>M17: </strong>434 B, <strong>ASL</strong>: 572981, <strong>YSF</strong>: 50505 (AU-VK-DVAU505), <strong>P25</strong>: 50505, bridged to DVAU DMR 505</p>",
+      "designator": 50505,
+      "ipv4": "45.124.54.132",
+      "ipv6": null,
+      "name": "VK Calling Hub",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": "<p>This is the reflector for 50525, hosted by Ian VK2HK, Australia</p>",
+      "designator": 50525,
+      "ipv4": "103.1.187.140",
+      "ipv6": null,
+      "name": "50525 NXDN",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": "<p>PrideNet multimode bridge</p>",
+      "designator": 50535,
+      "ipv4": "112.213.34.65",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 50595,
+      "ipv4": "172.105.187.182",
+      "ipv6": "2400:8907::f03c:93ff:fe2e:20cd",
+      "name": "OZ-DMR",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 50600,
+      "ipv4": "79.107.25.162",
+      "ipv6": null,
+      "name": "NXDN--2",
+      "port": 41402
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 50964,
+      "ipv4": "45.32.218.77",
+      "ipv6": null,
+      "name": "LARK",
+      "port": 41400
+    },
+    {
+      "country": "PL",
+      "description": null,
+      "designator": 51000,
+      "ipv4": "185.174.14.75",
+      "ipv6": null,
+      "name": "NXDN-51000 Poland",
+      "port": 41401
+    },
+    {
+      "country": "ID",
+      "description": null,
+      "designator": 51075,
+      "ipv4": "103.89.6.27",
+      "ipv6": null,
+      "name": "Indonesia NXDN Talkgroup 51075",
+      "port": 41400
+    },
+    {
+      "country": "PH",
+      "description": "<p>DX8WMG NXDN to Multi-Mode Bridge</p>",
+      "designator": 51500,
+      "ipv4": "107.152.47.152",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 52001,
+      "ipv4": "103.91.204.59",
+      "ipv6": null,
+      "name": "10Watts Conferences",
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": "<p>Thailand NXDN talkgroup 52012 operated by the Volunteer Radio Association (VRA), sysop E25FGL. It is peered into XLXE2H module B, so NXDN users can talk with D-STAR, DMR, YSF, M17 and P25 TG 52012 users.</p>",
+      "designator": 52012,
+      "ipv4": "209.15.117.65",
+      "ipv6": null,
+      "name": "E2HUB Thailand - VRA",
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": "<p>NXDN Link XLX149 Modules C</p>",
+      "designator": 52032,
+      "ipv4": "122.154.140.136",
+      "ipv6": "2001:c38:9307:0:226:b9ff:fe36:32e6",
+      "name": null,
+      "port": 41404
+    },
+    {
+      "country": "TH",
+      "description": "<p>NXDN Link XLX149 Modules A</p>",
+      "designator": 52149,
+      "ipv4": "122.154.140.136",
+      "ipv6": null,
+      "name": null,
+      "port": 41408
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 52515,
+      "ipv4": "71.126.12.187",
+      "ipv6": null,
+      "name": "N2UGS the MIGHTY 444 WA2HKS",
+      "port": 41400
+    },
+    {
+      "country": "TH",
+      "description": null,
+      "designator": 52521,
+      "ipv4": "184.82.241.118",
+      "ipv6": null,
+      "name": "NXDN 52521 By HS1DMM",
+      "port": 41400
+    },
+    {
+      "country": "AU",
+      "description": null,
+      "designator": 53035,
+      "ipv4": "45.124.54.132",
+      "ipv6": null,
+      "name": "NZ Calling",
+      "port": 41403
+    },
+    {
+      "country": "US",
+      "description": "<p>This is the Kilowatt Amateur Radio Club NXDN reflector it's linked to our repeater K0KWC&nbsp;</p>",
+      "designator": 53594,
+      "ipv4": "38.255.155.72",
+      "ipv6": null,
+      "name": "Kilowatt Amateur Radio Club (K0KWC)",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": "<p>Experimental reflector....</p>",
+      "designator": 55577,
+      "ipv4": "2.103.189.150",
+      "ipv6": null,
+      "name": "FN-NXDN",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 56420,
+      "ipv4": "173.47.236.252",
+      "ipv6": null,
+      "name": "LZARC",
+      "port": 41400
+    },
+    {
+      "country": "GB",
+      "description": null,
+      "designator": 56429,
+      "ipv4": "217.155.217.4",
+      "ipv6": null,
+      "name": "Wyre Forest NXDN Link",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 58734,
+      "ipv4": "117.55.236.14",
+      "ipv6": null,
+      "name": "NXDN TECH LINK",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 60606,
+      "ipv4": "162.230.255.145",
+      "ipv6": null,
+      "name": "US-W8VD",
+      "port": 41420
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 60777,
+      "ipv4": "162.230.255.145",
+      "ipv6": null,
+      "name": "US-WHOCARES",
+      "port": 41401
+    },
+    {
+      "country": "US",
+      "description": "<p>440.395 NXDN RAN 1 TG62238 in Middle River, Maryland, USA near the Chesapeake Bay. This is a mixed-mode hotspot with AllStar on FM and digital modes YSF/C4FM, M17, and now NXDN. KC3YGF ALL BANDS - ALL MODES!</p>",
+      "designator": 62238,
+      "ipv4": "71.179.96.25",
+      "ipv6": null,
+      "name": "KC3YGF Middle River, Maryland, USA",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 62437,
+      "ipv4": "165.227.189.229",
+      "ipv6": null,
+      "name": "NC4ES Cluster",
+      "port": 41400
+    },
+    {
+      "country": "ES",
+      "description": null,
+      "designator": 64003,
+      "ipv4": "51.77.213.200",
+      "ipv6": null,
+      "name": "ELITE NXDN",
+      "port": 41400
+    },
+    {
+      "country": "RE",
+      "description": null,
+      "designator": 64701,
+      "ipv4": "84.247.131.227",
+      "ipv6": null,
+      "name": "NXDN REUNION",
+      "port": 41400
+    },
+    {
+      "country": "DE",
+      "description": null,
+      "designator": 65000,
+      "ipv4": "176.9.1.168",
+      "ipv6": null,
+      "name": "World Wide",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": "<div class=\"row\">\r\n<div class=\"col-9\">\r\n<div class=\"card\">\r\n<div class=\"card-header\">\r\n<h3>2007 DXGROUP NXDN Reflector</h3>\r\n</div>\r\n<p>Gruppo OM Parco Giochi - 2007-DXGROUP</p>\r\n<p>NXDN #65100 - DMR #7065100 ( Gateway &lt;--&gt; DMR2NXDN ) - YSF #68800</p>\r\n<p>&nbsp;</p>\r\n<p>Dedicato a Diego IK2ZEM</p>\r\n</div>\r\n</div>\r\n</div>",
+      "designator": 65100,
+      "ipv4": "89.46.75.115",
+      "ipv6": null,
+      "name": null,
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": null,
+      "designator": 65123,
+      "ipv4": "45.33.22.225",
+      "ipv6": null,
+      "name": "TEXAS-MRN NXDN",
+      "port": 41400
+    },
+    {
+      "country": "IT",
+      "description": null,
+      "designator": 65200,
+      "ipv4": "79.130.34.246",
+      "ipv6": null,
+      "name": "NXDN SERVER",
+      "port": 41400
+    },
+    {
+      "country": "BE",
+      "description": "<p>Http://adn2061.be:8089</p>",
+      "designator": 65206,
+      "ipv4": "89.117.57.161",
+      "ipv6": null,
+      "name": "NXDN Belgium",
+      "port": 41400
+    },
+    {
+      "country": "FR",
+      "description": null,
+      "designator": 65208,
+      "ipv4": "82.64.201.234",
+      "ipv6": null,
+      "name": "NXDN-FRA",
+      "port": 41400
+    },
+    {
+      "country": "US",
+      "description": "<p>NXDN External Reflector: Virtual Amateur Radio Group (VARG, K8KH, VARG@gmail.com)</p>",
+      "designator": 65209,
+      "ipv4": "3.215.215.169",
+      "ipv6": null,
+      "name": null,
+      "port": 41410
+    }
+  ]
+}
