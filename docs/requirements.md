@@ -12,6 +12,7 @@ DVRef and served so that hotspots can use them without accounts.
 | FR-5 | `hostfiles-data` branch for FerroSpot's image bundle | Done |
 | FR-6 | More sources (XLX, DMR masters, DMR IDs, D-Star) after checking each source's terms | Planned |
 | FR-7 | Optional legacy Pi-Star text formats | Planned |
+| FR-8 | URF reflectors in the host file of every mode they serve (#7) | M17 done (D6); YSF, P25, NXDN and DMR open |
 | NFR-1 | Follow DVRef's AUP and API guide (see `AGENTS.md`) | Ongoing |
 | NFR-2 | No accounts or tokens for clients; no tracking | Done |
 | NFR-3 | Secrets only in Actions secrets, least privilege | Done |

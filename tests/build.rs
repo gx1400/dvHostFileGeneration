@@ -39,7 +39,7 @@ fn builds_every_list_and_rejects_bad_records() {
             ("p25", 4),
             ("nxdn", 3),
             ("m17", 4),
-            ("urf", 3),
+            ("urf", 12),
             ("dmr_networks", 3)
         ],
         "{}",
@@ -206,14 +206,30 @@ fn p25_and_nxdn_hosts_satisfy_the_gateway_reads() {
 fn m17_hosts_parse_like_m17gateway() {
     let (s, _) = ok_build(None);
     let r = render::m17_hosts_txt(&s).unwrap();
-    assert_eq!(r.kept, 3);
+    assert_eq!(r.kept, 7);
     assert_eq!(
         r.skipped,
-        [("ABCD".to_owned(), "designator not 1-3 letters/digits")]
+        [
+            ("ABCD".to_owned(), "designator not 1-3 letters/digits"),
+            (
+                "URF991".to_owned(),
+                "address already listed (mrefd or an earlier URF)"
+            ),
+            (
+                "URF995".to_owned(),
+                "address already listed (mrefd or an earlier URF)"
+            ),
+            (
+                "URF997".to_owned(),
+                "address already listed (mrefd or an earlier URF)"
+            ),
+            ("URF998".to_owned(), "no IPv4/IPv6 address"),
+            ("URF99".to_owned(), "URF designator not 3 letters/digits"),
+        ]
     );
     // Mirrors M17Gateway's loop: fgets(100), '#' skips, strtok on whitespace,
     // name cut to 7 characters, atoi port.
-    let mut names = Vec::new();
+    let mut lines = Vec::new();
     for line in r.text.lines() {
         assert!(line.len() < render::M17_MAX_LINE, "line too long: {line}");
         if line.starts_with('#') {
@@ -222,14 +238,50 @@ fn m17_hosts_parse_like_m17gateway() {
         let parts: Vec<&str> = line.split_whitespace().collect();
         assert_eq!(parts.len(), 3, "{line}");
         assert!(
-            parts[0].starts_with("M17-") && parts[0].len() <= 7,
+            (parts[0].starts_with("M17-") || parts[0].starts_with("URF")) && parts[0].len() <= 7,
             "{line}"
         );
         assert!(parts[2].parse::<u16>().is_ok_and(|p| p > 0), "{line}");
-        names.push(parts[0].to_owned());
+        lines.push(line.to_owned());
     }
-    assert_eq!(names, ["M17-002", "M17-003", "M17-005"]);
+    // mrefd first, in list order, then the URFs that serve M17 on 17000.
+    // URF018 also lists D-Star and YSF; URF993's only module is D-Star (the
+    // file has no module column); URF994 doesn't list M17.
+    assert_eq!(
+        lines,
+        [
+            "M17-002 57.128.190.202 17000",
+            "M17-003 192.227.141.209 17000",
+            "M17-005 45.77.223.78 17000",
+            "URF018 189.44.229.62 17000",
+            "URF992 203.0.113.10 17000",
+            "URF993 203.0.113.11 17000",
+            "URF996 2001:db8::17 17000",
+        ]
+    );
     assert!(r.text.contains("# Reflector data provided by DVRef"));
+    assert!(r.text.contains("# URF reflectors that serve M17 added"));
+}
+
+#[test]
+fn urf_on_another_mrefd_port_is_still_added() {
+    // mrefd only wins on 17000: an mrefd record on 17002 at a URF's address is
+    // another reflector process, so the URF's M17 side (17000) is kept.
+    let (mut s, _) = ok_build(None);
+    let m17 = s.lists.m17.as_mut().unwrap();
+    m17.entries[1].port = Some(17002); // M17-003, the address of URF991
+    let r = render::m17_hosts_txt(&s).unwrap();
+    assert!(r.text.contains("M17-003 192.227.141.209 17002\n"));
+    assert!(r.text.contains("URF991 192.227.141.209 17000\n"));
+}
+
+#[test]
+fn m17_hosts_without_urf_list_is_unchanged() {
+    let (mut s, _) = ok_build(None);
+    s.lists.urf = None;
+    let r = render::m17_hosts_txt(&s).unwrap();
+    assert_eq!(r.kept, 3);
+    assert!(!r.text.lines().any(|l| l.starts_with("URF")));
 }
 
 #[test]
