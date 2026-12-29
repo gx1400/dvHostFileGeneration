@@ -184,7 +184,9 @@
     "sponsor": "synthetic",
     "country": "US",
     "enabled_modes": [
-     "M17"
+     "M17",
+     "P25",
+     "NXDN"
     ],
     "modules": [],
     "ip_source": "manual",
@@ -327,6 +329,26 @@
     "country": "US",
     "enabled_modes": [
      "M17"
+    ],
+    "modules": [],
+    "ip_source": "manual",
+    "dns_cache_updated_at": null,
+    "network_type": "hosting",
+    "description": ""
+   },
+   {
+    "designator": "999",
+    "name": "Synthetic URF999",
+    "slug": "urf999",
+    "url": null,
+    "dns": null,
+    "ipv4": "217.160.209.125",
+    "ipv6": null,
+    "sponsor": "synthetic",
+    "country": "US",
+    "enabled_modes": [
+     "P25",
+     "NXDN"
     ],
     "modules": [],
     "ip_source": "manual",

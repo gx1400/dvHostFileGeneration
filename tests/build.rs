@@ -39,7 +39,7 @@ fn builds_every_list_and_rejects_bad_records() {
             ("p25", 4),
             ("nxdn", 3),
             ("m17", 4),
-            ("urf", 12),
+            ("urf", 13),
             ("dmr_networks", 3)
         ],
         "{}",
@@ -80,7 +80,18 @@ fn ysf_hosts_satisfy_every_ysfgateway_read() {
     // Null country and the dns-only record are left out; the other four stay.
     assert_eq!(refl.len(), 4, "{skipped:?}");
     let reasons: Vec<_> = skipped.iter().map(|(_, r)| *r).collect();
-    assert_eq!(reasons, ["no country", "no IPv4/IPv6 address"]);
+    assert_eq!(
+        reasons,
+        [
+            "no country",
+            "no IPv4/IPv6 address",
+            // URF018 and URF991 list YSF, but no YSF record is at their address.
+            "URF serves YSF; no YSF ID in DVRef",
+            "URF serves YSF; no YSF ID in DVRef",
+        ]
+    );
+    assert_eq!(skipped[2].0, "URF018");
+    assert_eq!(skipped[3].0, "URF991");
     for r in refl {
         // Mirrors the typed reads in the pinned YSFReflectors.cpp.
         assert!(
@@ -195,10 +206,26 @@ fn p25_and_nxdn_hosts_satisfy_the_gateway_reads() {
             assert!(e["ipv4"].is_string() || e["ipv6"].is_string(), "{e}");
         }
     }
+    // URF992 lists P25 and NXDN at an address neither list has: reported, not
+    // added. URF999 is at the address of P25 14 and NXDN 12: already listed.
     let p25 = render::p25_nxdn_hosts_json(&s, Numbered::P25).unwrap();
     assert_eq!(
         p25.skipped,
-        [("70000".to_owned(), "designator is not a 16-bit talkgroup")]
+        [
+            ("70000".to_owned(), "designator is not a 16-bit talkgroup"),
+            (
+                "URF992".to_owned(),
+                "URF serves P25; no P25 talkgroup in DVRef"
+            ),
+        ]
+    );
+    let nxdn = render::p25_nxdn_hosts_json(&s, Numbered::Nxdn).unwrap();
+    assert_eq!(
+        nxdn.skipped,
+        [(
+            "URF992".to_owned(),
+            "URF serves NXDN; no NXDN talkgroup in DVRef"
+        )]
     );
 }
 
