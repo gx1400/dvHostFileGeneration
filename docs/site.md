@@ -12,7 +12,7 @@ the site follows.
 | `YSFHosts.json` | YSFGateway, DGIdGateway | |
 | `P25Hosts.json` | P25Gateway | Extra keys `name`, `country`, `description` (ignored by the gateway) |
 | `NXDNHosts.json` | NXDNGateway | As P25 |
-| `M17Hosts.txt` | M17Gateway | `M17-<designator> <host> <port>`, `#` header with credit |
+| `M17Hosts.txt` | M17Gateway | `M17-<designator> <host> <port>` from mrefd, then `URF<designator> <host> 17000` for URF reflectors that list M17 and aren't already listed at that address (D6); `#` header with credit |
 | `reflectors.json` | Dashboards, tools | Canonical snapshot; schema in `reflectors.schema.json` |
 | `manifest.json` | Automated clients | File list with sizes and SHA-256, `site_hash`, fetch policy |
 | `ATTRIBUTION.txt` | | Credit, licence, AUP link |
@@ -21,7 +21,8 @@ the site follows.
 Each gateway file holds only records that pass every read in that gateway's
 parser, because one bad record makes the G4KLX JSON parsers drop the whole
 file. Verified 2026-12-17 against the real gateways: YSFGateway loaded 1772,
-P25Gateway 528, NXDNGateway 479 and M17Gateway 179 reflectors. P25Gateway
+P25Gateway 528, NXDNGateway 479 and M17Gateway 179 reflectors; with the URF
+entries, M17Gateway c72b989 loaded 240 (192 mrefd, 48 URF) on 2026-12-29. P25Gateway
 and NXDNGateway open the file read-write, so it must not be read-only on the
 hotspot.
 

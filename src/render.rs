@@ -12,6 +12,12 @@
 //!   (same JSON shape as P25).
 //! - M17Gateway: `g4klx/M17Gateway` c72b989, `Reflectors.cpp` (text,
 //!   `fgets` into a 100-byte buffer, `strtok` on whitespace).
+//! - URF reflectors in `M17Hosts.txt`: `n7tae/urfd` bd0c114,
+//!   `config/urfd.ini` (callsign `URF` + 3 letters/digits, M17 port 17000 by
+//!   default).
+
+use std::collections::HashSet;
+use std::net::IpAddr;
 
 use serde_json::{Value, json};
 
@@ -79,6 +85,7 @@ fn finish_json(mut doc: serde_json::Map<String, Value>, records: Vec<Value>) -> 
 pub fn ysf_hosts_json(snapshot: &Snapshot) -> Rendered {
     let mut skipped = Vec::new();
     let mut records = Vec::new();
+    let mut taken = HashSet::new();
     for r in entries(snapshot.lists.ysf.as_ref()) {
         let reason = match (&r.name, &r.country, &r.ysf, r.port) {
             (None, ..) => Some("no name"),
@@ -93,6 +100,7 @@ pub fn ysf_hosts_json(snapshot: &Snapshot) -> Rendered {
             continue;
         }
         let ysf = r.ysf.as_ref().expect("checked above");
+        taken.extend(addresses(r));
         records.push(json!({
             "designator": r.designator,
             "name": r.name,
@@ -105,6 +113,12 @@ pub fn ysf_hosts_json(snapshot: &Snapshot) -> Rendered {
             "ipv6": r.ipv6,
         }));
     }
+    skipped.extend(unlisted_urfs(
+        snapshot,
+        "YSF",
+        &taken,
+        "URF serves YSF; no YSF ID in DVRef",
+    ));
     Rendered {
         name: "YSFHosts.json",
         gateways: "YSFGateway, DGIdGateway",
@@ -129,16 +143,25 @@ pub enum Numbered {
 /// gateways ignore them. `None` when the snapshot has no such list.
 #[must_use]
 pub fn p25_nxdn_hosts_json(snapshot: &Snapshot, kind: Numbered) -> Option<Rendered> {
-    let (list, name, gateways) = match kind {
-        Numbered::P25 => (snapshot.lists.p25.as_ref()?, "P25Hosts.json", "P25Gateway"),
+    let (list, name, gateways, mode, unlisted) = match kind {
+        Numbered::P25 => (
+            snapshot.lists.p25.as_ref()?,
+            "P25Hosts.json",
+            "P25Gateway",
+            "P25",
+            "URF serves P25; no P25 talkgroup in DVRef",
+        ),
         Numbered::Nxdn => (
             snapshot.lists.nxdn.as_ref()?,
             "NXDNHosts.json",
             "NXDNGateway",
+            "NXDN",
+            "URF serves NXDN; no NXDN talkgroup in DVRef",
         ),
     };
     let mut skipped = Vec::new();
     let mut records = Vec::new();
+    let mut taken = HashSet::new();
     for r in &list.entries {
         let tg = r.designator.parse::<u32>().ok().filter(|tg| *tg <= 0xFFFF);
         let reason = match (tg, r.port) {
@@ -151,6 +174,7 @@ pub fn p25_nxdn_hosts_json(snapshot: &Snapshot, kind: Numbered) -> Option<Render
             skipped.push((r.designator.clone(), reason));
             continue;
         }
+        taken.extend(addresses(r));
         records.push(json!({
             "designator": tg,
             "name": r.name,
@@ -161,6 +185,7 @@ pub fn p25_nxdn_hosts_json(snapshot: &Snapshot, kind: Numbered) -> Option<Render
             "ipv6": r.ipv6,
         }));
     }
+    skipped.extend(unlisted_urfs(snapshot, mode, &taken, unlisted));
     Some(Rendered {
         name,
         gateways,
@@ -174,12 +199,23 @@ pub fn p25_nxdn_hosts_json(snapshot: &Snapshot, kind: Numbered) -> Option<Render
 /// including the newline and the terminating NUL).
 pub const M17_MAX_LINE: usize = 98;
 
-/// `M17Hosts.txt`: `M17-<designator> <host> <port>` per line, `#` comments.
+/// M17 port of a URF reflector. `DVRef` lists none for URF; 17000 is urfd's
+/// default (`[M17] Port`).
+pub const URF_M17_PORT: u16 = 17000;
+
+/// `M17Hosts.txt`: `<name> <host> <port>` per line, `#` comments.
 ///
-/// M17Gateway cuts names to 7 characters (`M17-` + 3), so longer designators
-/// are skipped rather than renamed. Every line (comments too) stays within
-/// [`M17_MAX_LINE`] bytes: a longer comment would be read in two pieces, and
-/// the second piece doesn't start with `#`.
+/// The mrefd list comes first as `M17-<designator>`, then every URF whose
+/// `modes` lists `M17` as `URF<designator>` on [`URF_M17_PORT`]. A URF is
+/// left out when one of its addresses is already written for an mrefd
+/// record on that port (mrefd wins) or for an earlier URF, so one server is
+/// listed once.
+///
+/// M17Gateway cuts names to 7 characters, so mrefd designators longer than 3
+/// are skipped rather than renamed; URF designators must be exactly 3 (urfd's
+/// callsign rule). Every line (comments too) stays within [`M17_MAX_LINE`]
+/// bytes: a longer comment would be read in two pieces, and the second piece
+/// doesn't start with `#`.
 ///
 /// # Panics
 /// Never: host and port are checked before use.
@@ -192,7 +228,8 @@ pub fn m17_hosts_txt(snapshot: &Snapshot) -> Option<Rendered> {
         "# M17Hosts.txt for M17Gateway".to_owned(),
         format!("# {}", s.attribution),
         format!("# Licence: {} {}", s.license, s.license_url),
-        "# Modified: reformatted by dvHostFileGeneration; unusable records removed.".to_owned(),
+        "# Modified: reformatted by dvHostFileGeneration; unusable records removed;".to_owned(),
+        "# URF reflectors that serve M17 added (port 17000, duplicates removed).".to_owned(),
         format!("# Generated: {}", snapshot.generated_at),
         "# Format: <name> <host> <port>".to_owned(),
     ] {
@@ -201,6 +238,22 @@ pub fn m17_hosts_txt(snapshot: &Snapshot) -> Option<Rendered> {
     }
     let mut skipped = Vec::new();
     let mut kept = 0;
+    // Addresses already written on URF_M17_PORT.
+    let mut taken: HashSet<String> = HashSet::new();
+    // Appends `<name> <host> <port>`; false when the line is too long.
+    let push = |name: String, r: &Reflector, port: u16, text: &mut String| -> bool {
+        let host = r
+            .ipv4
+            .as_ref()
+            .or(r.ipv6.as_ref())
+            .expect("checked by caller");
+        let line = format!("{name} {host} {port}\n");
+        if line.len() > M17_MAX_LINE {
+            return false;
+        }
+        text.push_str(&line);
+        true
+    };
     for r in &list.entries {
         let host = r.ipv4.as_ref().or(r.ipv6.as_ref());
         let valid_name =
@@ -215,18 +268,43 @@ pub fn m17_hosts_txt(snapshot: &Snapshot) -> Option<Rendered> {
             skipped.push((r.designator.clone(), reason));
             continue;
         }
-        let line = format!(
-            "M17-{} {} {}\n",
-            r.designator,
-            host.expect("checked above"),
-            r.port.expect("checked above")
-        );
-        if line.len() > M17_MAX_LINE {
+        let port = r.port.expect("checked above");
+        if !push(format!("M17-{}", r.designator), r, port, &mut text) {
             skipped.push((r.designator.clone(), "line too long for M17Gateway"));
             continue;
         }
-        text.push_str(&line);
         kept += 1;
+        if port == URF_M17_PORT {
+            taken.extend(addresses(r));
+        }
+    }
+    for r in entries(snapshot.lists.urf.as_ref()) {
+        if !r.modes.iter().any(|m| m == "M17") {
+            continue;
+        }
+        let name = format!("URF{}", r.designator);
+        let valid_name =
+            r.designator.len() == 3 && r.designator.chars().all(|c| c.is_ascii_alphanumeric());
+        let addrs = addresses(r);
+        let reason = if !valid_name {
+            Some("URF designator not 3 letters/digits")
+        } else if r.ipv4.is_none() && r.ipv6.is_none() {
+            Some("no IPv4/IPv6 address")
+        } else if addrs.iter().any(|a| taken.contains(a)) {
+            Some("address already listed (mrefd or an earlier URF)")
+        } else {
+            None
+        };
+        if let Some(reason) = reason {
+            skipped.push((name, reason));
+            continue;
+        }
+        if !push(name.clone(), r, URF_M17_PORT, &mut text) {
+            skipped.push((name, "line too long for M17Gateway"));
+            continue;
+        }
+        kept += 1;
+        taken.extend(addrs);
     }
     Some(Rendered {
         name: "M17Hosts.txt",
@@ -235,6 +313,40 @@ pub fn m17_hosts_txt(snapshot: &Snapshot) -> Option<Rendered> {
         kept,
         skipped,
     })
+}
+
+/// URFs whose `modes` list `mode` but whose addresses match no record
+/// written to that mode's file, as `(URF<designator>, reason)`.
+///
+/// These files are keyed by a numeric ID (YSF number, P25/NXDN talkgroup)
+/// that `DVRef`'s URF records don't carry, and the URF designator isn't it,
+/// so such a URF is reported rather than added under a made-up ID (D6).
+fn unlisted_urfs(
+    snapshot: &Snapshot,
+    mode: &str,
+    taken: &HashSet<String>,
+    reason: &'static str,
+) -> Vec<(String, &'static str)> {
+    entries(snapshot.lists.urf.as_ref())
+        .iter()
+        .filter(|r| r.modes.iter().any(|m| m == mode))
+        .filter(|r| !addresses(r).iter().any(|a| taken.contains(a)))
+        .map(|r| (format!("URF{}", r.designator), reason))
+        .collect()
+}
+
+/// A record's IPv4 and IPv6 addresses, normalised so `2001:db8::1` and
+/// `2001:0db8:0:0::1` compare equal.
+fn addresses(r: &Reflector) -> Vec<String> {
+    [&r.ipv4, &r.ipv6]
+        .into_iter()
+        .flatten()
+        .map(|a| {
+            a.trim()
+                .parse::<IpAddr>()
+                .map_or_else(|_| a.trim().to_ascii_lowercase(), |ip| ip.to_string())
+        })
+        .collect()
 }
 
 /// Cut to at most `max` bytes on a character boundary.
